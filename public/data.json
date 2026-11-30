@@ -1,43 +1,48 @@
 {
-  "updated": "2026-11-27T07:34:00-05:00",
-  "heading": "Friday, Nov 27",
-  "kicker": "Black Friday · last project-week day (kids with you from 3 PM) · calls wrap by 2 PM",
-  "message": "Happy Black Friday! Calls start at 9 with the five pre-bankruptcy leads, and some offices may be closed, so keep it short and wrap by 2. Pick the gifts you want from Riley's Black Friday options, then the kids are with you from 3 PM 💛",
+  "updated": "2026-11-30T07:40:00-05:00",
+  "heading": "Monday, Nov 30",
+  "kicker": "Back to school after Thanksgiving · calls 9 AM–2 PM · Printing Research 341 Wed",
+  "message": "Welcome back! The kids are at school, so it's a full calling day. Start with Emerson Noble at 9, then Printing Research at 10. Take a quick break at 10 to deal with Antigravity, and wrap calls by 2 💛",
   "frog": {
-    "id": "d1127-calls",
+    "id": "d1130-calls",
     "text": "Calls 9 AM–2 PM (Call leads card)",
-    "note": "5 pre-bankruptcy first: Activ Technologies 9:00 (replaced Ardor), Pixelle 10:00, Vega Cloud + The Blade at noon, NIC Global · then ★ strong leads and new owner leads · day after Thanksgiving, some offices closed 🐸"
+    "note": "Caribbean Roofing (Emerson Noble) 9:00 · Printing Research (Areya Holder Aurzada) 10:00, first in ★ Strong · then ★ Strong and Chapter 7 cards · wrap by 2 🐸"
   },
   "today": [
     {
-      "id": "d1127-block1",
-      "text": "1. Pre-bankruptcy calls (Call leads card)",
-      "note": "Activ Technologies 9:00 · Pixelle 10:00 · Vega Cloud + The Blade at noon · NIC Global"
+      "id": "d1130-noble",
+      "text": "1. 9:00 Caribbean Roofing: Emerson Noble callback",
+      "note": "Callback window is Nov 30–Dec 4 · micro1 intake went out 11/11"
     },
     {
-      "id": "d1127-newowners",
-      "text": "2. New owner calls, 12–3 PM ET windows (stop by 2)",
-      "note": "QuinStar (Yon-Lin Kok) · Swift Engineering (Stephanie Tuble) · NP Photonics (Linda Schadler) · numbers in Riley's chat and the Call leads card"
+      "id": "d1130-printing",
+      "text": "2. 10:00 Printing Research: Areya Holder Aurzada (Dallas)",
+      "note": "First in ★ Strong · her 341 is Wed 12/2, 9 AM CT"
     },
     {
-      "id": "d1127-gifts",
-      "text": "3. Black Friday gifts: pick what to buy",
-      "note": "Mom's lounge pants £11.96 (20% off) · Mia's pottery kit · Laura and Hannah options in Riley's chat · nothing is bought until you tap Pay"
+      "id": "d1130-antigravity",
+      "text": "3. 10:00 Cancel Antigravity (Gemini) unless you can switch the email",
+      "note": "Calendar reminder · check for a change-email option first"
     },
     {
-      "id": "d1127-drafts",
-      "text": "4. Send the follow-up drafts waiting in Riley's chat (if not sent)",
-      "note": "Voicemail and gatekeeper follow-ups (incl. Hyman, Neitzel, Rufo) + thank-you to Jim Bastian (Haro Bicycle)"
+      "id": "d1130-strong",
+      "text": "4. Rest of ★ Strong and Chapter 7 cards",
+      "note": "341s today: Nature's Corner Market 10 AM ET, LV Residential Care 1:30 PM ET"
     },
     {
-      "id": "d1127-stripe",
-      "text": "5. Mercor tax info: click Confirm information in Stripe (if not done)",
-      "note": "Nov 23 email in sullivanamy75 · check name, address, SSN/EIN and turn on e-delivery"
+      "id": "d1130-sbir",
+      "text": "5. New SBIR leads if time allows",
+      "note": "Agiltron · Ion Storage Systems · Cemvita · Intelligent Imaging Innovations · Equity Technology Group · numbers in Riley's chat, some unverified"
     },
     {
-      "id": "d1127-kids",
-      "text": "6. Kids with you from 3 PM",
-      "note": "End of project week"
+      "id": "d1130-drafts",
+      "text": "6. Send any follow-up drafts still waiting in Riley's chat",
+      "note": "Voicemail and gatekeeper follow-ups, plus the thank-you to Jim Bastian (Haro Bicycle)"
+    },
+    {
+      "id": "d1130-stripe",
+      "text": "7. Mercor tax info: click Confirm information in Stripe (if not done)",
+      "note": "Nov 23 email in sullivanamy75"
     }
   ],
   "quick": [
@@ -55,9 +60,14 @@
       "tag": "TOP PRIORITY",
       "tasks": [
         {
-          "id": "d1127-calls-lane",
+          "id": "d1130-calls-lane",
           "text": "Calls today 9 AM–2 PM (Call leads card)",
-          "note": "No call ticks logged 11/25–11/26 · 5 pre-bankruptcy first · ★ strong Ch 7s (Printing Research first) held to Mon 11/30 · Interise (Foley) can wait for Monday too"
+          "note": "Emerson Noble 9:00 · Printing Research 10:00 · 12 new SBIR leads at the bottom · 14 quiet leads archived"
+        },
+        {
+          "id": "d1130-sbir-lane",
+          "text": "12 new SBIR first emails went out this morning (9 Mercor, 3 micro1)",
+          "note": "Plus 9 follow-ups · watch for replies"
         },
         {
           "id": "d1125-haro-lane",
@@ -188,6 +198,11 @@
       "emoji": "🗂️",
       "name": "Admin",
       "tasks": [
+        {
+          "id": "d1201-boardy-lane",
+          "text": "Tue 12/1, 10 AM: intro call with Justin Ratcliff (Bizarre Bunny) via Boardy",
+          "note": "About co-producing or licensing Wizlings · their channel was still listed as upcoming on Nov 12"
+        },
         {
           "id": "d1125-mcleod-lane",
           "text": "7458 McLeod septic: wait for Shayna's numbered invoice and the plumber update",
@@ -341,52 +356,30 @@
       "tasks": [],
       "facts": [
         "Fiona got into the gifted program 🎉 (11/19) · the gifted teacher should be in touch",
-        "Today Fri 11/27 · kids with you from 3 PM"
+        "School's back Mon 11/30 after Thanksgiving break"
       ]
     }
   ],
   "week": [
     {
-      "day": "Fri",
-      "date": "11/27",
-      "items": [
-        "Black Friday",
-        "Calls 9 AM–2 PM",
-        "Kids with you from 3 PM"
-      ],
-      "today": true
-    },
-    {
-      "day": "Sat",
-      "date": "11/28",
-      "items": [],
-      "today": false
-    },
-    {
-      "day": "Sun",
-      "date": "11/29",
-      "items": [],
-      "trash": true,
-      "today": false
-    },
-    {
       "day": "Mon",
       "date": "11/30",
       "items": [
-        "Strong Ch 7 calls (Printing Research callback first)",
-        "Caribbean Roofing: Emerson Noble callback window opens (to Dec 4)",
-        "341s: LV Residential Care, Nature's Corner Market"
+        "Calls 9 AM–2 PM (Noble 9:00, Printing Research 10:00)",
+        "Cancel Antigravity, 10 AM",
+        "341s: Nature's Corner Market, LV Residential Care"
       ],
       "trash": true,
-      "today": false
+      "today": true
     },
     {
       "day": "Tue",
       "date": "12/1",
       "items": [
         "Newrez La Sombra mortgage due",
-        "Math tutoring with Heidi Clouse, 4:45 PM",
-        "341: Excel Photo"
+        "Intro call: Justin Ratcliff (Bizarre Bunny), 10 AM",
+        "341: Excel Photo, 1:30 PM CT",
+        "Math tutoring with Heidi Clouse, 4:45 PM"
       ],
       "trash": true,
       "today": false
@@ -395,11 +388,32 @@
       "day": "Wed",
       "date": "12/2",
       "items": [
-        "INSALA / Region 6 check-in (Giancarlo: wait and see on UST data-sale review)",
-        "Neon vs Claude/Codex subscription check, ~10 AM",
-        "341s: ARX, Printing Research"
+        "341s: Printing Research 9 AM CT, ARX 11 AM ET",
+        "INSALA / Region 6 check-in",
+        "Neon vs Claude/Codex subscription check, ~10 AM"
       ],
       "trash": true,
+      "today": false
+    },
+    {
+      "day": "Thu",
+      "date": "12/3",
+      "items": [],
+      "trash": true,
+      "today": false
+    },
+    {
+      "day": "Fri",
+      "date": "12/4",
+      "items": [
+        "Caribbean Roofing callback window ends"
+      ],
+      "today": false
+    },
+    {
+      "day": "Sat",
+      "date": "12/5",
+      "items": [],
       "today": false
     }
   ],
