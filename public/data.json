@@ -1,48 +1,58 @@
 {
-  "updated": "2026-11-30T07:40:00-05:00",
-  "heading": "Monday, Nov 30",
-  "kicker": "Back to school after Thanksgiving · calls 9 AM–2 PM · Printing Research 341 Wed",
-  "message": "Welcome back! The kids are at school, so it's a full calling day. Start with Emerson Noble at 9, then Printing Research at 10. Take a quick break at 10 to deal with Antigravity, and wrap calls by 2 💛",
+  "updated": "2026-12-01T07:27:33-05:00",
+  "heading": "Tuesday, Dec 1",
+  "kicker": "Calls 9 AM–1:55 PM · Boardy intro 10 · Sherri 11:30 · Excel Photo 341 today · Printing Research 341 Wed",
+  "message": "Happy December! Calls start at 9 with Markdom Plastics, with breaks for Justin at 10 and coffee with Sherri at 11:30. Try to reach Excel Photo before its 341 this afternoon 💛",
   "frog": {
-    "id": "d1130-calls",
-    "text": "Calls 9 AM–2 PM (Call leads card)",
-    "note": "Caribbean Roofing (Emerson Noble) 9:00 · Printing Research (Areya Holder Aurzada) 10:00, first in ★ Strong · then ★ Strong and Chapter 7 cards · wrap by 2 🐸"
+    "id": "d1201-calls",
+    "text": "Calls 9 AM–1:55 PM (Call leads card)",
+    "note": "Markdom Plastics 9:00 (Start here) · Boardy intro 10:00 and Sherri 11:30 are blocked · move Excel Photo earlier · Printing Research at the top of ★ Strong 🐸"
   },
   "today": [
     {
-      "id": "d1130-noble",
-      "text": "1. 9:00 Caribbean Roofing: Emerson Noble callback",
-      "note": "Callback window is Nov 30–Dec 4 · micro1 intake went out 11/11"
+      "id": "d1201-markdom",
+      "text": "1. 9:00 Start calling: Markdom Plastics",
+      "note": "Pre-bankruptcy Start-here block · 28 Chapter 7 calls on the list"
     },
     {
-      "id": "d1130-printing",
-      "text": "2. 10:00 Printing Research: Areya Holder Aurzada (Dallas)",
-      "note": "First in ★ Strong · her 341 is Wed 12/2, 9 AM CT"
+      "id": "d1201-boardy",
+      "text": "2. 10:00 Intro call: Justin Ratcliff (Bizarre Bunny) via Boardy",
+      "note": "Co-producing or licensing Wizlings"
     },
     {
-      "id": "d1130-antigravity",
-      "text": "3. 10:00 Cancel Antigravity (Gemini) unless you can switch the email",
-      "note": "Calendar reminder · check for a change-email option first"
+      "id": "d1201-excel",
+      "text": "3. Excel Photo Service: call before its 341 (2:30 PM ET today)",
+      "note": "Slotted at 1:25 PM on the list, so try it earlier"
     },
     {
-      "id": "d1130-strong",
-      "text": "4. Rest of ★ Strong and Chapter 7 cards",
-      "note": "341s today: Nature's Corner Market 10 AM ET, LV Residential Care 1:30 PM ET"
+      "id": "d1201-printing",
+      "text": "4. Printing Research: Areya Holder Aurzada",
+      "note": "Top of ★ Strong · her 341 is Wed 12/2, 9 AM CT"
     },
     {
-      "id": "d1130-sbir",
-      "text": "5. New SBIR leads if time allows",
-      "note": "Agiltron · Ion Storage Systems · Cemvita · Intelligent Imaging Innovations · Equity Technology Group · numbers in Riley's chat, some unverified"
+      "id": "d1201-sherri",
+      "text": "5. 11:30 Coffee with Sherri",
+      "note": "Calendar"
     },
     {
-      "id": "d1130-drafts",
-      "text": "6. Send any follow-up drafts still waiting in Riley's chat",
-      "note": "Voicemail and gatekeeper follow-ups, plus the thank-you to Jim Bastian (Haro Bicycle)"
+      "id": "d1201-strong",
+      "text": "6. Rest of ★ Strong and Chapter 7 cards, wrap by 1:55",
+      "note": "Gifford & Gifford 341 is Fri 12/4"
     },
     {
-      "id": "d1130-stripe",
-      "text": "7. Mercor tax info: click Confirm information in Stripe (if not done)",
-      "note": "Nov 23 email in sullivanamy75"
+      "id": "d1201-leadsrun",
+      "text": "7. Tell Riley: drafts or auto-send for data-broker emails?",
+      "note": "Today's 40-leads run paused · 13 follow-ups are queued"
+    },
+    {
+      "id": "d1201-newrez",
+      "text": "8. Newrez La Sombra mortgage due today",
+      "note": "$608.99 since Nov 1 · check it went out"
+    },
+    {
+      "id": "d1201-heidi",
+      "text": "9. 4:45 Math tutoring with Heidi Clouse",
+      "note": "Calendar"
     }
   ],
   "quick": [
@@ -60,13 +70,18 @@
       "tag": "TOP PRIORITY",
       "tasks": [
         {
-          "id": "d1130-calls-lane",
-          "text": "Calls today 9 AM–2 PM (Call leads card)",
-          "note": "Emerson Noble 9:00 · Printing Research 10:00 · 12 new SBIR leads at the bottom · 14 quiet leads archived"
+          "id": "d1201-calls-lane",
+          "text": "Calls today 9 AM–1:55 PM (Call leads card)",
+          "note": "Markdom Plastics 9:00 · Excel Photo before its 2:30 341 · Printing Research top of ★ Strong · Pace Industries archived after 3 tries"
+        },
+        {
+          "id": "d1201-leadsrun-lane",
+          "text": "Today's 40-leads run is paused: drafts or auto-send?",
+          "note": "Answer in Riley's chat · 13 follow-ups queued (Mindyra, Insala, KIHOMAC and others)"
         },
         {
           "id": "d1130-sbir-lane",
-          "text": "12 new SBIR first emails went out this morning (9 Mercor, 3 micro1)",
+          "text": "12 SBIR first emails went out 11/30 (9 Mercor, 3 micro1)",
           "note": "Plus 9 follow-ups · watch for replies"
         },
         {
@@ -362,27 +377,18 @@
   ],
   "week": [
     {
-      "day": "Mon",
-      "date": "11/30",
-      "items": [
-        "Calls 9 AM–2 PM (Noble 9:00, Printing Research 10:00)",
-        "Cancel Antigravity, 10 AM",
-        "341s: Nature's Corner Market, LV Residential Care"
-      ],
-      "trash": true,
-      "today": true
-    },
-    {
       "day": "Tue",
       "date": "12/1",
       "items": [
+        "Calls 9 AM–1:55 PM",
         "Newrez La Sombra mortgage due",
         "Intro call: Justin Ratcliff (Bizarre Bunny), 10 AM",
-        "341: Excel Photo, 1:30 PM CT",
+        "Coffee with Sherri, 11:30 AM",
+        "341: Excel Photo, 2:30 PM ET",
         "Math tutoring with Heidi Clouse, 4:45 PM"
       ],
       "trash": true,
-      "today": false
+      "today": true
     },
     {
       "day": "Wed",
@@ -406,13 +412,20 @@
       "day": "Fri",
       "date": "12/4",
       "items": [
-        "Caribbean Roofing callback window ends"
+        "Caribbean Roofing callback window ends",
+        "341: Gifford & Gifford"
       ],
       "today": false
     },
     {
       "day": "Sat",
       "date": "12/5",
+      "items": [],
+      "today": false
+    },
+    {
+      "day": "Sun",
+      "date": "12/6",
       "items": [],
       "today": false
     }
