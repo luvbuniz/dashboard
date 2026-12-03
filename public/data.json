@@ -1,63 +1,53 @@
 {
-  "updated": "2026-12-02T07:45:00-05:00",
-  "heading": "Wednesday, Dec 2",
-  "kicker": "Straight call day · Calls start 9 AM · Printing Research 341 10 AM ET · ARX 341 11 AM ET · Boardy moved to Thu 10:30",
-  "message": "Straight call day today. Start with Markdom Plastics at 9, then Caribbean Roofing. Two 341s this morning, so Printing Research and ARX are time-sensitive. Boardy moved to Thursday, so your morning is clear 💛",
+  "updated": "2026-12-03T07:26:00-05:00",
+  "heading": "Thursday, Dec 3",
+  "kicker": "Call day · Calls start 9 AM · micro1 onboarding 9:30 · Boardy intro 10:30 AM ET · Trash night",
+  "message": "Calls start at 9 with the Start-here block. micro1 Titan Optima onboarding at 9:30, then your Boardy intro with Justin Ratcliff at 10:30. Innventure is new on the list. Trash goes out after 5 tonight 💛",
   "frog": {
-    "id": "d1202-calls",
+    "id": "d1203-calls",
     "text": "Calls from 9 AM (Call leads card)",
-    "note": "Markdom Plastics 9:00 (Start here) · Caribbean Roofing 9:05 · Printing Research 10:05 · 27 Chapter 7 calls + 8 ★ Strong"
+    "note": "\"Start here\" pre-bankruptcy block 9:00 · 27 Chapter 7 calls, all with a trustee found · 123 follow-ups · 42 pre-bankruptcy leads open"
   },
   "today": [
     {
-      "id": "d1202-markdom",
-      "text": "1. 9:00 Start calling: Markdom Plastics",
-      "note": "Pre-bankruptcy Start-here block"
+      "id": "d1203-starthere",
+      "text": "1. 9:00 Start calling: the \"Start here\" block",
+      "note": "Pinned at the top of the Call leads card"
     },
     {
-      "id": "d1202-caribbean",
-      "text": "2. 9:05 Caribbean Roofing (Emerson Noble)",
-      "note": "First ★ Strong lead · his callback window runs through Fri 12/4"
+      "id": "d1203-caribbean",
+      "text": "2. Caribbean Roofing (Emerson Noble), if not reached yet",
+      "note": "His callback window ends Fri 12/4"
     },
     {
-      "id": "d1202-micro1",
-      "text": "3. 9:30 micro1 checks",
-      "note": "Slack transfer email went through? Is that job still open? Other onboarding projects (Titan Optima) · reminder in Riley's chat"
+      "id": "d1203-micro1",
+      "text": "3. 9:30 micro1: finish Titan Optima onboarding + the Slack merge, check Mercor",
+      "note": "Reminder fires in Riley's chat at 9:30"
     },
     {
-      "id": "d1202-printing",
-      "text": "4. 10:05 Printing Research: Areya Holder Aurzada",
-      "note": "Her 341 is today 9 AM CT (10 AM ET)"
+      "id": "d1203-boardy",
+      "text": "4. 10:30–11:00 Boardy intro: Justin Ratcliff (Bizarre Bunny)",
+      "note": "Small LA shop making AI commercials for brands · on both calendars"
     },
     {
-      "id": "d1202-neon",
-      "text": "5. ~10 AM Neon vs Claude/Codex subscription check",
-      "note": "From the week plan"
+      "id": "d1203-innventure",
+      "text": "5. Innventure (new Ch 11, filed 12/1, 169 employees)",
+      "note": "First email went to debtor counsel David Hurst (McDermott) · call window 10–2 ET · tagged Mercor"
     },
     {
-      "id": "d1202-arx",
-      "text": "6. ARX: 341 today 11 AM ET",
-      "note": "Reach the trustee around the hearing"
+      "id": "d1203-bunidata",
+      "text": "6. Send the 5 bunidata.com warm-up emails (if not sent)",
+      "note": "Drafts ready in Riley's chat · Riley retries the buniadvisory.com Workspace checkout at 10 AM"
     },
     {
-      "id": "d1202-insala",
-      "text": "7. INSALA / UST Region 6 check-in",
-      "note": "Planned for today with Giancarlo · favor non-PII data"
+      "id": "d1203-strong",
+      "text": "7. Rest of ★ Strong and Chapter 7 cards",
+      "note": "Gifford & Gifford Construction 341 is Fri 12/4, 10:40 AM ET · Stokhos Capital Fund I 341 Mon 12/7, 9:50 AM ET"
     },
     {
-      "id": "d1202-daily40",
-      "text": "8. New Daily 40 leads: best call windows",
-      "note": "SEA Ltd (Dan Buss), RESPEC (Whitney Faulkner), ATI (Landin Fisher) 10–2 · TAPCO (Michael Long) 11–3 · Relativity Space (Josh Brost) 1–5 · numbers on the call list"
-    },
-    {
-      "id": "d1202-blocked",
-      "text": "9. Tell Riley: retry 3 blocked follow-ups?",
-      "note": "Sierra Lobo, MicroSeismic, Ultramet · would need an approval card"
-    },
-    {
-      "id": "d1202-strong",
-      "text": "10. Rest of ★ Strong and Chapter 7 cards",
-      "note": "Gifford & Gifford 341 is Fri 12/4, 1:30 PM ET"
+      "id": "d1203-trash",
+      "text": "8. After 5 PM: trash out",
+      "note": "2 bags max"
     }
   ],
   "quick": [
@@ -65,7 +55,8 @@
     "Reply to Lea Cathey's Etsy message (10 min)",
     "Call about the $780 HOA check, Nevada's Finest (10 min)",
     "Add Newhouse's Google Voice number to the Pharaoh Oil & Gas card (2 min)",
-    "Monthly Pibank / E*Trade check (10 min)"
+    "Monthly Pibank / E*Trade check (10 min)",
+    "Tell Riley: retry the 3 blocked follow-ups? Sierra Lobo, MicroSeismic, Ultramet (2 min)"
   ],
   "lanes": [
     {
@@ -75,14 +66,14 @@
       "tag": "TOP PRIORITY",
       "tasks": [
         {
-          "id": "d1202-calls-lane",
+          "id": "d1203-calls-lane",
           "text": "Calls today from 9 AM (Call leads card)",
-          "note": "Markdom Plastics 9:00 · Printing Research 341 10 AM ET · ARX 341 11 AM ET · 19 no-reply leads archived today"
+          "note": "27 Chapter 7 calls · 123 follow-ups · no call ticks logged since 11/24"
         },
         {
-          "id": "d1202-daily40-lane",
-          "text": "Daily 40 on 12/2: 44 follow-ups + 21 new first emails sent",
-          "note": "All healthy 10+ yr companies, none DoD-heavy (17 Mercor, 4 micro1) · bounces: Knight Aerospace, ECS"
+          "id": "d1203-daily40-lane",
+          "text": "Daily 40 on 12/3: 1 new first email + 39 follow-ups sent",
+          "note": "New: Innventure (Ch 11, Orlando) · routine now uses free Apollo email credits first, Treg as fallback"
         },
         {
           "id": "d1201-cad-lane",
@@ -156,7 +147,7 @@
         },
         {
           "id": "d1112-caribbean-lane",
-          "text": "Caribbean Roofing: Emerson Noble callback window ends Fri 12/4",
+          "text": "Caribbean Roofing: Emerson Noble callback window ends tomorrow, Fri 12/4",
           "note": "Follow-up with micro1 intake sent 11/11 · 341 was set for 11/25, may have moved to December"
         },
         {
@@ -171,7 +162,7 @@
         },
         {
           "id": "d1110-giancarlo-lane",
-          "text": "INSALA: on hold pending UST Region 6 position; check in today",
+          "text": "INSALA: on hold pending UST Region 6 position",
           "note": "Giancarlo called back 12:32 PM ET. They would probably need a motion to sell; he thinks UST may object, but wait and see. Favor non-PII data (code, docs, content)."
         },
         {
@@ -225,8 +216,13 @@
       "tasks": [
         {
           "id": "d1203-boardy-lane",
-          "text": "Thu 12/3, 10:30 AM: Boardy intro with Justin Ratcliff (Bizarre Bunny)",
-          "note": "Moved from Tue · RSVP the Buni calendar invite if not done"
+          "text": "Today 10:30 AM: Boardy intro with Justin Ratcliff (Bizarre Bunny)",
+          "note": "RSVP the Buni calendar invite if not done"
+        },
+        {
+          "id": "d1203-workspace-lane",
+          "text": "buniadvisory.com Google Workspace: Riley retries checkout today, 10 AM",
+          "note": "Paused last night so Google doesn't flag it"
         },
         {
           "id": "d1201-aibani-nv-lane",
@@ -392,33 +388,22 @@
   ],
   "week": [
     {
-      "day": "Wed",
-      "date": "12/2",
-      "items": [
-        "Calls from 9 AM",
-        "341s: Printing Research 10 AM ET, ARX 11 AM ET",
-        "micro1 checks, 9:30 AM",
-        "Neon vs Claude/Codex subscription check, ~10 AM",
-        "INSALA / Region 6 check-in"
-      ],
-      "trash": true,
-      "today": true
-    },
-    {
       "day": "Thu",
       "date": "12/3",
       "items": [
+        "Calls from 9 AM",
+        "micro1 Titan Optima onboarding, 9:30 AM",
         "Boardy intro: Justin Ratcliff (Bizarre Bunny), 10:30 AM"
       ],
       "trash": true,
-      "today": false
+      "today": true
     },
     {
       "day": "Fri",
       "date": "12/4",
       "items": [
         "Caribbean Roofing callback window ends",
-        "341: Gifford & Gifford, 1:30 PM ET",
+        "341: Gifford & Gifford, 10:40 AM ET",
         "Wizlings Ep11 on TikTok, 7 PM"
       ],
       "today": false
@@ -441,9 +426,17 @@
       "date": "12/7",
       "items": [
         "Weekly Grok Bot usage check, 9 AM (resets 6:37 PM)",
+        "341: Stokhos Capital Fund I (Zoom), 9:50 AM ET",
         "Submit Stackadoo to Amazon Appstore, 10 AM",
         "Submit Stackadoo PWA to Microsoft Store, 10:30 AM"
       ],
+      "trash": true,
+      "today": false
+    },
+    {
+      "day": "Tue",
+      "date": "12/8",
+      "items": [],
       "trash": true,
       "today": false
     }
