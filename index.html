@@ -1139,7 +1139,7 @@ import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tz
   let lastCt = null;
   async function loadCalls(passTry) {
     let enc = null;
-    try { const r = await fetch("./calls.enc.json?t=" + Date.now(), { cache: "no-store" }); if (r.ok) { enc = await r.json(); save(ENC_KEY, enc); } } catch {}
+    try { const r = await fetch((document.documentElement.getAttribute("data-root") || "./") + "calls.enc.json?t=" + Date.now(), { cache: "no-store" }); if (r.ok) { enc = await r.json(); save(ENC_KEY, enc); } } catch {}
     if (!enc) enc = load(ENC_KEY, null);
     if (!enc || !enc.ct) { secret = null; lockState = "none"; renderCalls(); return; }
     const pass = passTry ?? localStorage.getItem(PASS_KEY);
@@ -1941,6 +1941,7 @@ import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tz
   }
   window.addEventListener("hashchange", route);
   const FM_KEY = "amy-day-v2-focus", FMI_KEY = "amy-day-v2-focusid";
+  const homeHref = document.documentElement.getAttribute("data-root") || "#";
   let focusMode = (() => { const v = localStorage.getItem(FM_KEY); return v == null ? window.matchMedia("(max-width:480px), (orientation:landscape) and (max-height:520px)").matches : v === "1"; })();
   setTimeout(route, 0);
   let focusId = localStorage.getItem(FMI_KEY) || "", focusOrder = null, focusOrderTab = "";
@@ -1991,7 +1992,7 @@ import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tz
     return out;
   }
   function listSearchHtml() {
-    const home = callPage ? '<a class="home" href="#" title="Back to dashboard" style="font-size:22px;text-decoration:none;color:var(--muted);padding:0 6px">🏠</a>' : "";
+    const home = callPage ? '<a class="home" href="' + homeHref + '" title="Back to dashboard" style="font-size:22px;text-decoration:none;color:var(--muted);padding:0 6px">🏠</a>' : "";
     return '<div class="clist-find fmtop">' + home + '<div class="callfind" role="search"><label for="callq">Search company or contact</label>' +
       '<input id="callq" type="search" enterkeyhint="search" inputmode="search" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="Search company or contact" aria-autocomplete="list" aria-controls="callhits" aria-expanded="false" value="' + esc(callQuery) + '">' +
       '<button type="button" class="qclear" id="callqclear"' + (String(callQuery).trim() ? "" : " hidden") + '>Clear</button>' +
@@ -2122,7 +2123,7 @@ import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tz
     const pos = showingArchive
       ? '<div class="fmpos">Archived · <b>' + attemptTotal(c, done) + '</b> attempts<br>Off the calling queue</div>'
       : '<div class="fmpos">Lead <b>' + (i + 1) + '</b> of ' + focusOrder.length + '<br>' + left + ' left' + (c && c.pin ? ' · 📌' : "") + '</div>';
-    const top = '<div class="fmtop">' + find + '<div class="fmtop-nav">' + (callPage ? '<a class="home" href="#" title="Back to dashboard">🏠</a>' : "") + pos +
+    const top = '<div class="fmtop">' + find + '<div class="fmtop-nav">' + (callPage ? '<a class="home" href="' + homeHref + '" title="Back to dashboard">🏠</a>' : "") + pos +
       (archN ? '<button type="button" id="archbtn"' + (archiveBrowse ? ' class="nx"' : "") + '>Archive (' + archN + ')</button>' : "") +
       '<button type="button" data-fmgo="-1"' + (!focusOrder.length || (!showingArchive && i === 0) ? " disabled" : "") + '>◀ Prev</button><button type="button" class="nx" data-fmgo="1"' + (!focusOrder.length || (!showingArchive && i === focusOrder.length - 1) ? " disabled" : "") + '>Next ▶</button></div></div>';
     if (archiveBrowse) {
@@ -2511,7 +2512,7 @@ import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tz
 
   async function boot() {
     try {
-      const r = await fetch("./data.json?t=" + Date.now(), { cache: "no-store" });
+      const r = await fetch((document.documentElement.getAttribute("data-root") || "./") + "data.json?t=" + Date.now(), { cache: "no-store" });
       data = await r.json(); save("amy-day-v2-data", data);
     } catch { data = load("amy-day-v2-data", null); }
     render(); pullState(); loadCalls();
@@ -2519,7 +2520,7 @@ import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tz
   boot();
   document.addEventListener("visibilitychange", () => { if (!document.hidden) { boot(); } });
   window.addEventListener("online", flush);
-  if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(() => {});
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register((document.documentElement.getAttribute("data-root") || "./") + "sw.js").catch(() => {});
 })();
 </script>
 </body>
