@@ -1,56 +1,57 @@
 {
-  "updated": "2026-12-03T07:26:00-05:00",
-  "heading": "Thursday, Dec 3",
-  "kicker": "Call day · Calls start 9 AM · micro1 onboarding 9:30 · Boardy intro 10:30 AM ET · Trash night",
-  "message": "Calls start at 9 with the Start-here block. micro1 Titan Optima onboarding at 9:30, then your Boardy intro with Justin Ratcliff at 10:30. Innventure is new on the list. Trash goes out after 5 tonight 💛",
+  "updated": "2026-12-04T07:45:00-05:00",
+  "heading": "Friday, Dec 4",
+  "kicker": "Call day · Calls start 9 AM · Gifford & Gifford 341 at 10:40 · Kids to David's at 3 · No trash tonight",
+  "message": "Calls start at 9 with the Start-here block, and today is Emerson Noble's last callback day. Gifford & Gifford's 341 is at 10:40. Kids go to David's this afternoon, and Friday is not a trash night 💛",
   "frog": {
-    "id": "d1203-calls",
+    "id": "d1204-calls",
     "text": "Calls from 9 AM (Call leads card)",
-    "note": "\"Start here\" pre-bankruptcy block 9:00 · 27 Chapter 7 calls, all with a trustee found · 123 follow-ups · 42 pre-bankruptcy leads open"
+    "note": "\"Start here\" block first · 27 Chapter 7 calls (25 with a verified trustee, 4 direct lines) · 42 pre-bankruptcy leads open"
   },
   "today": [
     {
-      "id": "d1203-starthere",
+      "id": "d1204-starthere",
       "text": "1. 9:00 Start calling: the \"Start here\" block",
-      "note": "Pinned at the top of the Call leads card"
+      "note": "Vega Cloud (Barry Davidson, receiver), The Blade (Isabel Sloan), Pixelle (Karen Jacques), NIC Global (Troy Wood), Markdom (Jason Nichols)"
     },
     {
-      "id": "d1203-caribbean",
-      "text": "2. Caribbean Roofing (Emerson Noble), if not reached yet",
-      "note": "His callback window ends Fri 12/4"
+      "id": "d1204-caribbean",
+      "text": "2. Caribbean Roofing (Emerson Noble): last day of his callback window",
+      "note": "You left a VM 12/3 · follow-up draft is in Riley's chat if not sent"
     },
     {
-      "id": "d1203-micro1",
-      "text": "3. 9:30 micro1: finish Titan Optima onboarding + the Slack merge, check Mercor",
-      "note": "Reminder fires in Riley's chat at 9:30"
+      "id": "d1204-gifford",
+      "text": "3. 10:40 AM ET: Gifford & Gifford Construction 341",
+      "note": "Chapter 7"
     },
     {
-      "id": "d1203-boardy",
-      "text": "4. 10:30–11:00 Boardy intro: Justin Ratcliff (Bizarre Bunny)",
-      "note": "Small LA shop making AI commercials for brands · on both calendars"
+      "id": "d1204-ch7",
+      "text": "4. Rest of the Chapter 7 and ★ Strong cards",
+      "note": "Burke Neurological is held off the dial list (warm CDx contact) · Stokhos Capital Fund I 341 Mon 12/7, 9:50 AM ET"
     },
     {
-      "id": "d1203-innventure",
-      "text": "5. Innventure (new Ch 11, filed 12/1, 169 employees)",
-      "note": "First email went to debtor counsel David Hurst (McDermott) · call window 10–2 ET · tagged Mercor"
+      "id": "d1204-micro1",
+      "text": "5. micro1 Titan Optima: keep after JC/support for the Hubstaff invite",
+      "note": "You're in the experts Slack now (12/3)"
     },
     {
-      "id": "d1203-bunidata",
-      "text": "6. Send the 5 bunidata.com warm-up emails (if not sent)",
-      "note": "Drafts ready in Riley's chat · Riley retries the buniadvisory.com Workspace checkout at 10 AM"
+      "id": "d1204-boardy",
+      "text": "6. Point Justin Ratcliff (Bizarre Bunny) at @Wizlings and @Stackadoo",
+      "note": "He's sending the co-exploitation agreement · next call Mon or Tue, maybe with co-founder Tim"
     },
     {
-      "id": "d1203-strong",
-      "text": "7. Rest of ★ Strong and Chapter 7 cards",
-      "note": "Gifford & Gifford Construction 341 is Fri 12/4, 10:40 AM ET · Stokhos Capital Fund I 341 Mon 12/7, 9:50 AM ET"
+      "id": "d1204-snorkel",
+      "text": "7. Snorkel RemoFirst setup (profile, ID/banking, Veremark check)",
+      "note": "Hard deadline Fri 12/11 or Snorkel cuts off access"
     },
     {
-      "id": "d1203-trash",
-      "text": "8. After 5 PM: trash out",
-      "note": "2 bags max"
+      "id": "d1204-kids",
+      "text": "8. 3 PM: kids go to David's",
+      "note": "Calendar: Daddy with Kids"
     }
   ],
   "quick": [
+    "Send Justin your @Wizlings and @Stackadoo links (2 min)",
     "Check for Kolegend's replacement cover tracking email (5 min)",
     "Reply to Lea Cathey's Etsy message (10 min)",
     "Call about the $780 HOA check, Nevada's Finest (10 min)",
@@ -66,14 +67,14 @@
       "tag": "TOP PRIORITY",
       "tasks": [
         {
-          "id": "d1203-calls-lane",
+          "id": "d1204-calls-lane",
           "text": "Calls today from 9 AM (Call leads card)",
-          "note": "27 Chapter 7 calls · 123 follow-ups · no call ticks logged since 11/24"
+          "note": "27 Chapter 7 calls · 0 calls logged on 12/3, so the uncalled ones rolled to the top"
         },
         {
-          "id": "d1203-daily40-lane",
-          "text": "Daily 40 on 12/3: 1 new first email + 39 follow-ups sent",
-          "note": "New: Innventure (Ch 11, Orlando) · routine now uses free Apollo email credits first, Treg as fallback"
+          "id": "d1204-daily40-lane",
+          "text": "Daily 40: bunidata.com joins the routine Mon 12/7 at 10 a day",
+          "note": "15/day week of 12/14, then 20, then 25 · never past 30 without asking · bunillc covers the rest (~40 total) · auto-pauses on >2% bounces"
         },
         {
           "id": "d1201-cad-lane",
@@ -147,8 +148,8 @@
         },
         {
           "id": "d1112-caribbean-lane",
-          "text": "Caribbean Roofing: Emerson Noble callback window ends tomorrow, Fri 12/4",
-          "note": "Follow-up with micro1 intake sent 11/11 · 341 was set for 11/25, may have moved to December"
+          "text": "Caribbean Roofing: Emerson Noble callback window ends today, Fri 12/4",
+          "note": "VM left 12/3 · follow-up with micro1 intake sent 11/11"
         },
         {
           "id": "d1113-cyberdive-lane",
@@ -215,14 +216,9 @@
       "name": "Admin",
       "tasks": [
         {
-          "id": "d1203-boardy-lane",
-          "text": "Today 10:30 AM: Boardy intro with Justin Ratcliff (Bizarre Bunny)",
-          "note": "RSVP the Buni calendar invite if not done"
-        },
-        {
-          "id": "d1203-workspace-lane",
-          "text": "buniadvisory.com Google Workspace: Riley retries checkout today, 10 AM",
-          "note": "Paused last night so Google doesn't flag it"
+          "id": "d1204-boardy-lane",
+          "text": "Bizarre Bunny (Justin Ratcliff): watch for the Wizlings co-exploitation agreement",
+          "note": "Plus process/package details, Tradie Roo page, investor materials · follow-up call Mon or Tue"
         },
         {
           "id": "d1201-aibani-nv-lane",
@@ -272,7 +268,8 @@
       ],
       "facts": [
         "Working from Panera for a few days (master toilet; maintenance won't come while she's home)",
-        "Trash: out after 5 PM, Sun–Thu, 2 bags max. Friday is not a trash night."
+        "Trash: out after 5 PM, Sun–Thu, 2 bags max. Friday is not a trash night.",
+        "buniadvisory.com inboxes parked as a spare for now · bunidata ~$8.40/mo after its trial, no paid warm-up"
       ]
     },
     {
@@ -292,9 +289,14 @@
       "name": "AI training",
       "tasks": [
         {
+          "id": "d1204-snorkel-lane",
+          "text": "Snorkel RemoFirst migration: finish by Fri 12/11",
+          "note": "Profile, ID/banking, Veremark check · keeps access to ~$33–50/hr work"
+        },
+        {
           "id": "d1118-micro1-lane",
-          "text": "micro1 project: waiting on the background check and Hubstaff invite",
-          "note": "Contract signed · invites go to amsu0648@expert.micro1.ai · ask support to resend · Hubstaff and Slack go on the Acer only"
+          "text": "micro1 Titan Optima: still waiting on the Hubstaff invite",
+          "note": "Contract live since 11/17 · in the experts Slack 12/3 · asked JC/support · Hubstaff and Slack go on the Acer only"
         },
         {
           "id": "d1028-mercor-interview",
@@ -313,7 +315,9 @@
       ],
       "facts": [
         "Mercor Project Odin is paused (as of 11/3) · open to other Mercor AI training jobs",
-        "micro1 Voice Coach not certified — Voice Recording interview still open"
+        "micro1 Voice Coach not certified — Voice Recording interview still open",
+        "Mercor Rubrics Expert ($85–110/hr) and Paid Opinion Surveys applied 12/3, waiting on review",
+        "Handshake Spectra and Topaz paused (12/1, 12/2) · they'll invite you back"
       ]
     },
     {
@@ -382,36 +386,31 @@
       "tasks": [],
       "facts": [
         "Fiona got into the gifted program 🎉 (11/19) · the gifted teacher should be in touch",
-        "School's back Mon 11/30 after Thanksgiving break"
+        "School's back Mon 11/30 after Thanksgiving break",
+        "Daddy with Kids starts Fri 12/4, 3 PM · call the kids Tue and Thu 7:15 PM (text David first)",
+        "Sat 12/5, 8 AM: PTO Santa Workshop Family Event"
       ]
     }
   ],
   "week": [
     {
-      "day": "Thu",
-      "date": "12/3",
-      "items": [
-        "Calls from 9 AM",
-        "micro1 Titan Optima onboarding, 9:30 AM",
-        "Boardy intro: Justin Ratcliff (Bizarre Bunny), 10:30 AM"
-      ],
-      "trash": true,
-      "today": true
-    },
-    {
       "day": "Fri",
       "date": "12/4",
       "items": [
-        "Caribbean Roofing callback window ends",
+        "Calls from 9 AM",
         "341: Gifford & Gifford, 10:40 AM ET",
+        "Caribbean Roofing callback window ends",
+        "Kids to David's, 3 PM",
         "Wizlings Ep11 on TikTok, 7 PM"
       ],
-      "today": false
+      "today": true
     },
     {
       "day": "Sat",
       "date": "12/5",
-      "items": [],
+      "items": [
+        "PTO Santa Workshop Family Event, 8 AM"
+      ],
       "today": false
     },
     {
@@ -428,7 +427,9 @@
         "Weekly Grok Bot usage check, 9 AM (resets 6:37 PM)",
         "341: Stokhos Capital Fund I (Zoom), 9:50 AM ET",
         "Submit Stackadoo to Amazon Appstore, 10 AM",
-        "Submit Stackadoo PWA to Microsoft Store, 10:30 AM"
+        "Submit Stackadoo PWA to Microsoft Store, 10:30 AM",
+        "Daily 40 starts sending 10/day from bunidata",
+        "Santa Workshop classroom visits"
       ],
       "trash": true,
       "today": false
@@ -436,6 +437,15 @@
     {
       "day": "Tue",
       "date": "12/8",
+      "items": [
+        "Call kids, 7:15 PM (text David first)"
+      ],
+      "trash": true,
+      "today": false
+    },
+    {
+      "day": "Wed",
+      "date": "12/9",
       "items": [],
       "trash": true,
       "today": false
