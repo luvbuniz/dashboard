@@ -340,6 +340,26 @@
     .ltabs { display:flex; gap:6px; flex-wrap:wrap; margin:8px 0; }
     .ltab { background:var(--panel); color:var(--ink); border:1px solid var(--line); border-radius:8px; font:inherit; font-size:14px; padding:8px 12px; min-height:40px; cursor:pointer; }
     .ltab.on { background:var(--copper); border-color:var(--copper); color:#fff; font-weight:600; }
+    .ltab .tn { font-size:12px; opacity:.85; margin-left:4px; }
+    .viewbar { margin:6px 0 10px; }
+    .bseg { display:flex; gap:8px; flex-wrap:wrap; margin:6px 0; }
+    .bbtn { flex:1 1 180px; background:var(--panel); color:var(--ink); border:1px solid var(--line); border-radius:10px; font:inherit; font-size:15px; padding:10px 12px; min-height:46px; cursor:pointer; text-align:center; -webkit-tap-highlight-color:transparent; }
+    .bbtn b { margin-left:6px; font-size:16px; }
+    .bbtn.on { background:var(--copper); border-color:var(--copper); color:#fff; font-weight:600; }
+    .sortnote { margin:2px 0 4px; font-size:12.5px; color:var(--muted); }
+    .emailc { display:flex; align-items:center; gap:8px; font-size:12.5px; color:var(--muted); margin:4px 0; min-height:28px; }
+    .emailc input { width:18px; height:18px; }
+    .badge.cb { background:var(--elev); color:var(--muted); border-style:dashed; }
+    @media (max-width:700px) {
+      .ltabs { flex-wrap:nowrap; overflow-x:auto; -webkit-overflow-scrolling:touch; padding-bottom:2px; }
+      .ltab { white-space:nowrap; flex:0 0 auto; min-height:38px; padding:6px 10px; font-size:13.5px; }
+      .bseg { flex-wrap:nowrap; gap:6px; }
+      .bbtn { flex:1 1 0; min-height:42px; font-size:14px; padding:6px 6px; }
+      .sortbar { flex-wrap:nowrap; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+      .sortbar .schip { white-space:nowrap; flex:0 0 auto; }
+      .sortnote { font-size:12px; }
+    }
+    .ltlabel.early { background:#fff3e0; border:1px solid #e0a040; border-radius:999px; padding:1px 8px; }
     #pomo { position:fixed; top:env(safe-area-inset-top, 0px); left:16px; right:16px; max-width:1080px; margin:0 auto; z-index:80; background:#1d1a17; color:#f4ece4; border:1px solid #e8792b; border-radius:10px; padding:5px 10px; box-shadow:0 2px 8px rgba(0,0,0,.35); box-sizing:border-box; }
     #pomo.brk { background:#163226; border-color:#3fae7a; }
     #pomo .prow { display:flex; flex-wrap:wrap; align-items:center; gap:4px 10px; }
@@ -396,6 +416,7 @@
 <div id="undotoast" role="status"><span id="undotext">Deleted</span><button type="button" id="undobtn">Undo</button></div>
 <script type="module">
 import { attemptArchived, attemptBadgeText, attemptNote, attemptTotal } from "./src/call-attempts.js";
+import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tzGroupLabel } from "./src/lead-views.js";
 (() => {
   const API = "https://amy-dashboard-ticks.sullivanamy75.workers.dev";
   const DONE_KEY = "amy-day-v2-done", OUT_KEY = "amy-day-v2-outbox";
@@ -940,11 +961,15 @@ import { attemptArchived, attemptBadgeText, attemptNote, attemptTotal } from "./
     const info = localTimeInfo(c, at);
     return info.status === "now" || info.status === "unknown";
   }
+  function ltText(info) {   // 12/4: say it in words, not just a colour: "⏰ Too early · 6:12 AM PT"
+    if (!info || !info.label) return "";
+    return info.status === "early" ? "⏰ Too early · " + info.label : info.status === "late" ? "After hours · " + info.label : info.label;
+  }
   function localTimeHtml(c) {
     const info = localTimeInfo(c);
     if (!info.label) return "";
-    const tip = info.status === "early" ? "Too early to call" : info.status === "late" ? "After hours" : "Local time";
-    return '<span class="ltlabel ' + info.status + '" title="' + tip + '">' + esc(info.label) + "</span>";
+    const tip = info.status === "early" ? "Too early to call (before 9:00 AM their time)" : info.status === "late" ? "After hours (after 5:00 PM their time)" : "Local time";
+    return '<span class="ltlabel ' + info.status + '" title="' + tip + '">' + esc(ltText(info)) + "</span>";
   }
   function kdBadge(c) {
 
@@ -963,6 +988,56 @@ import { attemptArchived, attemptBadgeText, attemptNote, attemptTotal } from "./
     const fts = (c) => { const t = Date.parse(c.filed || ""); return isNaN(t) ? 0 : t; };
     const rank = (c) => { if (callDone(c)) return [3, 0]; if (c.pin) return [-1, +c.pin || 0]; if (c.prior_called) return [2.5, 0]; const k = keyDate(c); if (k && k.state === "soon") return [0, k.x.t]; return [1, -fts(c)]; };
     return list.map((c, i) => ({ c, i, r: rank(c) })).sort((a, b) => a.r[0] - b.r[0] || a.r[1] - b.r[1] || a.i - b.i).map((o) => o.c);
+  }
+  // ---- 12/4 (Amy): "Contacted before" split + sorts on every tab (logic in src/lead-views.js) ----
+  const SORT_KEY = "amy-day-v2-leadsort", EMAILC_KEY = "amy-day-v2-emailcontacted";
+  let sortMode = (() => { const v = localStorage.getItem(SORT_KEY); return SORT_MODES.some(([k]) => k === v) ? v : "smart"; })();
+  let emailCounts = localStorage.getItem(EMAILC_KEY) === "1";   // off: a cold first email alone is not "contacted"
+  let bucketView = "new";                                       // "new" | "contacted"; always opens on the uncontacted list
+  const splitOn = () => listTab !== "callback" && !callTokens(callQuery).length;
+  const leadBucket = (c) => bucketOf(c, done, { countEmail: emailCounts });
+  const inView = (c) => !splitOn() || leadBucket(c) === bucketView;
+  const viewDeps = () => ({ callDone, keyDate, tzInfo: (c) => localTimeInfo(c), now: Date.now() });
+  const sortLeads = (list) => sortMode === "smart" ? list : sortCalls(list, sortMode, viewDeps());
+  const SORT_NOTE = {
+    smart: "Best order: pinned first, then court dates in the next 7 days, then newest filings first.",
+    urgent: "Most urgent: soonest 341 meeting / hearing / deadline first. Leads with no court date follow, newest first.",
+    filed: "Newest filed: most recent case filing first. Leads with no filing date follow, newest added first.",
+    added: "Newest added: most recently added leads first (date comes from the lead's id).",
+    tz: "Time zone: open-now zones first (East closes first), then too-early zones in the order they open, then after hours and unknown.",
+  };
+  function contactBadge(c) {
+    if (listTab === "callback" || leadBucket(c) !== "contacted") return "";
+    const r = contactInfo(c, done).reasons;
+    return '<span class="badge cb" title="Why this is in Contacted before">📞 Contacted before' + (r.length ? " · " + esc(r[0]) : "") + '</span>';
+  }
+  function viewBarHtml(newN, contN) {
+    let h = '<div class="viewbar">';
+    if (splitOn() || (listTab !== "callback")) {
+      h += '<div class="bseg" role="group" aria-label="Contact status">' +
+        '<button type="button" class="bbtn' + (bucketView === "new" ? " on" : "") + '" data-bucket="new">🆕 Not contacted yet <b>' + newN + '</b></button>' +
+        '<button type="button" class="bbtn' + (bucketView === "contacted" ? " on" : "") + '" data-bucket="contacted">📞 Contacted before <b>' + contN + '</b></button></div>';
+    }
+    h += '<div class="statebar sortbar" role="toolbar" aria-label="Sort leads"><span class="slabel">Sort</span>' +
+      SORT_MODES.map(([k, l]) => '<button type="button" class="schip' + (sortMode === k ? " on" : "") + '" data-sort="' + k + '">' + esc(l) + '</button>').join("") + '</div>';
+    h += '<div class="cline sortnote">' + esc(SORT_NOTE[sortMode] || "") + '</div>';
+    if (listTab !== "callback") h += '<label class="emailc"><input type="checkbox" id="emailcount"' + (emailCounts ? " checked" : "") + '> Also count leads I have only emailed as contacted</label>';
+    return h + '</div>';
+  }
+  function flatSortedHtml(list) {   // non-default sort: one flat list (or time-zone groups); "Extra" leads stay folded below
+    const main = [], extra = [];
+    for (const c of list) (/^Extra/.test(c.section || "") ? extra : main).push(c);
+    let h = "";
+    const body = (arr) => {
+      const sorted = sortLeads(arr);
+      if (sortMode !== "tz") return ch7Div(sorted);
+      const order = [], g = {};
+      for (const c of sorted) { const k = tzGroupKey(c, viewDeps()); if (!g[k]) { g[k] = []; order.push(k); } g[k].push(c); }
+      return order.map((k) => '<div class="csec">' + esc(tzGroupLabel(k, g[k][0] ? localTimeInfo(g[k][0]) : null)) + " (" + g[k].length + ")</div>" + ch7Div(g[k])).join("");
+    };
+    if (main.length) h += body(main);
+    if (extra.length) h += '<details id="extra-det"' + (extraOpen ? " open" : "") + '><summary class="csec">Extra – only if on a roll (' + extra.length + ")</summary>" + body(extra) + "</details>";
+    return h;
   }
   function md(text) {
     const inl = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
@@ -1011,7 +1086,7 @@ import { attemptArchived, attemptBadgeText, attemptNote, attemptTotal } from "./
       '<div class="call-h">' + (c.time ? '<span class="ctime">' + esc(c.time) + '</span>' : "") +
         '<span class="cname">' + esc(c.name || c.company || "") + '</span>' + (c.role ? '<span class="crole">' + esc(c.role) + '</span>' : "") + localTimeHtml(c) + '</div>' +
       (c.company && c.name ? '<div class="ccomp">' + esc(c.company) + '</div>' : "") +
-      '<div class="badges">' + kdBadge(c) + stateBadge(c) + emailStatusBadge(c) + (urgent ? '<span class="badge urg">URGENT</span>' : "") +
+      '<div class="badges">' + kdBadge(c) + stateBadge(c) + contactBadge(c) + emailStatusBadge(c) + (urgent ? '<span class="badge urg">URGENT</span>' : "") +
         (c.chapter ? '<span class="badge ch">' + esc(c.chapter) + '</span>' : "") +
         (c.big_upside ? '<span class="badge ok">Big upside</span>' : "") +
         (c.fit ? '<span class="badge fit fit-' + esc(String(c.fit).toLowerCase()) + '">Fit: ' + esc(c.fit) + '</span>' : "") +
@@ -1245,7 +1320,7 @@ import { attemptArchived, attemptBadgeText, attemptNote, attemptTotal } from "./
   let extraOpen = false;
   let hoursOpen = false;
   const LTAB_KEY = "amy-day-v2-listtab";
-  let listTab = localStorage.getItem(LTAB_KEY) || "main";
+  let listTab = localStorage.getItem(LTAB_KEY) || "ch7";
   document.addEventListener("change", (e) => {
     if (!e.target || e.target.id !== "statesel") return;
     const v = e.target.value || "all";
@@ -1256,6 +1331,19 @@ import { attemptArchived, attemptBadgeText, attemptNote, attemptTotal } from "./
   document.addEventListener("click", (e) => {
     const b = e.target.closest && e.target.closest("[data-ltab]"); if (!b) return;
     listTab = b.dataset.ltab; try { localStorage.setItem(LTAB_KEY, listTab); } catch {}
+    renderCalls();
+  });
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest && e.target.closest("[data-bucket], [data-sort]"); if (!b) return;
+    if (b.dataset.bucket) bucketView = b.dataset.bucket;
+    if (b.dataset.sort) { sortMode = b.dataset.sort; try { localStorage.setItem(SORT_KEY, sortMode); } catch {} }
+    focusId = ""; focusOrder = null;   // one-at-a-time mode starts at the top of the new order
+    renderCalls();
+  });
+  document.addEventListener("change", (e) => {
+    if (!e.target || e.target.id !== "emailcount") return;
+    emailCounts = !!e.target.checked; try { localStorage.setItem(EMAILC_KEY, emailCounts ? "1" : "0"); } catch {}
+    focusId = ""; focusOrder = null;
     renderCalls();
   });
   document.addEventListener("toggle", (e) => {
@@ -1951,8 +2039,9 @@ import { attemptArchived, attemptBadgeText, attemptNote, attemptTotal } from "./
   }
   function jumpToCall(id) {
     const c = searchableCalls().find((x) => x.id === id); if (!c) return;
-    const tab = c.tab === "prebk" ? "prebk" : "main";
+    const tab = leadGroup(c);
     if (listTab !== tab) { listTab = tab; try { localStorage.setItem(LTAB_KEY, listTab); } catch {} }
+    if (tab !== "callback") bucketView = leadBucket(c);
     focusId = c.id; try { localStorage.setItem(FMI_KEY, focusId); } catch {}
     archiveBrowse = false;
     spCall = c.id;
@@ -1979,7 +2068,7 @@ import { attemptArchived, attemptBadgeText, attemptNote, attemptTotal } from "./
     for (const c of calls) { const s = c.section || "Calls"; if (!groups[s]) { groups[s] = []; order.push(s); } groups[s].push(c); }
     const main = [], extra = [];
     for (const s of order) (/^Extra/.test(s) ? extra : main).push(...groups[s]);
-    const seq = [...ch7Sort(main), ...ch7Sort(extra)];
+    const seq = sortMode === "smart" ? [...ch7Sort(main), ...ch7Sort(extra)] : [...sortLeads(main), ...sortLeads(extra)];
     if (!callableNow) return seq;
     const now = [], late = [];
     for (const c of seq) (isCallableNow(c) ? now : late).push(c);
@@ -1987,6 +2076,7 @@ import { attemptArchived, attemptBadgeText, attemptNote, attemptTotal } from "./
   }
   function callSectionsHtml(list, opts) {
     opts = opts || {};
+    if (sortMode !== "smart") return flatSortedHtml(list);
     const order = [], groups = {};
     for (const c of list) { const s = c.section || "Calls"; if (!groups[s]) { groups[s] = []; order.push(s); } groups[s].push(c); }
     let h = "", ex = "", exN = 0;
@@ -2005,15 +2095,15 @@ import { attemptArchived, attemptBadgeText, attemptNote, attemptTotal } from "./
   let archiveBrowse = false;
   function focusHtml(sd, calls) {
     // Active queue excludes 3-attempt archives. Freeze that order so an outcome tap doesn't reshuffle Next/Prev.
-    const active = calls.filter((c) => !isOffQueue(c) && stateMatchesFilter(c));
+    const active = calls.filter((c) => !isOffQueue(c) && stateMatchesFilter(c) && inView(c));
     const ids = new Set(active.map((c) => c.id));
-    const focusKey = listTab + "|" + stateFilter + "|" + (callableNow ? "now" : "all");
+    const focusKey = listTab + "|" + stateFilter + "|" + (callableNow ? "now" : "all") + "|" + sortMode + "|" + bucketView + "|" + (emailCounts ? 1 : 0);
     if (!focusOrder || focusOrderTab !== focusKey || focusOrder.some((id) => !ids.has(id)) || active.some((c) => !focusOrder.includes(c.id))) {
       focusOrder = focusList(active).map((c) => c.id); focusOrderTab = focusKey;
     }
     const picked = calls.find((x) => x.id === focusId);
     const showingArchive = !!(picked && isOffQueue(picked));
-    if (!focusOrder.length && !showingArchive && !archiveBrowse) return '<div class="empty">No calls in this list.</div>';
+    if (!focusOrder.length && !showingArchive && !archiveBrowse) return '<div class="empty">' + (splitOn() && bucketView === "new" ? "No uncontacted leads in this list 🎉 Switch to “Contacted before” for follow-ups." : "No calls in this list.") + '</div>';
     let i = focusOrder.indexOf(focusId);
     if (!showingArchive && i < 0 && focusOrder.length) { i = focusOrder.findIndex((id) => !callDone(calls.find((c) => c.id === id))); if (i < 0) i = 0; focusId = focusOrder[i]; }
     const c = showingArchive ? picked : calls.find((x) => x.id === focusOrder[i]);
@@ -2136,11 +2226,15 @@ import { attemptArchived, attemptBadgeText, attemptNote, attemptTotal } from "./
     // Tabs (10/29): tab:"prebk" → Pre-bankruptcy. (11/11): sd.callbacks (and tab:"callback") → Reminder to call / Callbacks. Everything else is the main list.
     const cbCalls = callbackCalls(sd, Array.isArray(sd.calls) ? sd.calls.filter((c) => c && c.id) : []);
     const allCalls = rawCalls.concat(cbCalls);
-    const pbCalls = allCalls.filter((c) => c.tab === "prebk"), mainCalls = allCalls.filter((c) => c.tab !== "prebk" && c.tab !== "callback");
-    if ((listTab === "prebk" && !pbCalls.length) || (listTab === "callback" && !cbCalls.length)) listTab = "main";
-    const tabCalls = listTab === "prebk" ? pbCalls : listTab === "callback" ? cbCalls : mainCalls;
+    const grp = { ch7: [], ch11: [], other: [], prebk: [], callback: [] };
+    for (const c of allCalls) grp[leadGroup(c)].push(c);
+    if (!grp[listTab] || !grp[listTab].length) listTab = ["ch7", "ch11", "other", "prebk", "callback"].find((k) => grp[k].length) || "ch7";
+    const tabCalls = grp[listTab];
     const qOn = callTokens(callQuery).length > 0;
-    const calls = tabCalls.filter((c) => !isOffQueue(c) && stateMatchesFilter(c) && (!qOn || callMatch(c, callQuery)));
+    const callsAll = tabCalls.filter((c) => !isOffQueue(c) && stateMatchesFilter(c) && (!qOn || callMatch(c, callQuery)));
+    const calls = callsAll.filter(inView);   // 12/4: only the chosen list (Not contacted yet / Contacted before); search shows everything
+    const newN = tabCalls.filter((c) => !isOffQueue(c) && stateMatchesFilter(c) && leadBucket(c) === "new").length;
+    const contN = tabCalls.filter((c) => !isOffQueue(c) && stateMatchesFilter(c) && leadBucket(c) === "contacted").length;
     const archivedCalls = tabCalls.filter((c) => isOffQueue(c) && stateMatchesFilter(c) && (!qOn || callMatch(c, callQuery)));
     allCalls.forEach((c) => { labels["call:" + c.id] = { label: [c.name, c.company].filter(Boolean).join(" · "), lane: "calls" }; });
     for (const h of hotLeadsList(sd)) {
@@ -2154,13 +2248,13 @@ import { attemptArchived, attemptBadgeText, attemptNote, attemptTotal } from "./
       const n = calls.length, d = calls.filter(callDone).length;
       h += focusMode ? pipeCompactHtml(sd) + '<details class="fmextra"><summary class="csec">Potential earnings, hot leads, meetings &amp; today\'s stats</summary>' + refHtml(sd) + hotLeadsHtml(sd) + meetHtml(sd) + todayCallsHtml(allCalls) + '</details>' + sessHtml()
         : refHtml(sd) + hotLeadsHtml(sd) + meetHtml(sd) + sessHtml() + todayCallsHtml(allCalls);
-      if (pbCalls.length || cbCalls.length) {
-        const tabs = [["main", "Chapter 7 & main", mainCalls]];
-        if (pbCalls.length) tabs.push(["prebk", "Pre-bankruptcy (ABC / receivership)", pbCalls]);
-        if (cbCalls.length) tabs.push(["callback", "Reminder to call / Callbacks", cbCalls]);
-        h += '<div class="ltabs">' + tabs.map(([k, l, g]) => {
-          const q = g.filter((c) => !isOffQueue(c));
-          return '<button type="button" class="ltab' + (k === listTab ? " on" : "") + '" data-ltab="' + k + '">' + esc(l) + " (" + q.filter(callDone).length + "/" + q.length + ")</button>";
+      const TABDEF = [["ch7", "Chapter 7"], ["ch11", "Chapter 11 / Sub V"], ["other", "Other leads"], ["prebk", "Pre-bankruptcy (ABC / receivership)"], ["callback", "Reminder to call / Callbacks"]];
+      const tabsShown = TABDEF.filter(([k]) => grp[k].length);
+      if (tabsShown.length > 1) {
+        h += '<div class="ltabs">' + tabsShown.map(([k, l]) => {
+          const q = grp[k].filter((c) => !isOffQueue(c));
+          const nn = k === "callback" ? q.length : q.filter((c) => leadBucket(c) === "new").length;
+          return '<button type="button" class="ltab' + (k === listTab ? " on" : "") + '" data-ltab="' + k + '">' + esc(l) + ' <span class="tn">' + nn + (k === "callback" ? "" : " new") + "</span></button>";
         }).join("") + "</div>";
       }
       h += '<div class="calls-top"><span class="calls-prog"><b>' + d + " of " + n + "</b> called</span>" +
@@ -2168,7 +2262,7 @@ import { attemptArchived, attemptBadgeText, attemptNote, attemptTotal } from "./
         (calls.some((c) => c.chapter === "Ch 7") ? '<span class="tag">CHAPTER 7 FIRST</span>' : "") + '</div>' +
         '<div class="pbar"><i style="width:' + Math.round((n ? d / n : 0) * 100) + '%"></i></div>' +
         '<div class="fmbar"><button type="button" id="fmtoggle" class="fmtoggle' + (focusMode ? "" : " off") + '">' + (focusMode ? "☰ Show full list" : "📱 One at a time") + '</button></div>' +
-        stateBarHtml(tabCalls.filter((c) => !isOffQueue(c)));
+        viewBarHtml(newN, contN) + stateBarHtml(tabCalls.filter((c) => !isOffQueue(c) && inView(c)));
       if (focusMode) {
         h += focusHtml(sd, tabCalls);
         if (lockState === "ok") h += '<button type="button" class="linkbtn" id="calllock">🔒 Lock call list on this device</button>';
@@ -2191,6 +2285,7 @@ import { attemptArchived, attemptBadgeText, attemptNote, attemptTotal } from "./
       ensureSpInFilter(selectPool);
       const matchN = calls.length + (qOn ? hotHits.filter((hc) => !calls.some((c) => c.id === hc.id)).length : 0);
       h = listSearchHtml() + (qOn ? '<div class="cline">Showing ' + matchN + ' match' + (matchN === 1 ? "" : "es") + ' for “' + esc(String(callQuery).trim()) + '”.</div>' : "") + h;
+      if (!calls.length && splitOn()) h += '<div class="empty">' + (bucketView === "new" ? "No uncontacted leads in this list 🎉 Open “Contacted before” for follow-ups." : "Nothing in “Contacted before” for this list yet.") + '</div>';
       if (callableNow) {
         const nowList = calls.filter((c) => isCallableNow(c));
         const lateList = calls.filter((c) => !isCallableNow(c));
@@ -2228,7 +2323,7 @@ import { attemptArchived, attemptBadgeText, attemptNote, attemptTotal } from "./
         if (!c) return;
         const info = localTimeInfo(c);
         const lab = el.querySelector(".ltlabel");
-        if (lab && info.label && lab.textContent !== info.label) lab.textContent = info.label;
+        if (lab && info.label && lab.textContent !== ltText(info)) lab.textContent = ltText(info);
         if (lab) lab.className = "ltlabel " + info.status;
         const prev = el.getAttribute("data-hours") || "";
         const next = info.status || "unknown";
