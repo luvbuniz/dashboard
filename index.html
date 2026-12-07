@@ -372,6 +372,18 @@
     #pomo .pcount { font-weight:800; font-variant-numeric:tabular-nums; white-space:nowrap; margin-left:auto; }
     #pomo details { font-size:13px; color:#c9b9a8; margin-top:4px; }
     @media print { #pomo { display:none !important; } body { padding-top:0 !important; } }
+  /* 12/7 layout: stacked status sections */
+  .laysec{font-size:18px;margin-top:18px;padding:8px 10px;border-radius:8px;background:rgba(31,122,58,.12)}
+  details.layfold{margin-top:14px;border-top:1px solid rgba(128,128,128,.25);padding-top:6px}
+  details.layfold>summary.laysec, details.layfold>summary{cursor:pointer;font-weight:600}
+  details.lay-shelved>summary{opacity:.85}
+  .laynote{font-size:13px;opacity:.75;margin:2px 0 8px}
+  .layhc{font-size:14px}
+  .laysrc{opacity:.7;font-size:12px}
+  .layst{font-size:14px}
+  .layrs{font-size:14px;color:#b45309}
+  .layph{font-size:14px}
+  .laychips .ltab{font-size:13px}
   </style>
 </head>
 <body>
@@ -417,6 +429,7 @@
 <script type="module">
 import { attemptArchived, attemptBadgeText, attemptNote, attemptTotal } from "./src/call-attempts.js";
 import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tzGroupLabel } from "./src/lead-views.js";
+  import { LAYOUT_SECTIONS, classifyLead, sortNew, sortWorked, chapterKey, etDayOf as layEtDay, hasDialablePhone } from "./src/call-layout.js";
 (() => {
   const API = "https://amy-dashboard-ticks.sullivanamy75.workers.dev";
   const DONE_KEY = "amy-day-v2-done", OUT_KEY = "amy-day-v2-outbox";
@@ -989,6 +1002,57 @@ import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tz
     const rank = (c) => { if (callDone(c)) return [3, 0]; if (c.pin) return [-1, +c.pin || 0]; if (c.prior_called) return [2.5, 0]; const k = keyDate(c); if (k && k.state === "soon") return [0, k.x.t]; return [1, -fts(c)]; };
     return list.map((c, i) => ({ c, i, r: rank(c) })).sort((a, b) => a.r[0] - b.r[0] || a.r[1] - b.r[1] || a.i - b.i).map((o) => o.c);
   }
+  // ---- 12/7 (Amy): stacked status sections instead of chapter tabs + Not contacted / Contacted toggle (logic in src/call-layout.js) ----
+  // Order: ⏰ Callbacks (if any) → 🆕 New / not yet called (open, sorted by verified headcount, largest first) → 📞 Worked →
+  // ✉ Email only (no phone) → ⏸ Shelved (long shots) → 🗄 Old (all collapsed). Chapter stays a badge + filter chip.
+  // Config comes from the encrypted payload key "layout" (publish-calls.py embeds /workspace/dash-pub/call-layout.json).
+  let layoutMemo = null;
+  const CH_FILTER_KEY = "amy-day-v2-chfilter", LAYOPEN_KEY = "amy-day-v2-layopen";
+  let chFilter = localStorage.getItem(CH_FILTER_KEY) || "all";
+  let layOpen = load(LAYOPEN_KEY, {}) || {};
+  const CH_CHIPS = [["all", "All chapters"], ["ch7", "Chapter 7"], ["ch11", "Chapter 11 / Sub V"], ["prebk", "Pre-bankruptcy"], ["other", "Other"]];
+  const LAY_NOTE = {
+    new: "Not called or emailed yet. Sorted by verified employee count, largest first; leads with no verified count are at the bottom.",
+    worked: "Called, voicemailed or emailed on an earlier day. Most recent first. Each card shows the latest status and date.",
+    emailonly: "No dialable phone number found in free public sources. Email only.",
+    shelved: "Long shots, small operations (under 30 employees), Mercor-routed leads, and leads not tagged micro1-fit. Kept here, not deleted.",
+    old: "Archived, closed or off-list leads.",
+  };
+  function layoutData() {
+    const sd = secret || {};
+    const L = sd.layout || {};
+    if (layoutMemo && layoutMemo.sd === sd && layoutMemo.done === done) return layoutMemo;
+    const hotIds = new Set(hotLeadsList(sd).map((h) => h && h.lead_id).filter(Boolean));
+    const today = layEtDay(Date.now());
+    const ctx = { done, today, layout: L, hotIds, contactInfo: (c) => contactInfo(c, done) };
+    const info = new Map();
+    for (const c of (Array.isArray(sd.calls) ? sd.calls : [])) {
+      if (!c || !c.id || info.has(c.id)) continue;
+      info.set(c.id, classifyLead(c, { ...ctx, archivedNow: isArchivedAttempt(c) }));
+    }
+    layoutMemo = { sd, done, info, L };
+    return layoutMemo;
+  }
+  const layOf = (c) => (c && layoutData().info.get(c.id)) || null;
+  const isDncHidden = (c) => { const x = layOf(c); return !!(x && x.section === "hidden"); };
+  function layoutCardHtml(c) {
+    let x = layOf(c);
+    if (!x && c && c.tab === "callback") x = (c.lead_id && layoutData().info.get(c.lead_id)) || classifyLead(c, { layout: layoutData().L });
+    if (!x) return "";
+    if (c && c.tab === "callback") x = { ...x, section: "callback" };
+    let h = "";
+    const hc = x.hc || {};
+    h += '<div class="cline layhc">' + (hc.verified
+      ? '👥 <b>Employees:</b> ' + esc(hc.label) + (hc.source ? ' <span class="laysrc">(' + esc(hc.source) + ')</span>' : "")
+      : '👥 <b>headcount unverified</b>') + (x.direct ? ' <span class="badge ok">direct line / cell</span>' : "") + '</div>';
+    if (x.section === "worked" && x.latest) h += '<div class="cline layst"><b>Latest:</b> ' + esc(x.latest) + '</div>';
+    else if (x.calledToday) h += '<div class="cline layst"><b>Called today</b></div>';
+    if ((x.section === "shelved" || x.section === "old") && x.reason) h += '<div class="cline layrs"><b>' + (x.section === "shelved" ? "Shelved:" : "Old:") + '</b> ' + esc(x.reason) + '</div>';
+    const ph = (layoutData().L.phones || {})[c.id];
+    if (ph && !hasDialablePhone(c)) h += '<div class="cline layph">📞 <b>Found number:</b> <a href="tel:' + esc(String(ph.phone).replace(/[^\d+]/g, "")) + '">' + esc(ph.phone) + '</a> <span class="laysrc">(source: ' + esc(ph.source || "") + ')</span></div>';
+    return h;
+  }
+
   // ---- 12/4 (Amy): "Contacted before" split + sorts on every tab (logic in src/lead-views.js) ----
   const SORT_KEY = "amy-day-v2-leadsort", EMAILC_KEY = "amy-day-v2-emailcontacted";
   let sortMode = (() => { const v = localStorage.getItem(SORT_KEY); return SORT_MODES.some(([k]) => k === v) ? v : "smart"; })();
@@ -1007,7 +1071,8 @@ import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tz
     tz: "Time zone: open-now zones first (East closes first), then too-early zones in the order they open, then after hours and unknown.",
   };
   function contactBadge(c) {
-    if (listTab === "callback" || leadBucket(c) !== "contacted") return "";
+    const lx = layOf(c);
+    if (c.tab === "callback" || !lx || lx.section !== "worked") return "";
     const r = contactInfo(c, done).reasons;
     return '<span class="badge cb" title="Why this is in Contacted before">📞 Contacted before' + (r.length ? " · " + esc(r[0]) : "") + '</span>';
   }
@@ -1096,6 +1161,7 @@ import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tz
         ((rf) => rf ? '<span class="badge em">🤝 Referred: ' + esc(rf.buyer) + '</span>' : "")(refFor(secret || {}, c.id)) + (Array.isArray(c.tags) ? c.tags.map((t) => '<span class="badge em">' + (/^emailed/i.test(t) ? "✉ " : "") + esc(t) + '</span>').join("") : "") +
         meetFor(secret || {}, c.id).map((m) => '<span class="badge mtg">📅 Meeting ' + esc(m.label || m.start) + '</span>').join("") +
         (isEml(c.id) ? '<span class="badge eml">✉ Email requested</span>' : "") + (isSkipped(c.id) ? '<span class="badge skp">Skipped</span>' : isDone ? '<span class="badge ok">✓ Called</span>' : "") + '</div>' +
+      layoutCardHtml(c) +
       (isSkipped(c.id) ? '<div class="cline cskip"><b>Skip reason:</b> ' + (skips[c.id] ? esc(skips[c.id]) : '<i>' + (skips[c.id] === "" ? "none given" : "saved on another device (Riley has it)") + '</i>') + '</div>' : "") +
       (tr ? whoHtml : (big ? '<div class="hot-phone"><span class="num">' + esc(big) + '</span>' + (small ? '<span class="alt">Main: ' + esc(small) + '</span>' : '') + '</div>' : '<div class="cline">No phone on file</div>') +
         '<div class="phones">' + (big ? '<button type="button" class="tel">📞 Call ' + esc(big) + (c.direct_phone ? " · direct" : "") + '</button>' : '') +
@@ -1329,8 +1395,10 @@ import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tz
     renderCalls();
   });
   document.addEventListener("click", (e) => {
-    const b = e.target.closest && e.target.closest("[data-ltab]"); if (!b) return;
-    listTab = b.dataset.ltab; try { localStorage.setItem(LTAB_KEY, listTab); } catch {}
+    const b = e.target.closest && e.target.closest("[data-chfilter], [data-ltab]"); if (!b) return;
+    if (!b.dataset.chfilter) return;
+    chFilter = b.dataset.chfilter; try { localStorage.setItem(CH_FILTER_KEY, chFilter); } catch {}
+    focusId = ""; focusOrder = null;
     renderCalls();
   });
   document.addEventListener("click", (e) => {
@@ -1350,6 +1418,7 @@ import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tz
     if (e.target && e.target.id === "extra-det") extraOpen = e.target.open;
     if (e.target && e.target.id === "arch-det") archiveBrowse = e.target.open;
     if (e.target && e.target.id === "hours-det") hoursOpen = e.target.open;
+    if (e.target && e.target.dataset && e.target.dataset.laysec) { layOpen[e.target.dataset.laysec] = e.target.open; try { save(LAYOPEN_KEY, layOpen); } catch {} }
   }, true);
   // ── Call-session timer: ticks "callsession:YYYYMMDD:N:start|stop" (opaque), label = ISO time. Mirrored in localStorage.
   const SESS_KEY = "amy-day-v2-callsess";
@@ -1982,12 +2051,15 @@ import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tz
     const out = [], seen = new Set();
     for (const c of (secret && Array.isArray(secret.calls) ? secret.calls : [])) {
       if (!c || !c.id || seen.has(c.id)) continue;
+      if (isDncHidden(c)) { seen.add(c.id); continue; }   // 12/7: do-not-contact leads never surface, not even in search
       seen.add(c.id); out.push(c);
     }
     for (const h of hotLeadsList(secret || {})) {
       const hc = hotAsCall(h); if (!hc || seen.has(hc.id)) continue;
       const matched = hotMatchedCall(h);
-      seen.add(hc.id); out.push(matched || hc);
+      seen.add(hc.id);
+      if (isDncHidden(matched || hc)) continue;
+      out.push(matched || hc);
     }
     return out;
   }
@@ -2040,9 +2112,9 @@ import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tz
   }
   function jumpToCall(id) {
     const c = searchableCalls().find((x) => x.id === id); if (!c) return;
-    const tab = leadGroup(c);
-    if (listTab !== tab) { listTab = tab; try { localStorage.setItem(LTAB_KEY, listTab); } catch {} }
-    if (tab !== "callback") bucketView = leadBucket(c);
+    if (chFilter !== "all" && c.tab !== "callback" && chapterKey(c) !== chFilter) { chFilter = "all"; try { localStorage.setItem(CH_FILTER_KEY, chFilter); } catch {} }
+    const lx = layOf(c);
+    if (lx && lx.section && lx.section !== "new" && lx.section !== "hidden" && lx.section !== "callback") { layOpen[lx.section] = true; try { save(LAYOPEN_KEY, layOpen); } catch {} }
     focusId = c.id; try { localStorage.setItem(FMI_KEY, focusId); } catch {}
     archiveBrowse = false;
     spCall = c.id;
@@ -2064,17 +2136,10 @@ import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tz
     const t = (Array.isArray(c.tags) ? c.tags : []).filter((x) => ASK_RE.test(x));
     return t.length ? '<div class="asktag">✉ ' + t.map(esc).join(" · ") + '</div>' : '<div class="asktag none">No email ask sent yet</div>';
   }
-  function focusList(calls) {   // pinned first (ch7Sort), same section order as the list; "Extra" sections last
-    const order = [], groups = {};
-    for (const c of calls) { const s = c.section || "Calls"; if (!groups[s]) { groups[s] = []; order.push(s); } groups[s].push(c); }
-    const main = [], extra = [];
-    for (const s of order) (/^Extra/.test(s) ? extra : main).push(...groups[s]);
-    const seq = sortMode === "smart" ? [...ch7Sort(main), ...ch7Sort(extra)] : [...sortLeads(main), ...sortLeads(extra)];
-    if (!callableNow) return seq;
-    const now = [], late = [];
-    for (const c of seq) (isCallableNow(c) ? now : late).push(c);
-    return now.concat(late);
+  function focusList(calls) {   // 12/7: keep the stacked-layout order (Callbacks, then New sorted by verified headcount)
+    return calls.slice();
   }
+
   function callSectionsHtml(list, opts) {
     opts = opts || {};
     if (sortMode !== "smart") return flatSortedHtml(list);
@@ -2096,15 +2161,15 @@ import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tz
   let archiveBrowse = false;
   function focusHtml(sd, calls) {
     // Active queue excludes 3-attempt archives. Freeze that order so an outcome tap doesn't reshuffle Next/Prev.
-    const active = calls.filter((c) => !isOffQueue(c) && stateMatchesFilter(c) && inView(c));
+    const active = calls.filter((c) => !isDncHidden(c) && stateMatchesFilter(c));   // 12/7: focus mode walks the New section (+ callbacks)
     const ids = new Set(active.map((c) => c.id));
-    const focusKey = listTab + "|" + stateFilter + "|" + (callableNow ? "now" : "all") + "|" + sortMode + "|" + bucketView + "|" + (emailCounts ? 1 : 0);
+    const focusKey = "lay|" + chFilter + "|" + stateFilter + "|" + (callableNow ? "now" : "all") + "|" + sortMode + "|" + bucketView + "|" + (emailCounts ? 1 : 0);
     if (!focusOrder || focusOrderTab !== focusKey || focusOrder.some((id) => !ids.has(id)) || active.some((c) => !focusOrder.includes(c.id))) {
       focusOrder = focusList(active).map((c) => c.id); focusOrderTab = focusKey;
     }
     const picked = calls.find((x) => x.id === focusId);
     const showingArchive = !!(picked && isOffQueue(picked));
-    if (!focusOrder.length && !showingArchive && !archiveBrowse) return '<div class="empty">' + (splitOn() && bucketView === "new" ? "No uncontacted leads in this list 🎉 Switch to “Contacted before” for follow-ups." : "No calls in this list.") + '</div>';
+    if (!focusOrder.length && !showingArchive && !archiveBrowse) return '<div class="empty">' + "No new leads in this list 🎉 Open 📞 Worked in the full list for follow-ups." + '</div>';
     let i = focusOrder.indexOf(focusId);
     if (!showingArchive && i < 0 && focusOrder.length) { i = focusOrder.findIndex((id) => !callDone(calls.find((c) => c.id === id))); if (i < 0) i = 0; focusId = focusOrder[i]; }
     const c = showingArchive ? picked : calls.find((x) => x.id === focusOrder[i]);
@@ -2119,15 +2184,15 @@ import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tz
       '<input id="callq" type="search" enterkeyhint="search" inputmode="search" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="Search company or contact" aria-autocomplete="list" aria-controls="callhits" aria-expanded="false" value="' + esc(callQuery) + '">' +
       '<button type="button" class="qclear" id="callqclear"' + (String(callQuery).trim() ? "" : " hidden") + '>Clear</button>' +
       '<div id="callhits" class="callhits" role="listbox" hidden></div></div>';
-    const archN = calls.filter(isOffQueue).length;
+    const archN = calls.filter((c) => { const x = layOf(c); return x ? x.section === "old" : isOffQueue(c); }).length;
     const pos = showingArchive
       ? '<div class="fmpos">Archived · <b>' + attemptTotal(c, done) + '</b> attempts<br>Off the calling queue</div>'
       : '<div class="fmpos">Lead <b>' + (i + 1) + '</b> of ' + focusOrder.length + '<br>' + left + ' left' + (c && c.pin ? ' · 📌' : "") + '</div>';
     const top = '<div class="fmtop">' + find + '<div class="fmtop-nav">' + (callPage ? '<a class="home" href="' + homeHref + '" title="Back to dashboard">🏠</a>' : "") + pos +
-      (archN ? '<button type="button" id="archbtn"' + (archiveBrowse ? ' class="nx"' : "") + '>Archive (' + archN + ')</button>' : "") +
+      (archN ? '<button type="button" id="archbtn"' + (archiveBrowse ? ' class="nx"' : "") + '>🗄 Old (' + archN + ')</button>' : "") +
       '<button type="button" data-fmgo="-1"' + (!focusOrder.length || (!showingArchive && i === 0) ? " disabled" : "") + '>◀ Prev</button><button type="button" class="nx" data-fmgo="1"' + (!focusOrder.length || (!showingArchive && i === focusOrder.length - 1) ? " disabled" : "") + '>Next ▶</button></div></div>';
     if (archiveBrowse) {
-      const rows = calls.filter(isOffQueue);
+      const rows = calls.filter((c) => { const x = layOf(c); return x ? x.section === "old" : isOffQueue(c); });
       return top + '<div class="card"><div class="csec">Archived (' + rows.length + ')</div><div class="cline">Off the calling queue. Open one to read the notes, meetings, and outcomes. Search still finds them.</div>' +
         (rows.length ? rows.map((r) => '<button type="button" class="callhit" data-jump="' + esc(r.id) + '"><span class="qn">' + esc(r.name || r.company || r.id) + '</span>' + (r.company && r.name ? '<span class="qco">' + esc(r.company) + '</span>' : "") + '</button>').join("") : '<div class="cline">None in this list.</div>') + '</div>';
     }
@@ -2224,19 +2289,34 @@ import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tz
     }
     const sd = secret || {};
     const rawCalls = Array.isArray(sd.calls) ? sd.calls.filter((c) => c && c.id && c.tab !== "callback") : [];
-    // Tabs (10/29): tab:"prebk" → Pre-bankruptcy. (11/11): sd.callbacks (and tab:"callback") → Reminder to call / Callbacks. Everything else is the main list.
     const cbCalls = callbackCalls(sd, Array.isArray(sd.calls) ? sd.calls.filter((c) => c && c.id) : []);
     const allCalls = rawCalls.concat(cbCalls);
-    const grp = { ch7: [], ch11: [], other: [], prebk: [], callback: [] };
-    for (const c of allCalls) grp[leadGroup(c)].push(c);
-    if (!grp[listTab] || !grp[listTab].length) listTab = ["ch7", "ch11", "other", "prebk", "callback"].find((k) => grp[k].length) || "ch7";
-    const tabCalls = grp[listTab];
+    const LM = layoutData();
+    // Classify every lead into a stacked section. Callbacks are their own section at the top.
+    const sec = { callback: [], new: [], worked: [], emailonly: [], shelved: [], old: [] };
+    const seenL = new Set();
+    let hiddenN = 0;
+    for (const c of cbCalls) {
+      if (seenL.has(c.id)) continue; seenL.add(c.id);
+      const x = LM.info.get(c.id) || (c.lead_id && LM.info.get(c.lead_id)) || classifyLead(c, { layout: LM.L });
+      if (x && x.section === "hidden") { hiddenN++; continue; }
+      sec.callback.push(c);   // Amy's reminders stay pinned at the top, even if the underlying lead is archived / small
+    }
+    const infoOf = (c) => LM.info.get(c.id) || classifyLead(c, { layout: LM.L });
+    for (const c of rawCalls) {
+      if (seenL.has(c.id)) continue; seenL.add(c.id);
+      const k = infoOf(c).section;
+      if (k === "hidden") { hiddenN++; continue; }
+      (sec[k] || sec.old).push(c);
+    }
+    sec.new = sortNew(sec.new, infoOf);
+    sec.worked = sortWorked(sec.worked, infoOf);
     const qOn = callTokens(callQuery).length > 0;
-    const callsAll = tabCalls.filter((c) => !isOffQueue(c) && stateMatchesFilter(c) && (!qOn || callMatch(c, callQuery)));
-    const calls = callsAll.filter(inView);   // 12/4: only the chosen list (Not contacted yet / Contacted before); search shows everything
-    const newN = tabCalls.filter((c) => !isOffQueue(c) && stateMatchesFilter(c) && leadBucket(c) === "new").length;
-    const contN = tabCalls.filter((c) => !isOffQueue(c) && stateMatchesFilter(c) && leadBucket(c) === "contacted").length;
-    const archivedCalls = tabCalls.filter((c) => isOffQueue(c) && stateMatchesFilter(c) && (!qOn || callMatch(c, callQuery)));
+    if (!CH_CHIPS.some(([k]) => k === chFilter)) chFilter = "all";
+    const pass = (c) => stateMatchesFilter(c) && (!qOn || callMatch(c, callQuery)) && (chFilter === "all" || chapterKey(c) === chFilter);
+    const shown = {};
+    for (const k of Object.keys(sec)) shown[k] = sec[k].filter(pass);
+    const activeList = shown.callback.concat(shown.new);
     allCalls.forEach((c) => { labels["call:" + c.id] = { label: [c.name, c.company].filter(Boolean).join(" · "), lane: "calls" }; });
     for (const h of hotLeadsList(sd)) {
       const hc = hotAsCall(h); if (!hc) continue;
@@ -2246,26 +2326,22 @@ import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tz
     let h = "";
     if (!allCalls.length) h += '<div class="empty">No calls today. 🎉 When there\'s a call list, Riley puts it here at 7am.</div>';
     else {
-      const n = calls.length, d = calls.filter(callDone).length;
+      const n = activeList.length, d = activeList.filter(callDone).length;
       h += focusMode ? pipeCompactHtml(sd) + '<details class="fmextra"><summary class="csec">Potential earnings, hot leads, meetings &amp; today\'s stats</summary>' + refHtml(sd) + hotLeadsHtml(sd) + meetHtml(sd) + todayCallsHtml(allCalls) + '</details>' + sessHtml()
         : refHtml(sd) + hotLeadsHtml(sd) + meetHtml(sd) + sessHtml() + todayCallsHtml(allCalls);
-      const TABDEF = [["ch7", "Chapter 7"], ["ch11", "Chapter 11 / Sub V"], ["other", "Other leads"], ["prebk", "Pre-bankruptcy (ABC / receivership)"], ["callback", "Reminder to call / Callbacks"]];
-      const tabsShown = TABDEF.filter(([k]) => grp[k].length);
-      if (tabsShown.length > 1) {
-        h += '<div class="ltabs">' + tabsShown.map(([k, l]) => {
-          const q = grp[k].filter((c) => !isOffQueue(c));
-          const nn = k === "callback" ? q.length : q.filter((c) => leadBucket(c) === "new").length;
-          return '<button type="button" class="ltab' + (k === listTab ? " on" : "") + '" data-ltab="' + k + '">' + esc(l) + ' <span class="tn">' + nn + (k === "callback" ? "" : " new") + "</span></button>";
-        }).join("") + "</div>";
-      }
-      h += '<div class="calls-top"><span class="calls-prog"><b>' + d + " of " + n + "</b> called</span>" +
-        (archivedCalls.length ? '<span class="tag"> ' + archivedCalls.length + " archived</span>" : "") +
-        (calls.some((c) => c.chapter === "Ch 7") ? '<span class="tag">CHAPTER 7 FIRST</span>' : "") + '</div>' +
+      // Chapter filter chips (chapter is never a grouping any more)
+      const allVisible = Object.keys(sec).filter((k) => k !== "callback").flatMap((k) => sec[k]);
+      h += '<div class="ltabs laychips" role="toolbar" aria-label="Filter by chapter">' + CH_CHIPS.map(([k, l]) => {
+        const nn = allVisible.filter((c) => infoOf(c).section === "new" && (k === "all" || chapterKey(c) === k)).length;
+        return '<button type="button" class="ltab' + (k === chFilter ? " on" : "") + '" data-chfilter="' + k + '">' + esc(l) + ' <span class="tn">' + nn + " new</span></button>";
+      }).join("") + "</div>";
+      h += '<div class="calls-top"><span class="calls-prog"><b>' + d + " of " + n + "</b> called in New</span>" +
+        '<span class="tag"> micro1 leads only · Mercor / long shots shelved</span></div>' +
         '<div class="pbar"><i style="width:' + Math.round((n ? d / n : 0) * 100) + '%"></i></div>' +
         '<div class="fmbar"><button type="button" id="fmtoggle" class="fmtoggle' + (focusMode ? "" : " off") + '">' + (focusMode ? "☰ Show full list" : "📱 One at a time") + '</button></div>' +
-        viewBarHtml(newN, contN) + stateBarHtml(tabCalls.filter((c) => !isOffQueue(c) && inView(c)));
+        stateBarHtml(sec.callback.concat(sec.new, sec.worked, sec.emailonly));
       if (focusMode) {
-        h += focusHtml(sd, tabCalls);
+        h += focusHtml(sd, activeList);
         if (lockState === "ok") h += '<button type="button" class="linkbtn" id="calllock">🔒 Lock call list on this device</button>';
         document.getElementById("calls-sec").classList.remove("split");
         box.innerHTML = h; landMove(box); if (callPage) { const tb = box.querySelector(".fmtop"); if (tb) box.prepend(tb); } document.body.classList.add("fm-on");
@@ -2273,36 +2349,38 @@ import { SORT_MODES, bucketOf, contactInfo, leadGroup, sortCalls, tzGroupKey, tz
         if (qFocus) { const n = document.getElementById("callq"); if (n) { n.focus(); if (qSel) try { n.setSelectionRange(qSel[0], qSel[1]); } catch {} } }
         return;
       }
-      // Keep split pane while searching: filter left list; right pane keeps selection or first match.
-      // Include hot leads in the selection pool so tapping a hot card is not overwritten by the first daily lead.
       const hotHits = hotLeadsList(sd).filter((hh) => stateMatchesFilter(hh) && (!qOn || callMatch(hotAsCall(hh) || { name: hh.contact, company: hh.company }, callQuery)))
         .map((hh) => hotMatchedCall(hh) || hotAsCall(hh)).filter(Boolean);
       const selectPool = [];
       const seenSel = new Set();
-      for (const row of hotHits.concat(calls)) {
+      for (const row of hotHits.concat(activeList, shown.worked, shown.emailonly)) {
         if (!row || !row.id || seenSel.has(row.id)) continue;
         seenSel.add(row.id); selectPool.push(row);
       }
       ensureSpInFilter(selectPool);
-      const matchN = calls.length + (qOn ? hotHits.filter((hc) => !calls.some((c) => c.id === hc.id)).length : 0);
-      h = listSearchHtml() + (qOn ? '<div class="cline">Showing ' + matchN + ' match' + (matchN === 1 ? "" : "es") + ' for “' + esc(String(callQuery).trim()) + '”.</div>' : "") + h;
-      if (!calls.length && splitOn()) h += '<div class="empty">' + (bucketView === "new" ? "No uncontacted leads in this list 🎉 Open “Contacted before” for follow-ups." : "Nothing in “Contacted before” for this list yet.") + '</div>';
-      if (callableNow) {
-        const nowList = calls.filter((c) => isCallableNow(c));
-        const lateList = calls.filter((c) => !isCallableNow(c));
-        h += callSectionsHtml(nowList);
-        if (lateList.length) {
-          h += '<details class="hours-det" id="hours-det"' + (hoursOpen || !nowList.length ? " open" : "") + '><summary class="csec">Too early / after hours (' + lateList.length + ")</summary>" +
-            '<div class="cline">Local time is outside 9:00 AM–5:00 PM. Open when their workday starts. Each card shows that lead\'s local time.</div>' +
-            callSectionsHtml(lateList, { inlineExtra: true }) + "</details>";
-        }
-      } else {
-        h += callSectionsHtml(calls);
+      const totalShown = Object.values(shown).reduce((a, b) => a + b.length, 0);
+      const matchN = totalShown + (qOn ? hotHits.filter((hc) => !Object.values(shown).some((arr) => arr.some((c) => c.id === hc.id))).length : 0);
+      h = listSearchHtml() + (qOn ? '<div class="cline">Showing ' + matchN + ' match' + (matchN === 1 ? "" : "es") + ' for “' + esc(String(callQuery).trim()) + '” in every section.</div>' : "") + h;
+      // Callbacks (open) if any
+      if (shown.callback.length) h += '<div class="csec laysec lay-callback">⏰ Reminder to call / Callbacks (' + shown.callback.length + ')</div>' + shown.callback.map(callHtml).join("");
+      // New (open)
+      h += '<div class="csec laysec lay-new">🆕 New / not yet called (' + shown.new.length + ')</div><div class="cline laynote">' + esc(LAY_NOTE.new) + '</div>';
+      if (shown.new.length) {
+        h += shown.new.map(callHtml).join("");   // 12/7: no "after hours" split here, so the headcount order stays intact
+      } else h += '<div class="empty">' + (qOn || chFilter !== "all" ? "No new leads match this filter." : "No new leads right now 🎉 Check Worked for follow-ups.") + '</div>';
+      // Collapsed sections
+      for (const [k, title] of LAYOUT_SECTIONS) {
+        if (k === "new") continue;
+        const list = shown[k];
+        if (!list.length && !qOn) { h += '<details class="layfold lay-' + k + '"><summary class="csec">' + title + ' (0)</summary></details>'; continue; }
+        if (!list.length) continue;
+        const open = qOn || !!layOpen[k];
+        h += '<details class="layfold lay-' + k + '" id="lay-' + k + '"' + (open ? " open" : "") + ' data-laysec="' + k + '"><summary class="csec">' + title + ' (' + list.length + ')</summary>' +
+          '<div class="cline laynote">' + esc(LAY_NOTE[k] || "") + '</div>' + list.map(callHtml).join("") + '</details>';
       }
-      if (archivedCalls.length) h += '<details id="arch-det"' + (archiveBrowse ? " open" : "") + '><summary class="csec">Archived (' + archivedCalls.length + ')</summary><div class="cline">Off the calling queue. Notes, meetings, and outcomes stay on the card. Search still finds them.</div>' + archivedCalls.map(callHtml).join("") + "</details>";
     }
     if (lockState === "ok") h += '<button type="button" class="linkbtn" id="calllock">🔒 Lock call list on this device</button>';
-    const panel = panelHtml(sd, allCalls);
+    const panel = panelHtml(sd, allCalls.filter((c) => !isDncHidden(c)));
     document.getElementById("calls-sec").classList.toggle("split", !!panel);
     box.innerHTML = panel ? '<div class="csplit"><div class="clist">' + h + "</div>" + panel + "</div>" : h;
     const spNew = document.getElementById("spanel"); if (spNew && spScroll) spNew.scrollTop = spScroll;
