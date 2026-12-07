@@ -1,56 +1,62 @@
 {
-  "updated": "2026-12-04T07:45:00-05:00",
-  "heading": "Friday, Dec 4",
-  "kicker": "Call day · Calls start 9 AM · Gifford & Gifford 341 at 10:40 · Kids to David's at 3 · No trash tonight",
-  "message": "Calls start at 9 with the Start-here block, and today is Emerson Noble's last callback day. Gifford & Gifford's 341 is at 10:40. Kids go to David's this afternoon, and Friday is not a trash night 💛",
+  "updated": "2026-12-07T07:45:00-05:00",
+  "heading": "Monday, Dec 7",
+  "kicker": "Call day · Calls start 9 AM · Stackadoo store submissions 10 & 10:30 · Stokhos 341 today · Trash tonight",
+  "message": "New week! Calls start at 9, with The Brohn Group up first in Chapter 7. Stackadoo goes to the Amazon Appstore at 10 and the Microsoft Store at 10:30, and the Chase card is due today 💛",
   "frog": {
-    "id": "d1204-calls",
+    "id": "d1207-calls",
     "text": "Calls from 9 AM (Call leads card)",
-    "note": "\"Start here\" block first · 27 Chapter 7 calls (25 with a verified trustee, 4 direct lines) · 42 pre-bankruptcy leads open"
+    "note": "28 Chapter 7 cards (22 dialable, trustees on 26, 4 direct lines) · 6 follow-ups · 42 pre-bankruptcy leads open"
   },
   "today": [
     {
-      "id": "d1204-starthere",
-      "text": "1. 9:00 Start calling: the \"Start here\" block",
-      "note": "Vega Cloud (Barry Davidson, receiver), The Blade (Isabel Sloan), Pixelle (Karen Jacques), NIC Global (Troy Wood), Markdom (Jason Nichols)"
+      "id": "d1207-usage",
+      "text": "1. 9:00 Weekly Grok Bot usage check",
+      "note": "Usage resets 6:37 PM ET"
     },
     {
-      "id": "d1204-caribbean",
-      "text": "2. Caribbean Roofing (Emerson Noble): last day of his callback window",
-      "note": "You left a VM 12/3 · follow-up draft is in Riley's chat if not sent"
+      "id": "d1207-chase",
+      "text": "2. Pay the Chase card in full in the Chase app (if not done)",
+      "note": "$11,799.20 due today · it was about $36 over the limit on 12/4"
     },
     {
-      "id": "d1204-gifford",
-      "text": "3. 10:40 AM ET: Gifford & Gifford Construction 341",
-      "note": "Chapter 7"
+      "id": "d1207-ch7",
+      "text": "3. 9:00 Calls: Chapter 7 block",
+      "note": "The Brohn Group first at 10:05 ET (trustee Christy Heimer, 512-291-7105) · then the rest of Chapter 7 and ★ Strong cards"
     },
     {
-      "id": "d1204-ch7",
-      "text": "4. Rest of the Chapter 7 and ★ Strong cards",
-      "note": "Burke Neurological is held off the dial list (warm CDx contact) · Stokhos Capital Fund I 341 Mon 12/7, 9:50 AM ET"
+      "id": "d1207-amazon",
+      "text": "4. 10:00 Submit Stackadoo to the Amazon Appstore",
+      "note": "Register on Amazon Developer first"
     },
     {
-      "id": "d1204-micro1",
-      "text": "5. micro1 Titan Optima: keep after JC/support for the Hubstaff invite",
-      "note": "You're in the experts Slack now (12/3)"
+      "id": "d1207-msstore",
+      "text": "5. 10:30 Submit the Stackadoo PWA to the Microsoft Store",
+      "note": "Partner Center + PWA Builder"
     },
     {
-      "id": "d1204-boardy",
-      "text": "6. Point Justin Ratcliff (Bizarre Bunny) at @Wizlings and @Stackadoo",
-      "note": "He's sending the co-exploitation agreement · next call Mon or Tue, maybe with co-founder Tim"
+      "id": "d1207-stokhos",
+      "text": "6. Stokhos Capital Fund I 341 today (Zoom)",
+      "note": "Today's call list says 11:00 AM ET; the earlier note said 9:50 AM ET, so check the notice"
     },
     {
-      "id": "d1204-snorkel",
-      "text": "7. Snorkel RemoFirst setup (profile, ID/banking, Veremark check)",
-      "note": "Hard deadline Fri 12/11 or Snorkel cuts off access"
+      "id": "d1207-boardy",
+      "text": "7. Bizarre Bunny (Justin Ratcliff): follow-up call Mon or Tue",
+      "note": "Maybe with co-founder Tim · watch for the co-exploitation agreement"
     },
     {
-      "id": "d1204-kids",
-      "text": "8. 3 PM: kids go to David's",
-      "note": "Calendar: Daddy with Kids"
+      "id": "d1207-snorkel",
+      "text": "8. Snorkel RemoFirst setup (profile, ID/banking, Veremark check)",
+      "note": "Hard deadline Fri 12/11"
+    },
+    {
+      "id": "d1207-micro1",
+      "text": "9. micro1 Titan Optima: keep after JC/support for the Hubstaff invite",
+      "note": "In the experts Slack since 12/3"
     }
   ],
   "quick": [
+    "Pay the Chase card in full, $11,799.20 due today (5 min)",
     "Send Justin your @Wizlings and @Stackadoo links (2 min)",
     "Check for Kolegend's replacement cover tracking email (5 min)",
     "Reply to Lea Cathey's Etsy message (10 min)",
@@ -67,14 +73,14 @@
       "tag": "TOP PRIORITY",
       "tasks": [
         {
-          "id": "d1204-calls-lane",
+          "id": "d1207-calls-lane",
           "text": "Calls today from 9 AM (Call leads card)",
-          "note": "27 Chapter 7 calls · 0 calls logged on 12/3, so the uncalled ones rolled to the top"
+          "note": "No call outcomes were ticked 12/4 to 12/6 · The Brohn Group (Ch 7, filed 12/2) is first"
         },
         {
           "id": "d1204-daily40-lane",
-          "text": "Daily 40: bunidata.com joins the routine Mon 12/7 at 10 a day",
-          "note": "15/day week of 12/14, then 20, then 25 · never past 30 without asking · bunillc covers the rest (~40 total) · auto-pauses on >2% bounces"
+          "text": "Daily 40: bunidata.com joined today at 10 a day",
+          "note": "12/7: 17 sent (bunidata 7, bunillc 5 + 5 follow-ups), 0 bounces · 15/day week of 12/14, then 20, then 25 · Dec 2 SBIR batch follow-ups stay skipped"
         },
         {
           "id": "d1201-cad-lane",
@@ -148,7 +154,7 @@
         },
         {
           "id": "d1112-caribbean-lane",
-          "text": "Caribbean Roofing: Emerson Noble callback window ends today, Fri 12/4",
+          "text": "Caribbean Roofing: Emerson Noble's callback window ended Fri 12/4",
           "note": "VM left 12/3 · follow-up with micro1 intake sent 11/11"
         },
         {
@@ -394,45 +400,19 @@
   ],
   "week": [
     {
-      "day": "Fri",
-      "date": "12/4",
-      "items": [
-        "Calls from 9 AM",
-        "341: Gifford & Gifford, 10:40 AM ET",
-        "Caribbean Roofing callback window ends",
-        "Kids to David's, 3 PM",
-        "Wizlings Ep11 on TikTok, 7 PM"
-      ],
-      "today": true
-    },
-    {
-      "day": "Sat",
-      "date": "12/5",
-      "items": [
-        "PTO Santa Workshop Family Event, 8 AM"
-      ],
-      "today": false
-    },
-    {
-      "day": "Sun",
-      "date": "12/6",
-      "items": [],
-      "trash": true,
-      "today": false
-    },
-    {
       "day": "Mon",
       "date": "12/7",
       "items": [
+        "Calls from 9 AM",
         "Weekly Grok Bot usage check, 9 AM (resets 6:37 PM)",
-        "341: Stokhos Capital Fund I (Zoom), 9:50 AM ET",
         "Submit Stackadoo to Amazon Appstore, 10 AM",
         "Submit Stackadoo PWA to Microsoft Store, 10:30 AM",
-        "Daily 40 starts sending 10/day from bunidata",
+        "341: Stokhos Capital Fund I (Zoom), 11 AM ET per call list",
+        "Chase card due",
         "Santa Workshop classroom visits"
       ],
       "trash": true,
-      "today": false
+      "today": true
     },
     {
       "day": "Tue",
@@ -448,6 +428,33 @@
       "date": "12/9",
       "items": [],
       "trash": true,
+      "today": false
+    },
+    {
+      "day": "Thu",
+      "date": "12/10",
+      "items": [
+        "Call kids, 7:15 PM (text David first)"
+      ],
+      "trash": true,
+      "today": false
+    },
+    {
+      "day": "Fri",
+      "date": "12/11",
+      "items": [
+        "Snorkel RemoFirst deadline",
+        "341: Chris Haltom Floors, 2 PM",
+        "Kids with you from 3 PM"
+      ],
+      "today": false
+    },
+    {
+      "day": "Sat",
+      "date": "12/12",
+      "items": [
+        "Math tutoring with Heidi (Leo and Fiona), 10 AM"
+      ],
       "today": false
     }
   ],
