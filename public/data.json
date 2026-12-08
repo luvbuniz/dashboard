@@ -1,62 +1,67 @@
 {
-  "updated": "2026-12-07T07:45:00-05:00",
-  "heading": "Monday, Dec 7",
-  "kicker": "Call day · Calls start 9 AM · Stackadoo store submissions 10 & 10:30 · Stokhos 341 today · Trash tonight",
-  "message": "New week! Calls start at 9, with The Brohn Group up first in Chapter 7. Stackadoo goes to the Amazon Appstore at 10 and the Microsoft Store at 10:30, and the Chase card is due today 💛",
+  "updated": "2026-12-08T07:45:00-05:00",
+  "heading": "Tuesday, Dec 8",
+  "kicker": "Call day · an hour of calls this morning, another this afternoon · Bizarre Bunny follow-up · call the kids 7:15 PM · Trash tonight",
+  "message": "Tuesday! 12 new leads went out this morning, with Sphere and Venning first in the 9 AM window. Then post the AgentMatch ad yourself and call the kids tonight 💛",
   "frog": {
-    "id": "d1207-calls",
-    "text": "Calls from 9 AM (Call leads card)",
-    "note": "28 Chapter 7 cards (22 dialable, trustees on 26, 4 direct lines) · 6 follow-ups · 42 pre-bankruptcy leads open"
+    "id": "d1208-calls",
+    "text": "Morning call hour from 9 AM (Call leads card)",
+    "note": "12 new leads emailed this morning · Sphere (Leon Ginsburg) and Venning (Rishi Gautam) call 9–2 ET · ALM First and AllianceHCM 10–3 ET · 29 Chapter 7 leads on the list"
   },
   "today": [
     {
-      "id": "d1207-usage",
-      "text": "1. 9:00 Weekly Grok Bot usage check",
-      "note": "Usage resets 6:37 PM ET"
+      "id": "d1208-trustee-q",
+      "text": "1. Answer Riley: pause Chapter 7 trustee emails?",
+      "note": "Lori Patton (DS Restaurant) said UST guidance is against these deals · question is in Riley's chat"
     },
     {
-      "id": "d1207-chase",
-      "text": "2. Pay the Chase card in full in the Chase app (if not done)",
-      "note": "$11,799.20 due today · it was about $36 over the limit on 12/4"
+      "id": "d1208-calls-am",
+      "text": "2. 9:00 Morning call hour",
+      "note": "New leads first: Sphere, Venning (9–2 ET), then ALM First, AllianceHCM (10–3 ET) · James Moon (GameTime) is out until 12/9"
     },
     {
-      "id": "d1207-ch7",
-      "text": "3. 9:00 Calls: Chapter 7 block",
-      "note": "The Brohn Group first at 10:05 ET (trustee Christy Heimer, 512-291-7105) · then the rest of Chapter 7 and ★ Strong cards"
+      "id": "d1208-agentmatch",
+      "text": "3. Post the AgentMatch ad on @EmergentContent yourself",
+      "note": "Caption idea you liked: \"Your agent already books your flights.\" · Gemini's second video can be a later post"
     },
     {
-      "id": "d1207-amazon",
-      "text": "4. 10:00 Submit Stackadoo to the Amazon Appstore",
-      "note": "Register on Amazon Developer first"
-    },
-    {
-      "id": "d1207-msstore",
-      "text": "5. 10:30 Submit the Stackadoo PWA to the Microsoft Store",
-      "note": "Partner Center + PWA Builder"
-    },
-    {
-      "id": "d1207-stokhos",
-      "text": "6. Stokhos Capital Fund I 341 today (Zoom)",
-      "note": "Today's call list says 11:00 AM ET; the earlier note said 9:50 AM ET, so check the notice"
-    },
-    {
-      "id": "d1207-boardy",
-      "text": "7. Bizarre Bunny (Justin Ratcliff): follow-up call Mon or Tue",
+      "id": "d1208-boardy",
+      "text": "4. Bizarre Bunny (Justin Ratcliff): follow-up call (Mon or Tue, so today)",
       "note": "Maybe with co-founder Tim · watch for the co-exploitation agreement"
     },
     {
-      "id": "d1207-snorkel",
-      "text": "8. Snorkel RemoFirst setup (profile, ID/banking, Veremark check)",
+      "id": "d1208-stackadoo",
+      "text": "5. Stackadoo: Amazon Appstore and Microsoft Store submissions (if not done Mon)",
+      "note": "Plus the Google Play re-upload"
+    },
+    {
+      "id": "d1208-calls-pm",
+      "text": "6. Afternoon call hour",
+      "note": "Most call windows end 2–3 PM ET"
+    },
+    {
+      "id": "d1208-gcloud",
+      "text": "7. Google Cloud Essential Contacts: action needed by Wed 12/9"
+    },
+    {
+      "id": "d1208-micro1",
+      "text": "8. micro1: expert email password reset (save it in Brave) + Hubstaff invite",
+      "note": "Titan Optima contract live since 11/17"
+    },
+    {
+      "id": "d1208-snorkel",
+      "text": "9. Snorkel RemoFirst setup (profile, ID/banking, Veremark check)",
       "note": "Hard deadline Fri 12/11"
     },
     {
-      "id": "d1207-micro1",
-      "text": "9. micro1 Titan Optima: keep after JC/support for the Hubstaff invite",
-      "note": "In the experts Slack since 12/3"
+      "id": "d1208-kids",
+      "text": "10. 7:15 PM Call the kids (text David first)"
     }
   ],
   "quick": [
-    "Pay the Chase card in full, $11,799.20 due today (5 min)",
+    "Answer Riley's trustee-email question (1 min)",
+    "Confirm the Chase payment posted (it was due 12/7) (2 min)",
+    "Google Cloud Essential Contacts, due Wed 12/9 (5 min)",
     "Send Justin your @Wizlings and @Stackadoo links (2 min)",
     "Check for Kolegend's replacement cover tracking email (5 min)",
     "Reply to Lea Cathey's Etsy message (10 min)",
@@ -73,14 +78,14 @@
       "tag": "TOP PRIORITY",
       "tasks": [
         {
-          "id": "d1207-calls-lane",
-          "text": "Calls today from 9 AM (Call leads card)",
-          "note": "No call outcomes were ticked 12/4 to 12/6 · The Brohn Group (Ch 7, filed 12/2) is first"
+          "id": "d1208-calls-lane",
+          "text": "Calls today: an hour this morning, an hour this afternoon (Call leads card)",
+          "note": "Mon 12/7: VMs for Brohn Group (Heimer), Sukoshi (Rosella), MOMS (Nicosia), Foster-Caviness (Northen) · DS Restaurant: Lori Patton said no (UST guidance)"
         },
         {
           "id": "d1204-daily40-lane",
           "text": "Daily 40: bunidata.com joined today at 10 a day",
-          "note": "12/7: 17 sent (bunidata 7, bunillc 5 + 5 follow-ups), 0 bounces · 15/day week of 12/14, then 20, then 25 · Dec 2 SBIR batch follow-ups stay skipped"
+          "note": "12/8: 6 follow-ups + 12 new (bunidata 10, bunillc 2), 0 bounces · IM Digital and CSI addresses shakier · Treg credits ~$0.84 · 15/day week of 12/14, then 20, then 25"
         },
         {
           "id": "d1201-cad-lane",
@@ -224,7 +229,7 @@
         {
           "id": "d1204-boardy-lane",
           "text": "Bizarre Bunny (Justin Ratcliff): watch for the Wizlings co-exploitation agreement",
-          "note": "Plus process/package details, Tradie Roo page, investor materials · follow-up call Mon or Tue"
+          "note": "Plus process/package details, Tradie Roo page, investor materials · follow-up call Mon or Tue (today)"
         },
         {
           "id": "d1201-aibani-nv-lane",
@@ -392,41 +397,29 @@
       "tasks": [],
       "facts": [
         "Fiona got into the gifted program 🎉 (11/19) · the gifted teacher should be in touch",
-        "School's back Mon 11/30 after Thanksgiving break",
-        "Daddy with Kids starts Fri 12/4, 3 PM · call the kids Tue and Thu 7:15 PM (text David first)",
-        "Sat 12/5, 8 AM: PTO Santa Workshop Family Event"
+        "Kids with David since Fri 12/4 · call them Tue and Thu 7:15 PM (text David first) · with you again Fri 12/11, 3 PM",
+        "Mon 12/14: Santa's Helpers Day at Witt"
       ]
     }
   ],
   "week": [
     {
-      "day": "Mon",
-      "date": "12/7",
+      "day": "Tue",
+      "date": "12/8",
       "items": [
-        "Calls from 9 AM",
-        "Weekly Grok Bot usage check, 9 AM (resets 6:37 PM)",
-        "Submit Stackadoo to Amazon Appstore, 10 AM",
-        "Submit Stackadoo PWA to Microsoft Store, 10:30 AM",
-        "341: Stokhos Capital Fund I (Zoom), 11 AM ET per call list",
-        "Chase card due",
-        "Santa Workshop classroom visits"
+        "Calls: an hour AM, an hour PM",
+        "Bizarre Bunny follow-up call",
+        "Call kids, 7:15 PM (text David first)"
       ],
       "trash": true,
       "today": true
     },
     {
-      "day": "Tue",
-      "date": "12/8",
-      "items": [
-        "Call kids, 7:15 PM (text David first)"
-      ],
-      "trash": true,
-      "today": false
-    },
-    {
       "day": "Wed",
       "date": "12/9",
-      "items": [],
+      "items": [
+        "Google Cloud Essential Contacts due"
+      ],
       "trash": true,
       "today": false
     },
@@ -434,6 +427,7 @@
       "day": "Thu",
       "date": "12/10",
       "items": [
+        "Meet Sherri at BJ's, 11:45 AM",
         "Call kids, 7:15 PM (text David first)"
       ],
       "trash": true,
@@ -453,8 +447,15 @@
       "day": "Sat",
       "date": "12/12",
       "items": [
-        "Math tutoring with Heidi (Leo and Fiona), 10 AM"
+        "Math tutoring with Heidi (Leo and Fiona), 1 PM, Rocky Bluff Library"
       ],
+      "today": false
+    },
+    {
+      "day": "Sun",
+      "date": "12/13",
+      "items": [],
+      "trash": true,
       "today": false
     }
   ],
