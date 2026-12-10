@@ -1,52 +1,61 @@
 {
-  "updated": "2026-12-09T07:40:00-05:00",
-  "heading": "Wednesday, Dec 9",
-  "kicker": "Stackadoo + AI training week · cold calling paused, outreach by email only · Google Cloud Essential Contacts due today · Snorkel due Fri · Trash tonight",
-  "message": "Wednesday! The Stackadoo web game is working again, and this morning's email run sent 10 with no bounces. No call blocks today: it's Stackadoo and AI training, with lunch at the usual time 💛",
+  "updated": "2026-12-10T07:45:00-05:00",
+  "heading": "Thursday, Dec 10",
+  "kicker": "Stackadoo + AI training week · cold calling paused, outreach by email only · Snorkel due Fri · Sherri lunch today · Trash tonight",
+  "message": "Thursday! Lunch with Sherri at Fresh Kitchen at 11:45, then BJ's. Snorkel is due tomorrow, so it's today's frog, and three library holds run out today 💛",
   "frog": {
-    "id": "d1209-snorkel",
+    "id": "d1210-snorkel",
     "text": "Snorkel RemoFirst setup (profile, ID/banking, Veremark check)",
-    "note": "Hard deadline Fri 12/11 · keeps your access to ~$33–50/hr Snorkel work"
+    "note": "Hard deadline tomorrow, Fri 12/11 · keeps your access to ~$33–50/hr Snorkel work"
   },
   "today": [
     {
-      "id": "d1209-gcloud",
-      "text": "1. Google Cloud Essential Contacts: due today",
-      "note": "Notice came in for action by Wed 12/9"
-    },
-    {
-      "id": "d1209-snorkel",
-      "text": "2. Snorkel RemoFirst setup (profile, ID/banking, Veremark check)",
+      "id": "d1210-snorkel",
+      "text": "1. Snorkel RemoFirst setup (profile, ID/banking, Veremark check)",
       "note": "Hard deadline Fri 12/11"
     },
     {
-      "id": "d1209-mathtobuild",
-      "text": "3. Stackadoo: \"Math to build\" post goes out today",
-      "note": "You picked Wednesday for it (skipping Product Hunt for now)"
+      "id": "d1210-gcloud",
+      "text": "2. Google Cloud Essential Contacts (if not done)",
+      "note": "Was due Wed 12/9 · Buni LLC account"
     },
     {
-      "id": "d1209-stores",
-      "text": "4. Stackadoo: Amazon Appstore and Microsoft Store submissions (if not done)",
-      "note": "Plus the Google Play re-upload"
+      "id": "d1210-spark",
+      "text": "3. Spark Driver: upload current auto insurance (if you still drive)",
+      "note": "The one on file expires Fri 12/11 · review can take 2 days"
     },
     {
-      "id": "d1209-micro1",
-      "text": "5. micro1: watch for the Hubstaff invite / expert email reset",
-      "note": "Asked 12/8 to send it to sullivanamy75@gmail.com · save the new password in Brave · Titan Optima contract live since 11/17"
+      "id": "d1210-sherri",
+      "text": "4. Lunch with Sherri at Fresh Kitchen, 11:45 AM, then BJ's at 1 PM",
+      "note": "8491 Cooper Creek Blvd · BJ's is 8085 Cooper Creek Blvd"
     },
     {
-      "id": "d1209-gifted",
-      "text": "6. Fiona's gifted paperwork: Parent Input Form + page 2 of the Meeting Notice",
-      "note": "Fill out, sign and email back to Lisa Boyer (if not done) · meeting Mon 1/11, 8:15 AM"
+      "id": "d1210-library",
+      "text": "5. Lakewood Ranch Library: pick up holds",
+      "note": "Garlic & the vampire, The moth keeper, The dog knight expire today · the other 3 are held till Fri"
     },
     {
-      "id": "d1209-spark",
-      "text": "7. Spark Driver: upload current auto insurance (if you still drive)",
-      "note": "The one on file expires around 12/11 · uploads can take 2 days"
+      "id": "d1210-stackadoo",
+      "text": "6. Stackadoo: \"Math to build\" post (if not posted) + store submissions",
+      "note": "Amazon Appstore, Microsoft Store, Google Play re-upload (if not done)"
     },
     {
-      "id": "d1209-trash",
-      "text": "8. Trash out after 5 PM (2 bags max)"
+      "id": "d1210-gifted",
+      "text": "7. Fiona's gifted paperwork: Parent Input Form + page 2 of the Meeting Notice",
+      "note": "Email back to Lisa Boyer (if not done) · meeting Mon 1/11, 8:15 AM"
+    },
+    {
+      "id": "d1210-micro1",
+      "text": "8. micro1: watch for the Hubstaff invite / expert email reset",
+      "note": "Save the new password in Brave"
+    },
+    {
+      "id": "d1210-kids",
+      "text": "9. Call the kids, 7:15 PM (text David first)"
+    },
+    {
+      "id": "d1210-trash",
+      "text": "10. Trash out after 5 PM (2 bags max)"
     }
   ],
   "quick": [
@@ -67,8 +76,9 @@
       "tag": "TOP PRIORITY",
       "tasks": [
         {
-          "id": "d1209-sd-mathtobuild",
-          "text": "Post the \"Math to build\" clip today (Wed)"
+          "id": "d1210-sd-mathtobuild",
+          "text": "Post the \"Math to build\" clip (if not posted yet)",
+          "note": "Was planned for Wed 12/9 · add library music in the app"
         },
         {
           "id": "d1209-sd-stores",
@@ -100,6 +110,11 @@
           "id": "d1209-emailonly-lane",
           "text": "Cold calling paused (12/8): outreach by email only",
           "note": "Follow-ups about a week apart, then quiet leads drop · Chapter 7 trustee emails keep going despite Lori Patton's UST note · receiverships may be easier"
+        },
+        {
+          "id": "d1209-coast-lane",
+          "text": "Coast Appliances (Canada): watch for Meaghan Eskesen's reply (PwC, for the Monitor)",
+          "note": "Your reply with the micro1 intake link went out 12/9, 4:57 PM from amy@bunillc.com"
         },
         {
           "id": "d1204-daily40-lane",
@@ -320,7 +335,7 @@
       "tasks": [
         {
           "id": "d1204-snorkel-lane",
-          "text": "Snorkel RemoFirst migration: finish by Fri 12/11",
+          "text": "Snorkel RemoFirst migration: finish by tomorrow, Fri 12/11",
           "note": "Profile, ID/banking, Veremark check · keeps access to ~$33–50/hr work"
         },
         {
@@ -424,24 +439,16 @@
   ],
   "week": [
     {
-      "day": "Wed",
-      "date": "12/9",
-      "items": [
-        "Google Cloud Essential Contacts due",
-        "Stackadoo \"Math to build\" post"
-      ],
-      "trash": true,
-      "today": true
-    },
-    {
       "day": "Thu",
       "date": "12/10",
       "items": [
-        "Meet Sherri at BJ's, 11:45 AM",
+        "Lunch with Sherri, Fresh Kitchen, 11:45 AM",
+        "BJ's with Sherri, 1 PM",
+        "3 library holds expire",
         "Call kids, 7:15 PM (text David first)"
       ],
       "trash": true,
-      "today": false
+      "today": true
     },
     {
       "day": "Fri",
@@ -450,7 +457,8 @@
         "Snorkel RemoFirst deadline",
         "Spark insurance on file expires",
         "341: Chris Haltom Floors, 2 PM",
-        "Kids with you from 3 PM"
+        "Kids with you from 3 PM",
+        "Winter Party take-home cups arrive"
       ],
       "today": false
     },
@@ -477,6 +485,13 @@
         "Grok Bot usage check, 9 AM",
         "341: Rogue Space, 10 AM MT"
       ],
+      "trash": true,
+      "today": false
+    },
+    {
+      "day": "Tue",
+      "date": "12/15",
+      "items": [],
       "trash": true,
       "today": false
     }
