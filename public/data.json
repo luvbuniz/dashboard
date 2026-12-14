@@ -1,64 +1,57 @@
 {
-  "updated": "2026-12-11T07:40:00-05:00",
-  "heading": "Friday, Dec 11",
-  "kicker": "Stackadoo + AI training week · cold calling paused, outreach by email only · Snorkel due today · kids back at 3 PM · no trash tonight",
-  "message": "Happy Friday! Snorkel's RemoFirst setup is due today, so it's the frog. Then grab the last 3 library holds and get ready for the kids at 3. Good news: micro1 and Hubstaff are working again 💛",
+  "updated": "2026-12-14T07:45:00-05:00",
+  "heading": "Monday, Dec 14",
+  "kicker": "Kids' week · micro1 work starts today · Stackadoo marketing on hold until it's back on Google Play · data emails paused for now",
+  "message": "Good morning! Today's frog is your first micro1 work session. Logging in also tells you whether the project is still running after the Mercor news. Santa's Helpers Day at Witt is today too. One step at a time 💛",
   "frog": {
-    "id": "d1211-snorkel",
-    "text": "Snorkel RemoFirst setup (profile, ID/banking, Veremark check)",
-    "note": "Due TODAY, Fri 12/11 · after today Snorkel cuts off new tasks (pay for done work is safe) · Riley offered an adapted resume if the profile asks"
+    "id": "d1214-micro1",
+    "text": "micro1: log in and start working (Hubstaff on the Acer)",
+    "note": "First work day · if the project is still live, that's a good sign for the data business too"
   },
   "today": [
     {
-      "id": "d1211-snorkel",
-      "text": "1. Snorkel RemoFirst setup (if not finished last night)",
-      "note": "Due today"
+      "id": "d1214-micro1",
+      "text": "1. micro1: log in and log your first hours",
+      "note": "Hubstaff and Slack go on the Acer only"
     },
     {
-      "id": "d1211-spark",
-      "text": "2. Spark Driver: upload current auto insurance (if you still drive)",
-      "note": "The one on file expires today"
+      "id": "d1214-santa",
+      "text": "2. Santa's Helpers Day at Witt"
     },
     {
-      "id": "d1211-library",
-      "text": "3. Lakewood Ranch Library: pick up the last 3 holds",
-      "note": "Giants beware!, Hilda and the troll, The prince and the dressmaker · held till today"
+      "id": "d1214-usage",
+      "text": "3. Grok Bot usage check, 9 AM",
+      "note": "Weekly allowance resets 6:37 PM ET"
     },
     {
-      "id": "d1211-gcloud",
-      "text": "4. Google Cloud Essential Contacts (if not done)",
+      "id": "d1214-dataemails",
+      "text": "4. Data emails: tell Riley when to turn them back on",
+      "note": "Paused this morning while you check micro1 · cap is the first email + 3 follow-ups"
+    },
+    {
+      "id": "d1214-terac",
+      "text": "5. Terac $250/hr \"Detect AI-generated design\" role: yes or no"
+    },
+    {
+      "id": "d1214-gcloud",
+      "text": "6. Google Cloud Essential Contacts (if not done)",
       "note": "Was due Wed 12/9 · Buni LLC account"
     },
     {
-      "id": "d1211-aibani",
-      "text": "5. Aibani Nevada annual list: OK the $350 payment",
-      "note": "Agent hired 12/10 ($35, Nevada Registered Agent LLC) · $60 agent change waits on their signed Certificate of Acceptance · due Dec 31"
+      "id": "d1214-spark",
+      "text": "7. Spark Driver: upload current auto insurance (if you still drive)",
+      "note": "The copy on file expired around 12/11"
     },
     {
-      "id": "d1211-terac",
-      "text": "6. Terac $250/hr \"Detect AI-generated design\" role: apply if you want it",
-      "note": "Came via Exda; the link goes to terac.com and looks legit"
-    },
-    {
-      "id": "d1211-stackadoo",
-      "text": "7. Stackadoo: \"Math to build\" post (if not posted) + store submissions",
-      "note": "Amazon Appstore, Microsoft Store, Google Play re-upload (if not done)"
-    },
-    {
-      "id": "d1211-kids",
-      "text": "8. Kids with you from 3 PM"
-    },
-    {
-      "id": "d1211-tidy",
-      "text": "9. Friday tidy-up: plan next week",
-      "note": "No trash tonight (Friday)"
+      "id": "d1214-stackadoo",
+      "text": "8. Stackadoo: check whether it's back on Google Play",
+      "note": "Marketing posts stay on hold until it is"
     }
   ],
   "quick": [
     "Confirm the Chase payment posted (it was due 12/7) (2 min)",
     "Send Justin your @Wizlings and @Stackadoo links (2 min)",
     "Check for Kolegend's replacement cover tracking email (5 min)",
-    "Reply to Lea Cathey's Etsy message (10 min)",
     "Call about the $780 HOA check, Nevada's Finest (10 min)",
     "Add Newhouse's Google Voice number to the Pharaoh Oil & Gas card (2 min)",
     "Monthly Pibank / E*Trade check (10 min)",
@@ -73,8 +66,8 @@
       "tasks": [
         {
           "id": "d1210-sd-mathtobuild",
-          "text": "Post the \"Math to build\" clip (if not posted yet)",
-          "note": "Was planned for Wed 12/9 · add library music in the app"
+          "text": "\"Math to build\" clip and other posts: on hold",
+          "note": "Marketing waits until Stackadoo is back on Google Play"
         },
         {
           "id": "d1209-sd-stores",
@@ -100,12 +93,12 @@
       "id": "data",
       "emoji": "💼",
       "name": "AI data business",
-      "tag": "EMAIL ONLY",
+      "tag": "EMAILS PAUSED",
       "tasks": [
         {
           "id": "d1209-emailonly-lane",
-          "text": "Cold calling paused (12/8): outreach by email only",
-          "note": "Follow-ups about a week apart, then quiet leads drop · Chapter 7 trustee emails keep going despite Lori Patton's UST note · receiverships may be easier"
+          "text": "Data emails paused 12/14 (first emails and follow-ups)",
+          "note": "Paused while you check micro1 after the Mercor news · cap: first email + 3 follow-ups, then quiet leads drop · no calls over the holidays"
         },
         {
           "id": "d1209-coast-lane",
@@ -114,8 +107,8 @@
         },
         {
           "id": "d1204-daily40-lane",
-          "text": "Daily 40: bunidata.com joined today at 10 a day",
-          "note": "12/9: 5 follow-ups + 5 new first emails (all micro1), 0 bounces, $0 spent · new 30+ employee micro1 fits are scarce · Ideal Cabinetry and Pondsco marked urgent"
+          "text": "Daily 40: paused with the rest of the emails",
+          "note": "12/14 run sent 17 follow-ups, 0 new first emails (few qualifying leads), 0 replies or bounces"
         },
         {
           "id": "d1201-cad-lane",
@@ -248,7 +241,7 @@
         "LinkedIn attorney outreach routine runs around 10:30 AM",
         "Orinove: Kari Bowyer's 341 was 11/18, 3:30 PM ET · she may call back",
         "Buyer order: Mercor → micro1 → Handshake; Pewter optional/last (firm no-meeting reply)",
-        "Mercor referrals in (all 5 slots used, incl. Cyber-Dive, Printing Research, INSALA, Orinove) · Mercor keeps adding slots"
+        "Mercor news (12/12): Google paused work with Mercor; OpenAI suspension is unconfirmed · a second buyer is worth lining up after the holidays"
       ]
     },
     {
@@ -264,7 +257,7 @@
         {
           "id": "d1201-aibani-nv-lane",
           "text": "Aibani LLC Nevada annual list: approve the $350 and file",
-          "note": "Nevada Registered Agent LLC hired 12/10 ($35/yr, sent to Penny) · $60 agent change needs their signed Certificate of Acceptance · due Dec 31"
+          "note": "Agent change still needs Nevada Registered Agent LLC's signed Certificate of Acceptance · nothing signed or paid yet · due Dec 31"
         },
         {
           "id": "d1125-mcleod-lane",
@@ -300,11 +293,6 @@
           "id": "d1030-wilcock",
           "text": "Send Richard Wilcock the Aibani LLC tax info",
           "note": "2025 insurance on the 4 rentals, business address, McLeod depreciation report · Reed can pull insurance"
-        },
-        {
-          "id": "d1030-etsy-lea",
-          "text": "Reply to Lea Cathey's Etsy message (Honeybun Threads)",
-          "note": "Custom order question from 10/28"
         }
       ],
       "facts": [
@@ -330,19 +318,14 @@
       "name": "AI training",
       "tasks": [
         {
-          "id": "d1204-snorkel-lane",
-          "text": "Snorkel RemoFirst migration: due TODAY, Fri 12/11",
-          "note": "Profile, ID/banking, Veremark check · keeps access to ~$33–50/hr work"
-        },
-        {
           "id": "d1211-terac-lane",
           "text": "Terac: Senior Designers & Art Directors, detect AI-generated design ($250/hr)",
           "note": "Email came 12/10 via Exda recruiter · apply link on terac.com"
         },
         {
           "id": "d1118-micro1-lane",
-          "text": "micro1 Titan Optima: expert email and Hubstaff fixed (12/10)",
-          "note": "You could start working next week · Hubstaff and Slack go on the Acer only"
+          "text": "micro1 Titan Optima: start working today (Mon 12/14)",
+          "note": "Hubstaff and Slack on the Acer only"
         },
         {
           "id": "d1028-mercor-interview",
@@ -360,6 +343,7 @@
         }
       ],
       "facts": [
+        "Snorkel RemoFirst onboarding complete ✓ (12/11)",
         "Mercor Project Odin is paused (as of 11/3) · open to other Mercor AI training jobs",
         "micro1 Voice Coach not certified — Voice Recording interview still open",
         "Mercor Rubrics Expert ($85–110/hr) and Paid Opinion Surveys applied 12/3, waiting on review",
@@ -433,41 +417,12 @@
       "tasks": [],
       "facts": [
         "Fiona got into the gifted program 🎉 (11/19) · the gifted teacher should be in touch",
-        "Kids with you again from Fri 12/11, 3 PM",
-        "Mon 12/14: Santa's Helpers Day at Witt",
+        "Kids with you this week (since Fri 12/11)",
         "Thu 12/17: Winter Party in Mrs. Barnard's class, 12:50 PM (you volunteer)"
       ]
     }
   ],
   "week": [
-    {
-      "day": "Fri",
-      "date": "12/11",
-      "items": [
-        "Snorkel RemoFirst deadline",
-        "Spark insurance on file expires",
-        "Last 3 library holds expire",
-        "341: Chris Haltom Floors, 2 PM",
-        "Kids with you from 3 PM",
-        "Winter Party take-home cups arrive"
-      ],
-      "today": true
-    },
-    {
-      "day": "Sat",
-      "date": "12/12",
-      "items": [
-        "Math tutoring with Heidi (Leo 1–2, Fiona 2–3), Rocky Bluff Library"
-      ],
-      "today": false
-    },
-    {
-      "day": "Sun",
-      "date": "12/13",
-      "items": [],
-      "trash": true,
-      "today": false
-    },
     {
       "day": "Mon",
       "date": "12/14",
@@ -477,7 +432,7 @@
         "341: Rogue Space, 10 AM MT"
       ],
       "trash": true,
-      "today": false
+      "today": true
     },
     {
       "day": "Tue",
@@ -493,6 +448,27 @@
         "341: ESS Tech"
       ],
       "trash": true,
+      "today": false
+    },
+    {
+      "day": "Thu",
+      "date": "12/17",
+      "items": [
+        "Winter Party, Mrs. Barnard's class, 12:50 PM (you volunteer)"
+      ],
+      "trash": true,
+      "today": false
+    },
+    {
+      "day": "Fri",
+      "date": "12/18",
+      "items": [],
+      "today": false
+    },
+    {
+      "day": "Sat",
+      "date": "12/19",
+      "items": [],
       "today": false
     }
   ],
