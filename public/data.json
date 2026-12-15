@@ -1,49 +1,50 @@
 {
-  "updated": "2026-12-14T07:45:00-05:00",
-  "heading": "Monday, Dec 14",
-  "kicker": "Kids' week · micro1 work starts today · Stackadoo marketing on hold until it's back on Google Play · data emails paused for now",
-  "message": "Good morning! Today's frog is your first micro1 work session. Logging in also tells you whether the project is still running after the Mercor news. Santa's Helpers Day at Witt is today too. One step at a time 💛",
+  "updated": "2026-12-15T07:28:00-05:00",
+  "heading": "Tuesday, Dec 15",
+  "kicker": "Kids' week · micro1 hours · building more cold-email inboxes for the data business · Stackadoo marketing on hold until it's back on Google Play",
+  "message": "Good morning! Your new amy.sullivan@bunidata.com inbox is set up, so cold email has more room to grow. Today's frog is getting micro1 saved in Brave and logging your hours. Small steps count 💛",
   "frog": {
-    "id": "d1214-micro1",
-    "text": "micro1: log in and start working (Hubstaff on the Acer)",
-    "note": "First work day · if the project is still live, that's a good sign for the data business too"
+    "id": "d1215-micro1",
+    "text": "micro1: save your login in Brave, then log today's hours (Hubstaff on the Acer)",
+    "note": "If the vault password won't copy, ask Riley for help"
   },
   "today": [
     {
-      "id": "d1214-micro1",
-      "text": "1. micro1: log in and log your first hours",
+      "id": "d1215-micro1",
+      "text": "1. micro1: save your login in Brave and log your hours",
       "note": "Hubstaff and Slack go on the Acer only"
     },
     {
-      "id": "d1214-santa",
-      "text": "2. Santa's Helpers Day at Witt"
+      "id": "d1215-buniadvisory",
+      "text": "2. buniadvisory.com Workspace: keep your phone handy for Google's code",
+      "note": "Riley is checking the setup · amy.sullivan@bunidata.com was created this morning ✓"
     },
     {
-      "id": "d1214-usage",
-      "text": "3. Grok Bot usage check, 9 AM",
-      "note": "Weekly allowance resets 6:37 PM ET"
+      "id": "d1215-referrals",
+      "text": "3. Referral partner sign-ups as Buni LLC: tell Riley which ones",
+      "note": "AfterQuery and Patronus, plus General Environments, or hold off"
     },
     {
-      "id": "d1214-dataemails",
+      "id": "d1215-dataemails",
       "text": "4. Data emails: tell Riley when to turn them back on",
-      "note": "Paused this morning while you check micro1 · cap is the first email + 3 follow-ups"
+      "note": "Paused 12/14 · cap is the first email + 3 follow-ups"
     },
     {
-      "id": "d1214-terac",
+      "id": "d1215-terac",
       "text": "5. Terac $250/hr \"Detect AI-generated design\" role: yes or no"
     },
     {
-      "id": "d1214-gcloud",
+      "id": "d1215-gcloud",
       "text": "6. Google Cloud Essential Contacts (if not done)",
       "note": "Was due Wed 12/9 · Buni LLC account"
     },
     {
-      "id": "d1214-spark",
+      "id": "d1215-spark",
       "text": "7. Spark Driver: upload current auto insurance (if you still drive)",
       "note": "The copy on file expired around 12/11"
     },
     {
-      "id": "d1214-stackadoo",
+      "id": "d1215-stackadoo",
       "text": "8. Stackadoo: check whether it's back on Google Play",
       "note": "Marketing posts stay on hold until it is"
     }
@@ -95,6 +96,11 @@
       "name": "AI data business",
       "tag": "EMAILS PAUSED",
       "tasks": [
+        {
+          "id": "d1215-inboxes-lane",
+          "text": "More cold-email inboxes: amy.sullivan@bunidata.com created 12/15 ✓",
+          "note": "Next: buniadvisory.com Workspace check, then warm up all three inboxes"
+        },
         {
           "id": "d1209-emailonly-lane",
           "text": "Data emails paused 12/14 (first emails and follow-ups)",
@@ -324,8 +330,8 @@
         },
         {
           "id": "d1118-micro1-lane",
-          "text": "micro1 Titan Optima: start working today (Mon 12/14)",
-          "note": "Hubstaff and Slack on the Acer only"
+          "text": "micro1 Titan Optima: log hours on your work days",
+          "note": "Started Mon 12/14 · $45/hr · save the login in Brave"
         },
         {
           "id": "d1028-mercor-interview",
@@ -424,22 +430,11 @@
   ],
   "week": [
     {
-      "day": "Mon",
-      "date": "12/14",
-      "items": [
-        "Santa's Helpers Day at Witt",
-        "Grok Bot usage check, 9 AM",
-        "341: Rogue Space, 10 AM MT"
-      ],
-      "trash": true,
-      "today": true
-    },
-    {
       "day": "Tue",
       "date": "12/15",
       "items": [],
       "trash": true,
-      "today": false
+      "today": true
     },
     {
       "day": "Wed",
@@ -469,6 +464,13 @@
       "day": "Sat",
       "date": "12/19",
       "items": [],
+      "today": false
+    },
+    {
+      "day": "Sun",
+      "date": "12/20",
+      "items": [],
+      "trash": true,
       "today": false
     }
   ],
