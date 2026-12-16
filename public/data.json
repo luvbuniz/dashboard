@@ -1,51 +1,61 @@
 {
-  "updated": "2026-12-15T07:28:00-05:00",
-  "heading": "Tuesday, Dec 15",
-  "kicker": "Kids' week · micro1 hours · building more cold-email inboxes for the data business · Stackadoo marketing on hold until it's back on Google Play",
-  "message": "Good morning! Your new amy.sullivan@bunidata.com inbox is set up, so cold email has more room to grow. Today's frog is getting micro1 saved in Brave and logging your hours. Small steps count 💛",
+  "updated": "2026-12-16T07:35:00-05:00",
+  "heading": "Wednesday, Dec 16",
+  "kicker": "Kids' week · micro1 hours · new trustee lead (National HouseCheck) and a Patronus partner application in · Stackadoo marketing on hold until it's back on Google Play",
+  "message": "Good morning! Your National HouseCheck reply went out and your Patronus partner application is in, so that's two doors open. Today's frog is logging your micro1 hours. One step at a time 💛",
   "frog": {
-    "id": "d1215-micro1",
-    "text": "micro1: save your login in Brave, then log today's hours (Hubstaff on the Acer)",
-    "note": "If the vault password won't copy, ask Riley for help"
+    "id": "d1216-micro1",
+    "text": "micro1: log today's hours (Hubstaff on the Acer)",
+    "note": "Do this first, then the quick stuff"
   },
   "today": [
     {
-      "id": "d1215-micro1",
-      "text": "1. micro1: save your login in Brave and log your hours",
+      "id": "d1216-micro1",
+      "text": "1. micro1: log today's hours",
       "note": "Hubstaff and Slack go on the Acer only"
     },
     {
-      "id": "d1215-buniadvisory",
-      "text": "2. buniadvisory.com Workspace: keep your phone handy for Google's code",
-      "note": "Riley is checking the setup · amy.sullivan@bunidata.com was created this morning ✓"
+      "id": "d1216-housecheck",
+      "text": "2. National HouseCheck: Riley checks if the trustee filled out the micro1 intake form",
+      "note": "Hooman Khoshnood (Ch. 7 trustee) · your reply went out 12/15 from amy@bunillc.com · AfterQuery is the backup if micro1 passes"
     },
     {
-      "id": "d1215-referrals",
-      "text": "3. Referral partner sign-ups as Buni LLC: tell Riley which ones",
-      "note": "AfterQuery and Patronus, plus General Environments, or hold off"
+      "id": "d1216-patronus",
+      "text": "3. Patronus: watch amy@bunillc.com for your partner approval",
+      "note": "Applied 12/15 · they review in about 2 business days"
     },
     {
-      "id": "d1215-dataemails",
-      "text": "4. Data emails: tell Riley when to turn them back on",
+      "id": "d1216-boardy",
+      "text": "4. Tell Boardy you haven't received anything from Justin yet",
+      "note": "Bizarre Bunny never sent the co-exploitation agreement · ball is in his court"
+    },
+    {
+      "id": "d1216-sig",
+      "text": "5. amy.sullivan@bunidata.com: paste your signature next time you sign in",
+      "note": "Google wants your phone code on the first sign-in · amy@bunidata.com is done ✓"
+    },
+    {
+      "id": "d1216-dataemails",
+      "text": "6. Data emails: tell Riley when to turn them back on",
       "note": "Paused 12/14 · cap is the first email + 3 follow-ups"
     },
     {
-      "id": "d1215-terac",
-      "text": "5. Terac $250/hr \"Detect AI-generated design\" role: yes or no"
+      "id": "d1216-terac",
+      "text": "7. Terac $250/hr \"Detect AI-generated design\" role: yes or no"
     },
     {
-      "id": "d1215-gcloud",
-      "text": "6. Google Cloud Essential Contacts (if not done)",
+      "id": "d1216-gcloud",
+      "text": "8. Google Cloud Essential Contacts (if not done)",
       "note": "Was due Wed 12/9 · Buni LLC account"
     },
     {
-      "id": "d1215-spark",
-      "text": "7. Spark Driver: upload current auto insurance (if you still drive)",
+      "id": "d1216-spark",
+      "text": "9. Spark Driver: upload current auto insurance (if you still drive)",
       "note": "The copy on file expired around 12/11"
     },
     {
-      "id": "d1215-stackadoo",
-      "text": "8. Stackadoo: check whether it's back on Google Play",
+      "id": "d1216-stackadoo",
+      "text": "10. Stackadoo: check whether it's back on Google Play",
       "note": "Marketing posts stay on hold until it is"
     }
   ],
@@ -97,9 +107,19 @@
       "tag": "EMAILS PAUSED",
       "tasks": [
         {
-          "id": "d1215-inboxes-lane",
+          "id": "d1216-housecheck-lane",
+          "text": "National HouseCheck (Ch. 7, trustee Hooman Khoshnood): your reply went out 12/15",
+          "note": "Pointed him to micro1's intake form · AfterQuery (up to $85K) is the backup"
+        },
+        {
+          "id": "d1216-patronus-lane",
+          "text": "Patronus partner application submitted 12/15 (15% of the deal)",
+          "note": "Approval and partner link come to amy@bunillc.com in about 2 business days"
+        },
+        {
+          "id": "d1216-inboxes-lane",
           "text": "More cold-email inboxes: amy.sullivan@bunidata.com created 12/15 ✓",
-          "note": "Next: buniadvisory.com Workspace check, then warm up all three inboxes"
+          "note": "Its signature still needs your phone code · then buniadvisory.com check and warm-up"
         },
         {
           "id": "d1209-emailonly-lane",
@@ -258,7 +278,7 @@
         {
           "id": "d1204-boardy-lane",
           "text": "Bizarre Bunny (Justin Ratcliff): watch for the Wizlings co-exploitation agreement",
-          "note": "Plus process/package details, Tradie Roo page, investor materials · the follow-up call was set for Mon or Tue; reschedule if it didn't happen"
+          "note": "Nothing received as of 12/15 · tell Boardy it's with Justin"
         },
         {
           "id": "d1201-aibani-nv-lane",
@@ -430,20 +450,14 @@
   ],
   "week": [
     {
-      "day": "Tue",
-      "date": "12/15",
-      "items": [],
-      "trash": true,
-      "today": true
-    },
-    {
       "day": "Wed",
       "date": "12/16",
       "items": [
-        "341: ESS Tech"
+        "341: ESS Tech",
+        "Riley checks the HouseCheck micro1 intake"
       ],
       "trash": true,
-      "today": false
+      "today": true
     },
     {
       "day": "Thu",
@@ -457,7 +471,9 @@
     {
       "day": "Fri",
       "date": "12/18",
-      "items": [],
+      "items": [
+        "Patronus approval expected around now"
+      ],
       "today": false
     },
     {
@@ -470,6 +486,15 @@
       "day": "Sun",
       "date": "12/20",
       "items": [],
+      "trash": true,
+      "today": false
+    },
+    {
+      "day": "Mon",
+      "date": "12/21",
+      "items": [
+        "Grok Bot usage check, 9 AM"
+      ],
       "trash": true,
       "today": false
     }
