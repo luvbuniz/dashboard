@@ -1,62 +1,72 @@
 {
-  "updated": "2026-12-16T07:35:00-05:00",
-  "heading": "Wednesday, Dec 16",
-  "kicker": "Kids' week · micro1 hours · new trustee lead (National HouseCheck) and a Patronus partner application in · Stackadoo marketing on hold until it's back on Google Play",
-  "message": "Good morning! Your National HouseCheck reply went out and your Patronus partner application is in, so that's two doors open. Today's frog is logging your micro1 hours. One step at a time 💛",
+  "updated": "2026-12-17T07:45:00-05:00",
+  "heading": "Thursday, Dec 17",
+  "kicker": "Kids' week · micro1 hours · Winter Party at 12:50 · Aibani Nevada list due Dec 31 · Stackadoo REMOVE/UNDO fix is on the tablet",
+  "message": "Good morning! Busy but fun day: micro1 hours first, then Winter Party with Mrs. Barnard's class at 12:50. Cobble's brick-removal fix is on the tablet whenever you want to try it. You've got this 💛",
   "frog": {
-    "id": "d1216-micro1",
-    "text": "micro1: log today's hours (Hubstaff on the Acer)",
+    "id": "d1217-micro1",
+    "text": "micro1: log your hours before the Winter Party (Hubstaff on the Acer)",
     "note": "Do this first, then the quick stuff"
   },
   "today": [
     {
-      "id": "d1216-micro1",
-      "text": "1. micro1: log today's hours",
+      "id": "d1217-micro1",
+      "text": "1. micro1: log this morning's hours",
       "note": "Hubstaff and Slack go on the Acer only"
     },
     {
-      "id": "d1216-housecheck",
-      "text": "2. National HouseCheck: Riley checks if the trustee filled out the micro1 intake form",
-      "note": "Hooman Khoshnood (Ch. 7 trustee) · your reply went out 12/15 from amy@bunillc.com · AfterQuery is the backup if micro1 passes"
+      "id": "d1217-winterparty",
+      "text": "2. Winter Party, Mrs. Barnard's class, 12:50–2:45 PM",
+      "note": "You're volunteering"
     },
     {
-      "id": "d1216-patronus",
-      "text": "3. Patronus: watch amy@bunillc.com for your partner approval",
-      "note": "Applied 12/15 · they review in about 2 business days"
+      "id": "d1217-nvagent",
+      "text": "3. Aibani Nevada: send the Certificate of Acceptance request",
+      "note": "Draft to agent@nevadaresidentagent.com is waiting in Riley's chat · then sign the annual list ($350, due Dec 31)"
     },
     {
-      "id": "d1216-boardy",
-      "text": "4. Tell Boardy you haven't received anything from Justin yet",
-      "note": "Bizarre Bunny never sent the co-exploitation agreement · ball is in his court"
+      "id": "d1217-stackadoo",
+      "text": "4. Stackadoo: try trim14r2 on the tablet",
+      "note": "Sticky REMOVE ON, bigger UNDO, music default on · tablet volume is down · PR #18"
     },
     {
-      "id": "d1216-sig",
-      "text": "5. amy.sullivan@bunidata.com: paste your signature next time you sign in",
-      "note": "Google wants your phone code on the first sign-in · amy@bunidata.com is done ✓"
+      "id": "d1217-library",
+      "text": "5. Find the 2 Amulet books and return them to the library",
+      "note": "The Cloud Searchers + The Stonekeeper's Curse · $25.98 bill comes off once they're back"
     },
     {
-      "id": "d1216-dataemails",
-      "text": "6. Data emails: tell Riley when to turn them back on",
+      "id": "d1217-housecheck",
+      "text": "6. National HouseCheck: check your micro1 referral dashboard",
+      "note": "Not signed up as of 12/16 · Hooman got the intake link 12/15"
+    },
+    {
+      "id": "d1217-patronus",
+      "text": "7. Patronus: watch amy@bunillc.com for your partner approval",
+      "note": "Applied 12/15 · nothing yet as of this morning"
+    },
+    {
+      "id": "d1217-jobs",
+      "text": "8. Greystar Curriculum Designer + URJ AI Enablement Manager: create applicant accounts",
+      "note": "Workday and BrightMove · Numerator application went in 12/16 ✓"
+    },
+    {
+      "id": "d1217-boardy",
+      "text": "9. Tell Boardy you haven't received anything from Justin yet",
+      "note": "Bizarre Bunny never sent the co-exploitation agreement"
+    },
+    {
+      "id": "d1217-sig",
+      "text": "10. amy.sullivan@bunidata.com: paste your signature next time you sign in",
+      "note": "Google wants your phone code on the first sign-in"
+    },
+    {
+      "id": "d1217-dataemails",
+      "text": "11. Data emails: tell Riley when to turn them back on",
       "note": "Paused 12/14 · cap is the first email + 3 follow-ups"
     },
     {
-      "id": "d1216-terac",
-      "text": "7. Terac $250/hr \"Detect AI-generated design\" role: yes or no"
-    },
-    {
-      "id": "d1216-gcloud",
-      "text": "8. Google Cloud Essential Contacts (if not done)",
-      "note": "Was due Wed 12/9 · Buni LLC account"
-    },
-    {
-      "id": "d1216-spark",
-      "text": "9. Spark Driver: upload current auto insurance (if you still drive)",
-      "note": "The copy on file expired around 12/11"
-    },
-    {
-      "id": "d1216-stackadoo",
-      "text": "10. Stackadoo: check whether it's back on Google Play",
-      "note": "Marketing posts stay on hold until it is"
+      "id": "d1217-terac",
+      "text": "12. Terac $250/hr \"Detect AI-generated design\" role: yes or no"
     }
   ],
   "quick": [
@@ -66,7 +76,9 @@
     "Call about the $780 HOA check, Nevada's Finest (10 min)",
     "Add Newhouse's Google Voice number to the Pharaoh Oil & Gas card (2 min)",
     "Monthly Pibank / E*Trade check (10 min)",
-    "Tell Riley: retry the 3 blocked follow-ups? Sierra Lobo, MicroSeismic, Ultramet (2 min)"
+    "Tell Riley: retry the 3 blocked follow-ups? Sierra Lobo, MicroSeismic, Ultramet (2 min)",
+    "Google Cloud Essential Contacts for Buni LLC, if not done (was due 12/9) (5 min)",
+    "Spark Driver: upload current auto insurance, if you still drive (5 min)"
   ],
   "lanes": [
     {
@@ -75,6 +87,11 @@
       "name": "Stackadoo",
       "tag": "TOP PRIORITY",
       "tasks": [
+        {
+          "id": "d1217-sd-trim14r2",
+          "text": "trim14r2 is on the tablet: sticky REMOVE ON, easier double-tap, bigger UNDO, music default on",
+          "note": "Fix for Leo getting stuck removing bricks · PR #18 · test when the kids aren't playing"
+        },
         {
           "id": "d1210-sd-mathtobuild",
           "text": "\"Math to build\" clip and other posts: on hold",
@@ -94,6 +111,11 @@
           "id": "d1209-sd-claude",
           "text": "Use the Claude API credits on the menus before they expire Jan 6",
           "note": "Cobble can spruce up the menus"
+        },
+        {
+          "id": "d1217-sd-boddle",
+          "text": "Boddle ideas: a light pet or quest loop on top of building, later",
+          "note": "Kids love Boddle's quick dopamine hits · Stackadoo's edge is building"
         }
       ],
       "facts": [
@@ -109,12 +131,12 @@
         {
           "id": "d1216-housecheck-lane",
           "text": "National HouseCheck (Ch. 7, trustee Hooman Khoshnood): your reply went out 12/15",
-          "note": "Pointed him to micro1's intake form · AfterQuery (up to $85K) is the backup"
+          "note": "micro1 referral dashboard 12/16: he hasn't signed up yet · AfterQuery (up to $85K) is the backup"
         },
         {
           "id": "d1216-patronus-lane",
           "text": "Patronus partner application submitted 12/15 (15% of the deal)",
-          "note": "Approval and partner link come to amy@bunillc.com in about 2 business days"
+          "note": "No approval email yet as of 12/17 morning · it comes to amy@bunillc.com"
         },
         {
           "id": "d1216-inboxes-lane",
@@ -173,7 +195,7 @@
         },
         {
           "id": "d1118-new-leads-lane",
-          "text": "ESS Tech follow-up sent 12:56 PM ET. 341 is Wed 12/16.",
+          "text": "ESS Tech follow-up sent; 341 was Wed 12/16.",
           "note": "Sent to dwctrustee@gmail.com (Gmail 1a1efcd4d7bd025f). His other fitting estates are on card 1118-M13."
         },
         {
@@ -204,7 +226,7 @@
         {
           "id": "d1112-rogue-lane",
           "text": "Rogue Space: watch for Aaron Conrardy's lien answer",
-          "note": "He was checking with the secured bank on 11/12 · will fill the micro1 intake · 341 is Mon 12/14, 10 AM MT"
+          "note": "He was checking with the secured bank on 11/12 · will fill the micro1 intake · 341 was Mon 12/14"
         },
         {
           "id": "d1112-caribbean-lane",
@@ -282,8 +304,8 @@
         },
         {
           "id": "d1201-aibani-nv-lane",
-          "text": "Aibani LLC Nevada annual list: approve the $350 and file",
-          "note": "Agent change still needs Nevada Registered Agent LLC's signed Certificate of Acceptance · nothing signed or paid yet · due Dec 31"
+          "text": "Aibani LLC Nevada annual list ($350): draft is at Review and Sign in ORION",
+          "note": "Due Dec 31 · Certificate of Acceptance request to Nevada Registered Agent drafted 12/16, not sent yet · sign and pay after"
         },
         {
           "id": "d1125-mcleod-lane",
@@ -343,6 +365,11 @@
       "emoji": "🧠",
       "name": "AI training",
       "tasks": [
+        {
+          "id": "d1217-jobs-lane",
+          "text": "Greystar Curriculum Designer (Workday) + URJ AI Enablement Manager (BrightMove)",
+          "note": "Need applicant accounts from you · Numerator Customer Education Manager applied 12/16 ✓"
+        },
         {
           "id": "d1211-terac-lane",
           "text": "Terac: Senior Designers & Art Directors, detect AI-generated design ($250/hr)",
@@ -450,23 +477,13 @@
   ],
   "week": [
     {
-      "day": "Wed",
-      "date": "12/16",
-      "items": [
-        "341: ESS Tech",
-        "Riley checks the HouseCheck micro1 intake"
-      ],
-      "trash": true,
-      "today": true
-    },
-    {
       "day": "Thu",
       "date": "12/17",
       "items": [
         "Winter Party, Mrs. Barnard's class, 12:50 PM (you volunteer)"
       ],
       "trash": true,
-      "today": false
+      "today": true
     },
     {
       "day": "Fri",
@@ -496,6 +513,12 @@
         "Grok Bot usage check, 9 AM"
       ],
       "trash": true,
+      "today": false
+    },
+    {
+      "day": "Tue",
+      "date": "12/22",
+      "items": [],
       "today": false
     }
   ],
