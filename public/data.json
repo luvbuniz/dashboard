@@ -1,89 +1,91 @@
 {
-  "updated": "2026-12-18T07:27:35-05:00",
-  "heading": "Friday, Dec 18",
-  "kicker": "Handoff day (kids to David at 3) · Coffee with Sherri 8:45 · Samantha Zoom 1:00 · SAM.gov statement + Aibani Nevada list",
-  "message": "Happy Friday! Coffee with Sherri at 8:45, Samantha Nicholas Zoom at 1:00, and kids head to David's at 3:00 (end of first semester). Good day to log micro1 hours and knock out the SAM.gov statement and Aibani Nevada filing. You've got this 💛",
+  "updated": "2026-12-21T07:32:57-05:00",
+  "heading": "Monday, Dec 21",
+  "kicker": "Kid-free week · micro1 interview closes ~1:13 PM · Chandler Wilcox (OpenFlix) 2:30 PM · Winter Break starts",
+  "message": "Happy Monday! Kid-free week is on — knock out that extended micro1 AI interview on desktop before ~1:13 PM ET, then you've got your 2:30 PM Boardy intro with Chandler Wilcox (OpenFlix). Great quiet week to test Stackadoo and clear SAM.gov + the $60 Aibani agent change. You've got this 💛",
   "frog": {
-    "id": "d1218-micro1",
-    "text": "micro1: log your hours between coffee and the 1:00 PM Zoom (Hubstaff on the Acer)",
-    "note": "Paid hours first, then SAM.gov + Aibani admin"
+    "id": "d1221-micro1-interview",
+    "text": "micro1 AI interview: knock it out on desktop before the ~1:13 PM ET deadline",
+    "note": "Extended 24 hrs from Sun 1:13 PM ET · desktop only · leaves the afternoon clear for Chandler at 2:30"
   },
   "today": [
     {
-      "id": "d1218-sherri",
-      "text": "1. Coffee break with Sherri at Roots, 8:45–9:45 AM",
-      "note": "Roots"
+      "id": "d1221-usage",
+      "text": "1. Weekly Grok Bot usage check, 9:00–9:15 AM",
+      "note": "Resets 6:37 PM ET"
     },
     {
-      "id": "d1218-micro1",
-      "text": "2. micro1: log today's hours",
+      "id": "d1221-micro1-interview",
+      "text": "2. micro1 AI interview (desktop only) — closes ~1:13 PM ET",
+      "note": "24-hour extension from Sun 1:13 PM ET · check your micro1 Applied page for any second pending interview"
+    },
+    {
+      "id": "d1221-micro1-hours",
+      "text": "3. micro1 Titan Optima: log today's hours",
       "note": "Hubstaff and Slack go on the Acer only"
     },
     {
-      "id": "d1218-samgov",
-      "text": "3. SAM.gov (Buni LLC): drop a recent Chase statement in Riley's chat",
+      "id": "d1221-chandler",
+      "text": "4. Chandler Wilcox / Amy (Boardy intro, OpenFlix), 2:30–3:00 PM",
+      "note": "admin@openluxe.co · confirmed Sun 12/20"
+    },
+    {
+      "id": "d1221-samgov",
+      "text": "5. SAM.gov (Buni LLC): drop a recent Chase statement in Riley's chat",
       "note": "Needs Buni LLC + 11605 Monument Dr, Unit 2311, Bradenton, FL 34211 · Riley redacts & uploads with WY Articles"
     },
     {
-      "id": "d1218-nvagent",
-      "text": "4. Aibani Nevada: sign and pay the annual list in ORION ($350, due Dec 31)",
-      "note": "Signed Certificate of Acceptance arrived 12/17 ✓"
+      "id": "d1221-nvagent",
+      "text": "6. Aibani Nevada: green-light the $60 registered-agent Statement of Change in ORION",
+      "note": "Annual List ($358.75) paid ✓ · Signed Certificate of Acceptance arrived 12/17 ✓ · due Dec 31"
     },
     {
-      "id": "d1218-samantha",
-      "text": "5. Zoom Meeting with Samantha Nicholas, 1:00–2:00 PM"
-    },
-    {
-      "id": "d1218-handoff",
-      "text": "6. Kids head to David at 3:00 PM",
-      "note": "End of First Semester & Long Winter's Nap Day at Witt · kid-free week starts"
-    },
-    {
-      "id": "d1218-stackadoo",
+      "id": "d1221-stackadoo",
       "text": "7. Stackadoo: try trim14r2 on the tablet",
-      "note": "Sticky REMOVE ON, bigger UNDO, music default on · tablet volume is down · PR #18"
+      "note": "Sticky REMOVE ON, bigger UNDO, music default on · tablet volume is down · PR #18 · kid-free week"
     },
     {
-      "id": "d1218-library",
+      "id": "d1221-library",
       "text": "8. Find the 2 Amulet books and return them to the library",
       "note": "The Cloud Searchers + The Stonekeeper's Curse · $25.98 bill comes off once they're back"
     },
     {
-      "id": "d1218-housecheck",
+      "id": "d1221-housecheck",
       "text": "9. National HouseCheck: check your micro1 referral dashboard",
       "note": "Not signed up as of 12/16 · Hooman got the intake link 12/15"
     },
     {
-      "id": "d1218-patronus",
+      "id": "d1221-patronus",
       "text": "10. Patronus: watch amy@bunillc.com for your partner approval",
-      "note": "Applied 12/15 · expected around today"
+      "note": "Applied 12/15"
     },
     {
-      "id": "d1218-jobs",
+      "id": "d1221-jobs",
       "text": "11. Greystar Curriculum Designer + URJ AI Enablement Manager: create applicant accounts",
       "note": "Workday and BrightMove · Numerator applied 12/16 ✓"
     },
     {
-      "id": "d1218-boardy",
+      "id": "d1221-boardy",
       "text": "12. Tell Boardy you haven't received anything from Justin yet",
       "note": "Bizarre Bunny never sent the co-exploitation agreement"
     },
     {
-      "id": "d1218-sig",
+      "id": "d1221-sig",
       "text": "13. amy.sullivan@bunidata.com: paste your signature next time you sign in",
       "note": "Google wants your phone code on the first sign-in"
     },
     {
-      "id": "d1218-dataemails",
+      "id": "d1221-dataemails",
       "text": "14. Data emails: tell Riley when to turn them back on",
       "note": "Paused 12/14 · cap is the first email + 3 follow-ups"
     },
     {
-      "id": "d1218-terac",
+      "id": "d1221-terac",
       "text": "15. Terac $250/hr \"Detect AI-generated design\" role: yes or no"
     }
   ],
   "quick": [
+    "Top up Leo's SchoolCafé balance ($10.95 left, before school resumes Jan 7) (2 min)",
     "Confirm the Chase payment posted (it was due 12/7) (2 min)",
     "Send Justin your @Wizlings and @Stackadoo links (2 min)",
     "Check for Kolegend's replacement cover tracking email (5 min)",
@@ -323,8 +325,8 @@
         },
         {
           "id": "d1201-aibani-nv-lane",
-          "text": "Aibani LLC Nevada annual list ($350): draft is at Review and Sign in ORION",
-          "note": "Due Dec 31 · Signed Certificate of Acceptance arrived from Nevada Registered Agent 12/17 ✓ · upload, sign, and pay"
+          "text": "Aibani LLC Nevada registered-agent Statement of Change ($60 in ORION)",
+          "note": "Annual List ($358.75) paid ✓ (NV261217N05342) · Signed Certificate of Acceptance arrived 12/17 ✓ · due Dec 31"
         },
         {
           "id": "d1125-mcleod-lane",
@@ -384,6 +386,11 @@
       "emoji": "🧠",
       "name": "AI training",
       "tasks": [
+        {
+          "id": "d1221-micro1-int-lane",
+          "text": "micro1 AI interview (desktop only) — extended link closes ~1:13 PM ET today",
+          "note": "Check your micro1 Applied page for any second pending interview"
+        },
         {
           "id": "d1217-jobs-lane",
           "text": "Greystar Curriculum Designer (Workday) + URJ AI Enablement Manager (BrightMove)",
@@ -478,7 +485,7 @@
         {
           "id": "home-vacuum",
           "text": "Vacuum the living room",
-          "note": "15 min · good after 3 PM today (Fiona hates the vacuum)"
+          "note": "15 min · kid-free week, good anytime (Fiona hates the vacuum)"
         }
       ]
     },
@@ -489,43 +496,22 @@
       "tasks": [],
       "facts": [
         "Fiona got into the gifted program 🎉 (11/19) · Parent Input Form + Meeting Notice p. 2 due before Mon 1/11 8:15 AM meeting",
-        "Kids head to David today (Fri 12/18, 3 PM) · End of First Semester at Witt; Winter Break Dec 21–Jan 6"
+        "Kids are with David through Christmas morning · back with Mommy Fri 12/25 at 3 PM · Witt Winter Break Dec 21–Jan 6"
       ]
     }
   ],
   "week": [
     {
-      "day": "Fri",
-      "date": "12/18",
-      "items": [
-        "Coffee with Sherri at Roots, 8:45 AM",
-        "Zoom with Samantha Nicholas, 1:00 PM",
-        "Kids to David, 3:00 PM (End of First Semester)"
-      ],
-      "today": true
-    },
-    {
-      "day": "Sat",
-      "date": "12/19",
-      "items": [],
-      "today": false
-    },
-    {
-      "day": "Sun",
-      "date": "12/20",
-      "items": [],
-      "trash": true,
-      "today": false
-    },
-    {
       "day": "Mon",
       "date": "12/21",
       "items": [
-        "Grok Bot usage check, 9 AM",
+        "Grok Bot usage check, 9:00 AM",
+        "micro1 AI interview closes ~1:13 PM",
+        "Chandler Wilcox (OpenFlix), 2:30 PM",
         "Witt Winter Break starts"
       ],
       "trash": true,
-      "today": false
+      "today": true
     },
     {
       "day": "Tue",
@@ -543,6 +529,30 @@
         "Fresh Market grocery pickup, 9–11 AM"
       ],
       "trash": true,
+      "today": false
+    },
+    {
+      "day": "Thu",
+      "date": "12/24",
+      "items": [
+        "Christmas Eve",
+        "Call kids, 7:15 PM (text David first)"
+      ],
+      "today": false
+    },
+    {
+      "day": "Fri",
+      "date": "12/25",
+      "items": [
+        "Christmas Day",
+        "Kids back with Mommy, 3:00 PM"
+      ],
+      "today": false
+    },
+    {
+      "day": "Sat",
+      "date": "12/26",
+      "items": [],
       "today": false
     }
   ],
