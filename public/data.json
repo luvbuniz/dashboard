@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-21T07:32:57-05:00",
-  "heading": "Monday, Dec 21",
-  "kicker": "Kid-free week · micro1 interview closes ~1:13 PM · Chandler Wilcox (OpenFlix) 2:30 PM · Winter Break starts",
-  "message": "Happy Monday! Kid-free week is on — knock out that extended micro1 AI interview on desktop before ~1:13 PM ET, then you've got your 2:30 PM Boardy intro with Chandler Wilcox (OpenFlix). Great quiet week to test Stackadoo and clear SAM.gov + the $60 Aibani agent change. You've got this 💛",
+  "updated": "2026-12-22T07:36:51-05:00",
+  "heading": "Tuesday, Dec 22",
+  "kicker": "Kid-free week · Clone Amy live on OpenFlix · Call kids 7:15 PM · Aibani NV due Dec 31",
+  "message": "Happy Tuesday! Huge wins yesterday — Stackadoo 1.0.43 is in Google Play review and Clone Amy Ep 1–6 goes live on OpenFlix today. With an open calendar until your 7:15 PM call with the kids, today is a great day to clear the $60 Aibani Nevada agent change (due Dec 31) and drop a Chase statement for SAM.gov. You've got this 💛",
   "frog": {
-    "id": "d1221-micro1-interview",
-    "text": "micro1 AI interview: knock it out on desktop before the ~1:13 PM ET deadline",
-    "note": "Extended 24 hrs from Sun 1:13 PM ET · desktop only · leaves the afternoon clear for Chandler at 2:30"
+    "id": "d1222-nvagent",
+    "text": "Aibani Nevada: green-light the $60 registered-agent Statement of Change in ORION",
+    "note": "Annual List ($358.75) paid ✓ · Signed Certificate of Acceptance arrived 12/17 ✓ · due Dec 31"
   },
   "today": [
     {
-      "id": "d1221-usage",
-      "text": "1. Weekly Grok Bot usage check, 9:00–9:15 AM",
-      "note": "Resets 6:37 PM ET"
-    },
-    {
-      "id": "d1221-micro1-interview",
-      "text": "2. micro1 AI interview (desktop only) — closes ~1:13 PM ET",
-      "note": "24-hour extension from Sun 1:13 PM ET · check your micro1 Applied page for any second pending interview"
-    },
-    {
-      "id": "d1221-micro1-hours",
-      "text": "3. micro1 Titan Optima: log today's hours",
+      "id": "d1222-micro1-hours",
+      "text": "1. micro1 Titan Optima: log today's hours",
       "note": "Hubstaff and Slack go on the Acer only"
     },
     {
-      "id": "d1221-chandler",
-      "text": "4. Chandler Wilcox / Amy (Boardy intro, OpenFlix), 2:30–3:00 PM",
-      "note": "admin@openluxe.co · confirmed Sun 12/20"
-    },
-    {
-      "id": "d1221-samgov",
-      "text": "5. SAM.gov (Buni LLC): drop a recent Chase statement in Riley's chat",
-      "note": "Needs Buni LLC + 11605 Monument Dr, Unit 2311, Bradenton, FL 34211 · Riley redacts & uploads with WY Articles"
-    },
-    {
-      "id": "d1221-nvagent",
-      "text": "6. Aibani Nevada: green-light the $60 registered-agent Statement of Change in ORION",
+      "id": "d1222-nvagent",
+      "text": "2. Aibani Nevada: green-light the $60 registered-agent Statement of Change in ORION",
       "note": "Annual List ($358.75) paid ✓ · Signed Certificate of Acceptance arrived 12/17 ✓ · due Dec 31"
     },
     {
-      "id": "d1221-stackadoo",
-      "text": "7. Stackadoo: try trim14r2 on the tablet",
-      "note": "Sticky REMOVE ON, bigger UNDO, music default on · tablet volume is down · PR #18 · kid-free week"
+      "id": "d1222-samgov",
+      "text": "3. SAM.gov (Buni LLC): drop a recent Chase statement in Riley's chat",
+      "note": "Needs Buni LLC + 11605 Monument Dr, Unit 2311, Bradenton, FL 34211 · Riley redacts & uploads with WY Articles"
     },
     {
-      "id": "d1221-library",
-      "text": "8. Find the 2 Amulet books and return them to the library",
+      "id": "d1222-stackadoo",
+      "text": "4. Stackadoo 1.0.43: watch for Google Play approval",
+      "note": "PR #21 (trim14u3) merged & submitted to Production 12/21 ✓ · under-4 GB RAM exclusion active"
+    },
+    {
+      "id": "d1222-openflix",
+      "text": "5. Clone Amy on OpenFlix: check Ep 1–6 going live today",
+      "note": "Short Film Series (free hosting) · social links added · 8-min festival cut held back"
+    },
+    {
+      "id": "d1222-flavorific",
+      "text": "6. Flavorific: post today's daily Short",
+      "note": "Revived YouTube channel"
+    },
+    {
+      "id": "d1222-library",
+      "text": "7. Find the 2 Amulet books and return them to the library",
       "note": "The Cloud Searchers + The Stonekeeper's Curse · $25.98 bill comes off once they're back"
     },
     {
-      "id": "d1221-housecheck",
-      "text": "9. National HouseCheck: check your micro1 referral dashboard",
+      "id": "d1222-housecheck",
+      "text": "8. National HouseCheck: check your micro1 referral dashboard",
       "note": "Not signed up as of 12/16 · Hooman got the intake link 12/15"
     },
     {
-      "id": "d1221-patronus",
-      "text": "10. Patronus: watch amy@bunillc.com for your partner approval",
+      "id": "d1222-patronus",
+      "text": "9. Patronus: watch amy@bunillc.com for your partner approval",
       "note": "Applied 12/15"
     },
     {
-      "id": "d1221-jobs",
-      "text": "11. Greystar Curriculum Designer + URJ AI Enablement Manager: create applicant accounts",
+      "id": "d1222-jobs",
+      "text": "10. Greystar Curriculum Designer + URJ AI Enablement Manager: create applicant accounts",
       "note": "Workday and BrightMove · Numerator applied 12/16 ✓"
     },
     {
-      "id": "d1221-boardy",
-      "text": "12. Tell Boardy you haven't received anything from Justin yet",
+      "id": "d1222-boardy",
+      "text": "11. Tell Boardy you haven't received anything from Justin yet",
       "note": "Bizarre Bunny never sent the co-exploitation agreement"
     },
     {
-      "id": "d1221-sig",
-      "text": "13. amy.sullivan@bunidata.com: paste your signature next time you sign in",
+      "id": "d1222-sig",
+      "text": "12. amy.sullivan@bunidata.com: paste your signature next time you sign in",
       "note": "Google wants your phone code on the first sign-in"
     },
     {
-      "id": "d1221-dataemails",
-      "text": "14. Data emails: tell Riley when to turn them back on",
+      "id": "d1222-dataemails",
+      "text": "13. Data emails: tell Riley when to turn them back on",
       "note": "Paused 12/14 · cap is the first email + 3 follow-ups"
     },
     {
-      "id": "d1221-terac",
-      "text": "15. Terac $250/hr \"Detect AI-generated design\" role: yes or no"
+      "id": "d1222-terac",
+      "text": "14. Terac $250/hr \"Detect AI-generated design\" role: yes or no"
+    },
+    {
+      "id": "d1222-callkids",
+      "text": "15. Call kids, 7:15–7:30 PM (text David first)",
+      "note": "Kids with David through Christmas morning"
     }
   ],
   "quick": [
@@ -104,9 +104,9 @@
       "tag": "TOP PRIORITY",
       "tasks": [
         {
-          "id": "d1217-sd-trim14r2",
-          "text": "trim14r2 is on the tablet: sticky REMOVE ON, easier double-tap, bigger UNDO, music default on",
-          "note": "Fix for Leo getting stuck removing bricks · PR #18 · test when the kids aren't playing"
+          "id": "d1222-sd-playreview",
+          "text": "Stackadoo 1.0.43 (trim14u3) submitted to Google Play Production for review 12/21 ✓",
+          "note": "PR #21 merged · under-4 GB RAM exclusion active · watch for approval"
         },
         {
           "id": "d1210-sd-mathtobuild",
@@ -144,6 +144,11 @@
       "name": "AI data business",
       "tag": "EMAILS PAUSED",
       "tasks": [
+        {
+          "id": "d1222-uk-lead-lane",
+          "text": "UK advisory group inbound data-brokering inquiry: reply sent 12/21 ✓",
+          "note": "Live lead · watch for their reply"
+        },
         {
           "id": "d1216-housecheck-lane",
           "text": "National HouseCheck (Ch. 7, trustee Hooman Khoshnood): your reply went out 12/15",
@@ -387,11 +392,6 @@
       "name": "AI training",
       "tasks": [
         {
-          "id": "d1221-micro1-int-lane",
-          "text": "micro1 AI interview (desktop only) — extended link closes ~1:13 PM ET today",
-          "note": "Check your micro1 Applied page for any second pending interview"
-        },
-        {
           "id": "d1217-jobs-lane",
           "text": "Greystar Curriculum Designer (Workday) + URJ AI Enablement Manager (BrightMove)",
           "note": "Need applicant accounts from you · Numerator Customer Education Manager applied 12/16 ✓"
@@ -495,32 +495,21 @@
       "name": "Kids & calendar",
       "tasks": [],
       "facts": [
-        "Fiona got into the gifted program 🎉 (11/19) · Parent Input Form + Meeting Notice p. 2 due before Mon 1/11 8:15 AM meeting",
+        "Fiona got into the gifted program 🎉 (11/19) · forms emailed & confirmed ✓ · separate meeting Mon 1/11 8:15 AM at Gene Witt",
         "Kids are with David through Christmas morning · back with Mommy Fri 12/25 at 3 PM · Witt Winter Break Dec 21–Jan 6"
       ]
     }
   ],
   "week": [
     {
-      "day": "Mon",
-      "date": "12/21",
-      "items": [
-        "Grok Bot usage check, 9:00 AM",
-        "micro1 AI interview closes ~1:13 PM",
-        "Chandler Wilcox (OpenFlix), 2:30 PM",
-        "Witt Winter Break starts"
-      ],
-      "trash": true,
-      "today": true
-    },
-    {
       "day": "Tue",
       "date": "12/22",
       "items": [
+        "Clone Amy Ep 1–6 live on OpenFlix",
         "Call kids, 7:15 PM (text David first)"
       ],
       "trash": true,
-      "today": false
+      "today": true
     },
     {
       "day": "Wed",
@@ -553,6 +542,13 @@
       "day": "Sat",
       "date": "12/26",
       "items": [],
+      "today": false
+    },
+    {
+      "day": "Sun",
+      "date": "12/27",
+      "items": [],
+      "trash": true,
       "today": false
     }
   ],
