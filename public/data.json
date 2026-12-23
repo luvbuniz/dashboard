@@ -1,100 +1,135 @@
 {
-  "updated": "2026-12-22T07:36:51-05:00",
-  "heading": "Tuesday, Dec 22",
-  "kicker": "Kid-free week · Clone Amy live on OpenFlix · Call kids 7:15 PM · Aibani NV due Dec 31",
-  "message": "Happy Tuesday! Huge wins yesterday — Stackadoo 1.0.43 is in Google Play review and Clone Amy Ep 1–6 goes live on OpenFlix today. With an open calendar until your 7:15 PM call with the kids, today is a great day to clear the $60 Aibani Nevada agent change (due Dec 31) and drop a Chase statement for SAM.gov. You've got this 💛",
+  "updated": "2026-12-23T07:28:46-05:00",
+  "heading": "Wednesday, Dec 23",
+  "kicker": "Kid-free week · Fresh Market pickup 9–11 AM · Clone Amy submitted to Atlas Cloud ✓ · Aibani NV due Dec 31",
+  "message": "Happy Wednesday! Big win last night — Clone Amy is officially submitted to the Atlas Cloud AI Short Film Competition. You've got Fresh Market grocery pickup between 9 and 11 AM, and the rest of the day is wide open to clear the $60 Aibani Nevada agent change (due Dec 31), drop a Chase statement for SAM.gov, and brainstorm Stackadoo events with Claude Duet. You've got this 💛",
   "frog": {
-    "id": "d1222-nvagent",
+    "id": "d1223-nvagent",
     "text": "Aibani Nevada: green-light the $60 registered-agent Statement of Change in ORION",
     "note": "Annual List ($358.75) paid ✓ · Signed Certificate of Acceptance arrived 12/17 ✓ · due Dec 31"
   },
   "today": [
     {
-      "id": "d1222-micro1-hours",
-      "text": "1. micro1 Titan Optima: log today's hours",
+      "id": "d1223-freshmarket",
+      "text": "1. Fresh Market grocery pickup, 9:00–11:00 AM",
+      "note": "11525 SR 70 E., Lakewood Ranch"
+    },
+    {
+      "id": "d1223-micro1-hours",
+      "text": "2. micro1 Titan Optima: log today's hours",
       "note": "Hubstaff and Slack go on the Acer only"
     },
     {
-      "id": "d1222-nvagent",
-      "text": "2. Aibani Nevada: green-light the $60 registered-agent Statement of Change in ORION",
+      "id": "d1223-nvagent",
+      "text": "3. Aibani Nevada: green-light the $60 registered-agent Statement of Change in ORION",
       "note": "Annual List ($358.75) paid ✓ · Signed Certificate of Acceptance arrived 12/17 ✓ · due Dec 31"
     },
     {
-      "id": "d1222-samgov",
-      "text": "3. SAM.gov (Buni LLC): drop a recent Chase statement in Riley's chat",
+      "id": "d1223-samgov",
+      "text": "4. SAM.gov (Buni LLC): drop a recent Chase statement in Riley's chat",
       "note": "Needs Buni LLC + 11605 Monument Dr, Unit 2311, Bradenton, FL 34211 · Riley redacts & uploads with WY Articles"
     },
     {
-      "id": "d1222-stackadoo",
-      "text": "4. Stackadoo 1.0.43: watch for Google Play approval",
-      "note": "PR #21 (trim14u3) merged & submitted to Production 12/21 ✓ · under-4 GB RAM exclusion active"
+      "id": "d1223-stackadoo",
+      "text": "5. Stackadoo 1.0.43: watch for Google Play approval + brainstorm events/marketing with Claude Duet",
+      "note": "PR #21 (trim14u3) submitted to Production 12/21 ✓ · Claude Duet holiday credit runs through Dec 25"
     },
     {
-      "id": "d1222-openflix",
-      "text": "5. Clone Amy on OpenFlix: check Ep 1–6 going live today",
-      "note": "Short Film Series (free hosting) · social links added · 8-min festival cut held back"
+      "id": "d1223-content",
+      "text": "6. Flavorific & Ami Studios: post today's daily Short + check 9 AM TikTok Short #2",
+      "note": "Disco Bakery Short scheduled for @amistudiostv 9:00 AM ET · Clone Amy submitted to Atlas Cloud ✓"
     },
     {
-      "id": "d1222-flavorific",
-      "text": "6. Flavorific: post today's daily Short",
-      "note": "Revived YouTube channel"
-    },
-    {
-      "id": "d1222-library",
+      "id": "d1223-library",
       "text": "7. Find the 2 Amulet books and return them to the library",
       "note": "The Cloud Searchers + The Stonekeeper's Curse · $25.98 bill comes off once they're back"
     },
     {
-      "id": "d1222-housecheck",
+      "id": "d1223-housecheck",
       "text": "8. National HouseCheck: check your micro1 referral dashboard",
       "note": "Not signed up as of 12/16 · Hooman got the intake link 12/15"
     },
     {
-      "id": "d1222-patronus",
+      "id": "d1223-patronus",
       "text": "9. Patronus: watch amy@bunillc.com for your partner approval",
       "note": "Applied 12/15"
     },
     {
-      "id": "d1222-jobs",
+      "id": "d1223-jobs",
       "text": "10. Greystar Curriculum Designer + URJ AI Enablement Manager: create applicant accounts",
       "note": "Workday and BrightMove · Numerator applied 12/16 ✓"
     },
     {
-      "id": "d1222-boardy",
+      "id": "d1223-boardy",
       "text": "11. Tell Boardy you haven't received anything from Justin yet",
       "note": "Bizarre Bunny never sent the co-exploitation agreement"
     },
     {
-      "id": "d1222-sig",
+      "id": "d1223-sig",
       "text": "12. amy.sullivan@bunidata.com: paste your signature next time you sign in",
       "note": "Google wants your phone code on the first sign-in"
     },
     {
-      "id": "d1222-dataemails",
+      "id": "d1223-dataemails",
       "text": "13. Data emails: tell Riley when to turn them back on",
       "note": "Paused 12/14 · cap is the first email + 3 follow-ups"
     },
     {
-      "id": "d1222-terac",
+      "id": "d1223-terac",
       "text": "14. Terac $250/hr \"Detect AI-generated design\" role: yes or no"
-    },
-    {
-      "id": "d1222-callkids",
-      "text": "15. Call kids, 7:15–7:30 PM (text David first)",
-      "note": "Kids with David through Christmas morning"
     }
   ],
-  "quick": [
-    "Top up Leo's SchoolCafé balance ($10.95 left, before school resumes Jan 7) (2 min)",
-    "Confirm the Chase payment posted (it was due 12/7) (2 min)",
-    "Send Justin your @Wizlings and @Stackadoo links (2 min)",
-    "Check for Kolegend's replacement cover tracking email (5 min)",
-    "Call about the $780 HOA check, Nevada's Finest (10 min)",
-    "Add Newhouse's Google Voice number to the Pharaoh Oil & Gas card (2 min)",
-    "Monthly Pibank / E*Trade check (10 min)",
-    "Tell Riley: retry the 3 blocked follow-ups? Sierra Lobo, MicroSeismic, Ultramet (2 min)",
-    "Google Cloud Essential Contacts for Buni LLC, if not done (was due 12/9) (5 min)",
-    "Spark Driver: upload current auto insurance, if you still drive (5 min)"
+  "week": [
+    {
+      "day": "Wed",
+      "date": "12/23",
+      "items": [
+        "Fresh Market grocery pickup, 9–11 AM"
+      ],
+      "trash": true,
+      "today": true
+    },
+    {
+      "day": "Thu",
+      "date": "12/24",
+      "items": [
+        "Christmas Eve",
+        "Call kids, 7:15 PM (text David first)"
+      ],
+      "today": false
+    },
+    {
+      "day": "Fri",
+      "date": "12/25",
+      "items": [
+        "Christmas Day",
+        "Kids back with Mommy, 3:00 PM"
+      ],
+      "today": false
+    },
+    {
+      "day": "Sat",
+      "date": "12/26",
+      "items": [],
+      "today": false
+    },
+    {
+      "day": "Sun",
+      "date": "12/27",
+      "items": [],
+      "trash": true,
+      "today": false
+    },
+    {
+      "day": "Mon",
+      "date": "12/28",
+      "items": [
+        "Weekly Grok Bot usage check, 9:00 AM",
+        "Honeybun Threads 2-month check-in, 9:30 AM"
+      ],
+      "trash": true,
+      "today": false
+    }
   ],
   "lanes": [
     {
@@ -500,57 +535,17 @@
       ]
     }
   ],
-  "week": [
-    {
-      "day": "Tue",
-      "date": "12/22",
-      "items": [
-        "Clone Amy Ep 1–6 live on OpenFlix",
-        "Call kids, 7:15 PM (text David first)"
-      ],
-      "trash": true,
-      "today": true
-    },
-    {
-      "day": "Wed",
-      "date": "12/23",
-      "items": [
-        "Fresh Market grocery pickup, 9–11 AM"
-      ],
-      "trash": true,
-      "today": false
-    },
-    {
-      "day": "Thu",
-      "date": "12/24",
-      "items": [
-        "Christmas Eve",
-        "Call kids, 7:15 PM (text David first)"
-      ],
-      "today": false
-    },
-    {
-      "day": "Fri",
-      "date": "12/25",
-      "items": [
-        "Christmas Day",
-        "Kids back with Mommy, 3:00 PM"
-      ],
-      "today": false
-    },
-    {
-      "day": "Sat",
-      "date": "12/26",
-      "items": [],
-      "today": false
-    },
-    {
-      "day": "Sun",
-      "date": "12/27",
-      "items": [],
-      "trash": true,
-      "today": false
-    }
+  "quick": [
+    "Top up Leo's SchoolCafé balance ($10.95 left, before school resumes Jan 7) (2 min)",
+    "Confirm the Chase payment posted (it was due 12/7) (2 min)",
+    "Send Justin your @Wizlings and @Stackadoo links (2 min)",
+    "Check for Kolegend's replacement cover tracking email (5 min)",
+    "Call about the $780 HOA check, Nevada's Finest (10 min)",
+    "Add Newhouse's Google Voice number to the Pharaoh Oil & Gas card (2 min)",
+    "Monthly Pibank / E*Trade check (10 min)",
+    "Tell Riley: retry the 3 blocked follow-ups? Sierra Lobo, MicroSeismic, Ultramet (2 min)",
+    "Google Cloud Essential Contacts for Buni LLC, if not done (was due 12/9) (5 min)",
+    "Spark Driver: upload current auto insurance, if you still drive (5 min)"
   ],
   "elodie": [
     {
