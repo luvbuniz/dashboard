@@ -1,102 +1,100 @@
 {
-  "updated": "2026-12-23T07:28:46-05:00",
-  "heading": "Wednesday, Dec 23",
-  "kicker": "Kid-free week · Fresh Market pickup 9–11 AM · Clone Amy submitted to Atlas Cloud ✓ · Aibani NV due Dec 31",
-  "message": "Happy Wednesday! Big win last night — Clone Amy is officially submitted to the Atlas Cloud AI Short Film Competition. You've got Fresh Market grocery pickup between 9 and 11 AM, and the rest of the day is wide open to clear the $60 Aibani Nevada agent change (due Dec 31), drop a Chase statement for SAM.gov, and brainstorm Stackadoo events with Claude Duet. You've got this 💛",
+  "updated": "2026-12-24T07:33:00-05:00",
+  "heading": "Thursday, Dec 24",
+  "kicker": "Christmas Eve · Busy cooking day · Call kids 7:15 PM (text David first) · Kids back tomorrow 3 PM · Aibani NV due Dec 31",
+  "message": "Merry Christmas Eve! Today's a busy cooking day with three dishes to knock out, and don't forget to text David before your 7:15 PM call with the kids. If you get a quiet window between kitchen rounds, the $60 Aibani Nevada agent change (due Dec 31) and dropping a Chase statement for SAM.gov are the quickest wins — and the kids are back tomorrow at 3 PM. Enjoy the holiday 💛",
   "frog": {
-    "id": "d1223-nvagent",
+    "id": "d1224-nvagent",
     "text": "Aibani Nevada: green-light the $60 registered-agent Statement of Change in ORION",
     "note": "Annual List ($358.75) paid ✓ · Signed Certificate of Acceptance arrived 12/17 ✓ · due Dec 31"
   },
   "today": [
     {
-      "id": "d1223-freshmarket",
-      "text": "1. Fresh Market grocery pickup, 9:00–11:00 AM",
-      "note": "11525 SR 70 E., Lakewood Ranch"
+      "id": "d1224-cooking",
+      "text": "1. Christmas Eve cooking: knock out your 3 dishes",
+      "note": "Busy cooking day before the kids come back tomorrow at 3:00 PM"
     },
     {
-      "id": "d1223-micro1-hours",
-      "text": "2. micro1 Titan Optima: log today's hours",
-      "note": "Hubstaff and Slack go on the Acer only"
+      "id": "d1224-callkids",
+      "text": "2. Call the kids, 7:15 PM (text David first)",
+      "note": "Christmas Eve check-in"
     },
     {
-      "id": "d1223-nvagent",
+      "id": "d1224-nvagent",
       "text": "3. Aibani Nevada: green-light the $60 registered-agent Statement of Change in ORION",
       "note": "Annual List ($358.75) paid ✓ · Signed Certificate of Acceptance arrived 12/17 ✓ · due Dec 31"
     },
     {
-      "id": "d1223-samgov",
+      "id": "d1224-samgov",
       "text": "4. SAM.gov (Buni LLC): drop a recent Chase statement in Riley's chat",
       "note": "Needs Buni LLC + 11605 Monument Dr, Unit 2311, Bradenton, FL 34211 · Riley redacts & uploads with WY Articles"
     },
     {
-      "id": "d1223-stackadoo",
+      "id": "d1224-stackadoo",
       "text": "5. Stackadoo 1.0.43: watch for Google Play approval + brainstorm events/marketing with Claude Duet",
-      "note": "PR #21 (trim14u3) submitted to Production 12/21 ✓ · Claude Duet holiday credit runs through Dec 25"
+      "note": "PR #21 (trim14u3) submitted to Production 12/21 ✓ · Claude Duet holiday credit runs through tomorrow (Dec 25)"
     },
     {
-      "id": "d1223-content",
-      "text": "6. Flavorific & Ami Studios: post today's daily Short + check 9 AM TikTok Short #2",
-      "note": "Disco Bakery Short scheduled for @amistudiostv 9:00 AM ET · Clone Amy submitted to Atlas Cloud ✓"
+      "id": "d1224-micro1-hours",
+      "text": "6. micro1 Titan Optima: log hours if working today",
+      "note": "Hubstaff and Slack go on the Acer only"
     },
     {
-      "id": "d1223-library",
-      "text": "7. Find the 2 Amulet books and return them to the library",
+      "id": "d1224-content",
+      "text": "7. Flavorific & Ami Studios: post today's daily Short if you have time",
+      "note": "Clone Amy submitted to Atlas Cloud ✓"
+    },
+    {
+      "id": "d1224-library",
+      "text": "8. Find the 2 Amulet books and return them to the library",
       "note": "The Cloud Searchers + The Stonekeeper's Curse · $25.98 bill comes off once they're back"
     },
     {
-      "id": "d1223-housecheck",
-      "text": "8. National HouseCheck: check your micro1 referral dashboard",
+      "id": "d1224-housecheck",
+      "text": "9. National HouseCheck: check your micro1 referral dashboard",
       "note": "Not signed up as of 12/16 · Hooman got the intake link 12/15"
     },
     {
-      "id": "d1223-patronus",
-      "text": "9. Patronus: watch amy@bunillc.com for your partner approval",
+      "id": "d1224-patronus",
+      "text": "10. Patronus: watch amy@bunillc.com for your partner approval",
       "note": "Applied 12/15"
     },
     {
-      "id": "d1223-jobs",
-      "text": "10. Greystar Curriculum Designer + URJ AI Enablement Manager: create applicant accounts",
+      "id": "d1224-jobs",
+      "text": "11. Greystar Curriculum Designer + URJ AI Enablement Manager: create applicant accounts",
       "note": "Workday and BrightMove · Numerator applied 12/16 ✓"
     },
     {
-      "id": "d1223-boardy",
-      "text": "11. Tell Boardy you haven't received anything from Justin yet",
+      "id": "d1224-boardy",
+      "text": "12. Tell Boardy you haven't received anything from Justin yet",
       "note": "Bizarre Bunny never sent the co-exploitation agreement"
     },
     {
-      "id": "d1223-sig",
-      "text": "12. amy.sullivan@bunidata.com: paste your signature next time you sign in",
+      "id": "d1224-sig",
+      "text": "13. amy.sullivan@bunidata.com: paste your signature next time you sign in",
       "note": "Google wants your phone code on the first sign-in"
     },
     {
-      "id": "d1223-dataemails",
-      "text": "13. Data emails: tell Riley when to turn them back on",
+      "id": "d1224-dataemails",
+      "text": "14. Data emails: tell Riley when to turn them back on",
       "note": "Paused 12/14 · cap is the first email + 3 follow-ups"
     },
     {
-      "id": "d1223-terac",
-      "text": "14. Terac $250/hr \"Detect AI-generated design\" role: yes or no"
+      "id": "d1224-terac",
+      "text": "15. Terac $250/hr \"Detect AI-generated design\" role: yes or no",
+      "note": ""
     }
   ],
   "week": [
-    {
-      "day": "Wed",
-      "date": "12/23",
-      "items": [
-        "Fresh Market grocery pickup, 9–11 AM"
-      ],
-      "trash": true,
-      "today": true
-    },
     {
       "day": "Thu",
       "date": "12/24",
       "items": [
         "Christmas Eve",
+        "Busy cooking day (3 dishes)",
         "Call kids, 7:15 PM (text David first)"
       ],
-      "today": false
+      "today": true
     },
     {
       "day": "Fri",
@@ -128,6 +126,12 @@
         "Honeybun Threads 2-month check-in, 9:30 AM"
       ],
       "trash": true,
+      "today": false
+    },
+    {
+      "day": "Tue",
+      "date": "12/29",
+      "items": [],
       "today": false
     }
   ],
@@ -520,7 +524,7 @@
         {
           "id": "home-vacuum",
           "text": "Vacuum the living room",
-          "note": "15 min · kid-free week, good anytime (Fiona hates the vacuum)"
+          "note": "15 min · good before kids return tomorrow at 3 PM (Fiona hates the vacuum)"
         }
       ]
     },
