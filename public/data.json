@@ -1,109 +1,105 @@
 {
-  "updated": "2026-12-24T07:33:00-05:00",
-  "heading": "Thursday, Dec 24",
-  "kicker": "Christmas Eve · Busy cooking day · Call kids 7:15 PM (text David first) · Kids back tomorrow 3 PM · Aibani NV due Dec 31",
-  "message": "Merry Christmas Eve! Today's a busy cooking day with three dishes to knock out, and don't forget to text David before your 7:15 PM call with the kids. If you get a quiet window between kitchen rounds, the $60 Aibani Nevada agent change (due Dec 31) and dropping a Chase statement for SAM.gov are the quickest wins — and the kids are back tomorrow at 3 PM. Enjoy the holiday 💛",
+  "updated": "2026-12-25T07:36:03-05:00",
+  "heading": "Friday, Dec 25",
+  "kicker": "Merry Christmas! · Kids back at 3:00 PM · Prime rib reminder at noon · Equifax due Dec 29 · Aibani NV & bunidata due Dec 31",
+  "message": "Merry Christmas, Amy! Today is all about the holiday — your prime rib reminder is set for noon and the kids are back with you at 3:00 PM. Enjoy the day and zero pressure on work; if you happen to have a quiet two minutes before 3 PM, green-lighting the $60 Aibani Nevada agent change (due Dec 31) is an easy win, and today's the last day for your Claude Duet holiday credit. Have a wonderful Christmas with the kids 🎄💛",
   "frog": {
-    "id": "d1224-nvagent",
+    "id": "d1225-nvagent",
     "text": "Aibani Nevada: green-light the $60 registered-agent Statement of Change in ORION",
     "note": "Annual List ($358.75) paid ✓ · Signed Certificate of Acceptance arrived 12/17 ✓ · due Dec 31"
   },
   "today": [
     {
-      "id": "d1224-cooking",
-      "text": "1. Christmas Eve cooking: knock out your 3 dishes",
-      "note": "Busy cooking day before the kids come back tomorrow at 3:00 PM"
+      "id": "d1225-primerib",
+      "text": "1. Christmas dinner: prime rib prep (reminder at noon)",
+      "note": "Same timeline from Dec 23 · enjoy the morning before the kids arrive"
     },
     {
-      "id": "d1224-callkids",
-      "text": "2. Call the kids, 7:15 PM (text David first)",
-      "note": "Christmas Eve check-in"
+      "id": "d1225-kidsback",
+      "text": "2. Kids back with Mommy, 3:00 PM",
+      "note": "With you through Fri 1/1 · Witt Winter Break runs through Jan 6"
     },
     {
-      "id": "d1224-nvagent",
+      "id": "d1225-nvagent",
       "text": "3. Aibani Nevada: green-light the $60 registered-agent Statement of Change in ORION",
       "note": "Annual List ($358.75) paid ✓ · Signed Certificate of Acceptance arrived 12/17 ✓ · due Dec 31"
     },
     {
-      "id": "d1224-samgov",
-      "text": "4. SAM.gov (Buni LLC): drop a recent Chase statement in Riley's chat",
+      "id": "d1225-equifax",
+      "text": "4. Equifax settlement claim (due Tue 12/29)",
+      "note": "Quick year-end deadline"
+    },
+    {
+      "id": "d1225-bunidata",
+      "text": "5. bunidata Google Workspace: decide keep or cancel (due Dec 31)",
+      "note": "Converts to paid Jan 1 (~$8.40/mo) · amy.sullivan@bunidata.com lives on it"
+    },
+    {
+      "id": "d1225-samgov",
+      "text": "6. SAM.gov (Buni LLC): update Chase bank-statement address & drop statement in Riley's chat",
       "note": "Needs Buni LLC + 11605 Monument Dr, Unit 2311, Bradenton, FL 34211 · Riley redacts & uploads with WY Articles"
     },
     {
-      "id": "d1224-stackadoo",
-      "text": "5. Stackadoo 1.0.43: watch for Google Play approval + brainstorm events/marketing with Claude Duet",
-      "note": "PR #21 (trim14u3) submitted to Production 12/21 ✓ · Claude Duet holiday credit runs through tomorrow (Dec 25)"
+      "id": "d1225-stackadoo",
+      "text": "7. Stackadoo 1.0.43: watch for Google Play approval + last day for Claude Duet holiday credit",
+      "note": "PR #21 (trim14u3) submitted to Production 12/21 ✓ · Claude Duet holiday credit ends today (Dec 25)"
     },
     {
-      "id": "d1224-micro1-hours",
-      "text": "6. micro1 Titan Optima: log hours if working today",
+      "id": "d1225-micro1-hours",
+      "text": "8. micro1 Titan Optima: log hours if working today",
       "note": "Hubstaff and Slack go on the Acer only"
     },
     {
-      "id": "d1224-content",
-      "text": "7. Flavorific & Ami Studios: post today's daily Short if you have time",
-      "note": "Clone Amy submitted to Atlas Cloud ✓"
+      "id": "d1225-content",
+      "text": "9. Flavorific & Ami Studios: post today's daily Short if you have time",
+      "note": "@emergentcontent Dec 25–31 TikToks are all scheduled ✓"
     },
     {
-      "id": "d1224-library",
-      "text": "8. Find the 2 Amulet books and return them to the library",
+      "id": "d1225-library",
+      "text": "10. Find the 2 Amulet books and return them to the library",
       "note": "The Cloud Searchers + The Stonekeeper's Curse · $25.98 bill comes off once they're back"
     },
     {
-      "id": "d1224-housecheck",
-      "text": "9. National HouseCheck: check your micro1 referral dashboard",
-      "note": "Not signed up as of 12/16 · Hooman got the intake link 12/15"
-    },
-    {
-      "id": "d1224-patronus",
-      "text": "10. Patronus: watch amy@bunillc.com for your partner approval",
+      "id": "d1225-patronus",
+      "text": "11. Patronus: watch amy@bunillc.com for your partner approval",
       "note": "Applied 12/15"
     },
     {
-      "id": "d1224-jobs",
-      "text": "11. Greystar Curriculum Designer + URJ AI Enablement Manager: create applicant accounts",
+      "id": "d1225-jobs",
+      "text": "12. Greystar Curriculum Designer + URJ AI Enablement Manager: create applicant accounts",
       "note": "Workday and BrightMove · Numerator applied 12/16 ✓"
     },
     {
-      "id": "d1224-boardy",
-      "text": "12. Tell Boardy you haven't received anything from Justin yet",
+      "id": "d1225-boardy",
+      "text": "13. Tell Boardy you haven't received anything from Justin yet",
       "note": "Bizarre Bunny never sent the co-exploitation agreement"
     },
     {
-      "id": "d1224-sig",
-      "text": "13. amy.sullivan@bunidata.com: paste your signature next time you sign in",
+      "id": "d1225-sig",
+      "text": "14. amy.sullivan@bunidata.com: paste your signature next time you sign in",
       "note": "Google wants your phone code on the first sign-in"
     },
     {
-      "id": "d1224-dataemails",
-      "text": "14. Data emails: tell Riley when to turn them back on",
+      "id": "d1225-dataemails",
+      "text": "15. Data emails: tell Riley when to turn them back on",
       "note": "Paused 12/14 · cap is the first email + 3 follow-ups"
     },
     {
-      "id": "d1224-terac",
-      "text": "15. Terac $250/hr \"Detect AI-generated design\" role: yes or no",
+      "id": "d1225-terac",
+      "text": "16. Terac $250/hr \"Detect AI-generated design\" role: yes or no",
       "note": ""
     }
   ],
   "week": [
     {
-      "day": "Thu",
-      "date": "12/24",
-      "items": [
-        "Christmas Eve",
-        "Busy cooking day (3 dishes)",
-        "Call kids, 7:15 PM (text David first)"
-      ],
-      "today": true
-    },
-    {
       "day": "Fri",
       "date": "12/25",
       "items": [
         "Christmas Day",
+        "Prime rib reminder, 12:00 PM",
         "Kids back with Mommy, 3:00 PM"
       ],
-      "today": false
+      "today": true
     },
     {
       "day": "Sat",
@@ -131,7 +127,18 @@
     {
       "day": "Tue",
       "date": "12/29",
-      "items": [],
+      "items": [
+        "Equifax settlement claim due",
+        "Math Tutoring, 4:45–6:45 PM"
+      ],
+      "today": false
+    },
+    {
+      "day": "Wed",
+      "date": "12/30",
+      "items": [
+        "Clark County property taxes check, 9:30 AM (3rd installment due ~early Jan)"
+      ],
       "today": false
     }
   ],
@@ -191,7 +198,7 @@
         {
           "id": "d1216-housecheck-lane",
           "text": "National HouseCheck (Ch. 7, trustee Hooman Khoshnood): your reply went out 12/15",
-          "note": "micro1 referral dashboard 12/16: he hasn't signed up yet · AfterQuery (up to $85K) is the backup"
+          "note": "Lead may be cold — leave Hooman alone (Amy 12/21) · AfterQuery (up to $85K) is the backup"
         },
         {
           "id": "d1216-patronus-lane",
@@ -211,7 +218,7 @@
         {
           "id": "d1209-coast-lane",
           "text": "Coast Appliances (Canada): watch for Meaghan Eskesen's reply (PwC, for the Monitor)",
-          "note": "Your reply with the micro1 intake link went out 12/9, 4:57 PM from amy@bunillc.com"
+          "note": "Lead may be cold — leave Meaghan alone (Amy 12/21) · reply went out 12/9"
         },
         {
           "id": "d1204-daily40-lane",
@@ -358,9 +365,19 @@
       "name": "Admin",
       "tasks": [
         {
+          "id": "d1225-equifax-lane",
+          "text": "Equifax settlement claim (due Tue 12/29)",
+          "note": "Open loop #108"
+        },
+        {
+          "id": "d1225-bunidata-lane",
+          "text": "bunidata Google Workspace: keep or cancel before Dec 31",
+          "note": "Converts to paid Jan 1 (~$8.40/mo) · amy.sullivan@bunidata.com lives on it"
+        },
+        {
           "id": "d1218-samgov-lane",
           "text": "SAM.gov (Buni LLC): paused at Entity Validation document upload",
-          "note": "Login.gov & profile set 12/17 ✓ · WY Articles ready · drop a recent Chase statement (Buni LLC + Bradenton address) in Riley's chat"
+          "note": "Login.gov & profile set 12/17 ✓ · WY Articles ready · update Chase statement address to 11605 Monument Dr, Unit 2311, Bradenton, FL 34211 & drop in Riley's chat"
         },
         {
           "id": "d1204-boardy-lane",
@@ -411,7 +428,8 @@
       "facts": [
         "Working from Panera for a few days (master toilet; maintenance won't come while she's home)",
         "Trash: out after 5 PM, Sun–Thu, 2 bags max. Friday is not a trash night.",
-        "buniadvisory.com inboxes parked as a spare for now · bunidata ~$8.40/mo after its trial, no paid warm-up"
+        "buniadvisory.com inboxes parked as a spare for now · bunidata ~$8.40/mo after its trial, no paid warm-up",
+        "Grok for Startups application for Buni LLC submitted 12/23 ✓ (watching for reply)"
       ]
     },
     {
@@ -524,7 +542,7 @@
         {
           "id": "home-vacuum",
           "text": "Vacuum the living room",
-          "note": "15 min · good before kids return tomorrow at 3 PM (Fiona hates the vacuum)"
+          "note": "15 min · good before kids return today at 3 PM (Fiona hates the vacuum)"
         }
       ]
     },
@@ -535,11 +553,12 @@
       "tasks": [],
       "facts": [
         "Fiona got into the gifted program 🎉 (11/19) · forms emailed & confirmed ✓ · separate meeting Mon 1/11 8:15 AM at Gene Witt",
-        "Kids are with David through Christmas morning · back with Mommy Fri 12/25 at 3 PM · Witt Winter Break Dec 21–Jan 6"
+        "Kids back with Mommy today (Fri 12/25) at 3 PM through Fri 1/1 · Witt Winter Break Dec 21–Jan 6"
       ]
     }
   ],
   "quick": [
+    "File Equifax settlement claim (due Tue 12/29) (5 min)",
     "Top up Leo's SchoolCafé balance ($10.95 left, before school resumes Jan 7) (2 min)",
     "Confirm the Chase payment posted (it was due 12/7) (2 min)",
     "Send Justin your @Wizlings and @Stackadoo links (2 min)",
