@@ -1,135 +1,115 @@
 {
-  "updated": "2026-12-25T07:36:03-05:00",
-  "heading": "Friday, Dec 25",
-  "kicker": "Merry Christmas! · Kids back at 3:00 PM · Prime rib reminder at noon · Equifax due Dec 29 · Aibani NV & bunidata due Dec 31",
-  "message": "Merry Christmas, Amy! Today is all about the holiday — your prime rib reminder is set for noon and the kids are back with you at 3:00 PM. Enjoy the day and zero pressure on work; if you happen to have a quiet two minutes before 3 PM, green-lighting the $60 Aibani Nevada agent change (due Dec 31) is an easy win, and today's the last day for your Claude Duet holiday credit. Have a wonderful Christmas with the kids 🎄💛",
+  "updated": "2026-12-28T07:30:47-05:00",
+  "heading": "Monday, Dec 28",
+  "kicker": "Kids with you through Fri 1/1 (10 AM Wawa drop-off) · Equifax due tomorrow · Aibani NV & bunidata due Dec 31 · Stackadoo live on Google Play ✓",
+  "message": "Good morning, Amy! Holiday week with the kids, so keep it light. Knock out the 5-minute Equifax claim (due tomorrow), and before 7 PM delete the two old scheduled TikToks in the app. Stackadoo has been live on Google Play since 12/23, and serious emailing waits until January. 💛",
   "frog": {
-    "id": "d1225-nvagent",
-    "text": "Aibani Nevada: green-light the $60 registered-agent Statement of Change in ORION",
-    "note": "Annual List ($358.75) paid ✓ · Signed Certificate of Acceptance arrived 12/17 ✓ · due Dec 31"
+    "id": "d1228-equifax",
+    "text": "File the Equifax settlement claim (due tomorrow, Tue 12/29)",
+    "note": "About 5 minutes · year-end deadline"
   },
   "today": [
     {
-      "id": "d1225-primerib",
-      "text": "1. Christmas dinner: prime rib prep (reminder at noon)",
-      "note": "Same timeline from Dec 23 · enjoy the morning before the kids arrive"
+      "id": "d1228-equifax",
+      "text": "1. File the Equifax settlement claim (due tomorrow, Tue 12/29)",
+      "note": "About 5 minutes"
     },
     {
-      "id": "d1225-kidsback",
-      "text": "2. Kids back with Mommy, 3:00 PM",
-      "note": "With you through Fri 1/1 · Witt Winter Break runs through Jan 6"
+      "id": "d1228-grokusage",
+      "text": "2. Weekly Grok Bot usage check, 9:00 AM",
+      "note": "Resets 6:37 PM ET"
     },
     {
-      "id": "d1225-nvagent",
-      "text": "3. Aibani Nevada: green-light the $60 registered-agent Statement of Change in ORION",
-      "note": "Annual List ($358.75) paid ✓ · Signed Certificate of Acceptance arrived 12/17 ✓ · due Dec 31"
+      "id": "d1228-honeybun",
+      "text": "3. Honeybun Threads 2-month check-in, 9:30 AM",
+      "note": ""
     },
     {
-      "id": "d1225-equifax",
-      "text": "4. Equifax settlement claim (due Tue 12/29)",
-      "note": "Quick year-end deadline"
+      "id": "d1228-gymnastics",
+      "text": "4. Call Lakewood Ranch Gymnastics, ~9:30 AM (Fiona's Amazing Acrobats)",
+      "note": "Ask about makeup classes and stacking two sessions on your weeks · $115/mo + $100 annual registration"
     },
     {
-      "id": "d1225-bunidata",
-      "text": "5. bunidata Google Workspace: decide keep or cancel (due Dec 31)",
+      "id": "d1228-tiktok-old",
+      "text": "5. TikTok app: delete the old taiyaki (tonight 7 PM) and dress (Tue 7 PM) scheduled posts",
+      "note": "Pip couldn't delete them on the web (product links) · new captioned versions are already scheduled"
+    },
+    {
+      "id": "d1228-fb-taiyaki",
+      "text": "6. After 6 PM: add the FineMade Paid partnership tag to the Facebook taiyaki reel in the phone app",
+      "note": "Business Suite blocked the tag pre-publish · reel posts as is with caption and AI label"
+    },
+    {
+      "id": "d1228-nvagent",
+      "text": "7. Aibani Nevada: green-light the $60 registered-agent Statement of Change in ORION",
+      "note": "Annual List paid ✓ · Certificate of Acceptance arrived 12/17 ✓ · due Dec 31"
+    },
+    {
+      "id": "d1228-bunidata",
+      "text": "8. bunidata Google Workspace: decide keep or cancel (due Dec 31)",
       "note": "Converts to paid Jan 1 (~$8.40/mo) · amy.sullivan@bunidata.com lives on it"
     },
     {
-      "id": "d1225-samgov",
-      "text": "6. SAM.gov (Buni LLC): update Chase bank-statement address & drop statement in Riley's chat",
-      "note": "Needs Buni LLC + 11605 Monument Dr, Unit 2311, Bradenton, FL 34211 · Riley redacts & uploads with WY Articles"
+      "id": "d1228-stackadoo",
+      "text": "9. Stackadoo: review the next two clips (Math Meadow loop, train to Reading Town) and pick a time for the release email",
+      "note": "1.0.43 live on Google Play since 12/23 ✓ · tablet pass OK ✓ · serious emailing waits until January"
     },
     {
-      "id": "d1225-stackadoo",
-      "text": "7. Stackadoo 1.0.43: watch for Google Play approval + last day for Claude Duet holiday credit",
-      "note": "PR #21 (trim14u3) submitted to Production 12/21 ✓ · Claude Duet holiday credit ends today (Dec 25)"
+      "id": "d1228-library",
+      "text": "10. Library: return Budmo! (due Tue 12/29) and find the 2 Amulet books",
+      "note": "Amulet: The Cloud Searchers + The Stonekeeper's Curse · $25.98 bill comes off once they're back"
     },
     {
-      "id": "d1225-micro1-hours",
-      "text": "8. micro1 Titan Optima: log hours if working today",
+      "id": "d1228-lippy",
+      "text": "11. Anthropic: rotate the Buni \"lippy\" API key before it expires Sat 1/2",
+      "note": "Anything using it needs the new key"
+    },
+    {
+      "id": "d1228-micro1-hours",
+      "text": "12. micro1 Titan Optima: log hours if working today",
       "note": "Hubstaff and Slack go on the Acer only"
     },
     {
-      "id": "d1225-content",
-      "text": "9. Flavorific & Ami Studios: post today's daily Short if you have time",
-      "note": "@emergentcontent Dec 25–31 TikToks are all scheduled ✓"
+      "id": "d1228-samgov",
+      "text": "13. SAM.gov (Buni LLC): update Chase bank-statement address & drop statement in Riley's chat",
+      "note": "Needs Buni LLC + 11605 Monument Dr, Unit 2311, Bradenton, FL 34211"
     },
     {
-      "id": "d1225-library",
-      "text": "10. Find the 2 Amulet books and return them to the library",
-      "note": "The Cloud Searchers + The Stonekeeper's Curse · $25.98 bill comes off once they're back"
+      "id": "d1228-jobs",
+      "text": "14. Greystar Curriculum Designer + URJ AI Enablement Manager: create applicant accounts",
+      "note": "Workday and BrightMove"
     },
     {
-      "id": "d1225-patronus",
-      "text": "11. Patronus: watch amy@bunillc.com for your partner approval",
-      "note": "Applied 12/15"
-    },
-    {
-      "id": "d1225-jobs",
-      "text": "12. Greystar Curriculum Designer + URJ AI Enablement Manager: create applicant accounts",
-      "note": "Workday and BrightMove · Numerator applied 12/16 ✓"
-    },
-    {
-      "id": "d1225-boardy",
-      "text": "13. Tell Boardy you haven't received anything from Justin yet",
-      "note": "Bizarre Bunny never sent the co-exploitation agreement"
-    },
-    {
-      "id": "d1225-sig",
-      "text": "14. amy.sullivan@bunidata.com: paste your signature next time you sign in",
-      "note": "Google wants your phone code on the first sign-in"
-    },
-    {
-      "id": "d1225-dataemails",
-      "text": "15. Data emails: tell Riley when to turn them back on",
-      "note": "Paused 12/14 · cap is the first email + 3 follow-ups"
-    },
-    {
-      "id": "d1225-terac",
-      "text": "16. Terac $250/hr \"Detect AI-generated design\" role: yes or no",
+      "id": "d1228-terac",
+      "text": "15. Terac $250/hr \"Detect AI-generated design\" role: yes or no",
       "note": ""
+    },
+    {
+      "id": "d1228-boardy",
+      "text": "16. Tell Boardy you haven't received anything from Justin yet",
+      "note": "Bizarre Bunny never sent the co-exploitation agreement"
     }
   ],
   "week": [
-    {
-      "day": "Fri",
-      "date": "12/25",
-      "items": [
-        "Christmas Day",
-        "Prime rib reminder, 12:00 PM",
-        "Kids back with Mommy, 3:00 PM"
-      ],
-      "today": true
-    },
-    {
-      "day": "Sat",
-      "date": "12/26",
-      "items": [],
-      "today": false
-    },
-    {
-      "day": "Sun",
-      "date": "12/27",
-      "items": [],
-      "trash": true,
-      "today": false
-    },
     {
       "day": "Mon",
       "date": "12/28",
       "items": [
         "Weekly Grok Bot usage check, 9:00 AM",
-        "Honeybun Threads 2-month check-in, 9:30 AM"
+        "Honeybun Threads 2-month check-in, 9:30 AM",
+        "Lakewood Ranch Gymnastics call, ~9:30 AM",
+        "Facebook taiyaki reel posts, 6:00 PM"
       ],
       "trash": true,
-      "today": false
+      "today": true
     },
     {
       "day": "Tue",
       "date": "12/29",
       "items": [
         "Equifax settlement claim due",
-        "Math Tutoring, 4:45–6:45 PM"
+        "Budmo! due at the library",
+        "Math Tutoring, 4:45–6:45 PM (Rocky Bluff Library)"
       ],
       "today": false
     },
@@ -138,6 +118,37 @@
       "date": "12/30",
       "items": [
         "Clark County property taxes check, 9:30 AM (3rd installment due ~early Jan)"
+      ],
+      "today": false
+    },
+    {
+      "day": "Thu",
+      "date": "12/31",
+      "items": [
+        "New Year's Eve",
+        "Aibani NV $60 agent change due",
+        "bunidata keep-or-cancel due"
+      ],
+      "today": false
+    },
+    {
+      "day": "Fri",
+      "date": "1/1",
+      "items": [
+        "New Year's Day",
+        "Yoga Barre 2-week trial ($65) buy & book, 8:00 AM",
+        "Kids drop-off at Wawa, 10:00 AM",
+        "Pilates + Barre Fusion target class, 10:30 AM",
+        "Rent $2,296.65 + Newrez La Sombra mortgage due",
+        "Affiliate sign-ups reminder, ~4:00 PM"
+      ],
+      "today": false
+    },
+    {
+      "day": "Sat",
+      "date": "1/2",
+      "items": [
+        "Anthropic \"lippy\" API key expires"
       ],
       "today": false
     }
@@ -150,14 +161,19 @@
       "tag": "TOP PRIORITY",
       "tasks": [
         {
-          "id": "d1222-sd-playreview",
-          "text": "Stackadoo 1.0.43 (trim14u3) submitted to Google Play Production for review 12/21 ✓",
-          "note": "PR #21 merged · under-4 GB RAM exclusion active · watch for approval"
+          "id": "d1228-sd-live",
+          "text": "Stackadoo 1.0.43 is live on Google Play (Production, full rollout) since 12/23 ✓",
+          "note": "Tablet pass 12/24: OK to send the release email · small fixes go into 1.0.44"
         },
         {
-          "id": "d1210-sd-mathtobuild",
-          "text": "\"Math to build\" clip and other posts: on hold",
-          "note": "Marketing waits until Stackadoo is back on Google Play"
+          "id": "d1228-sd-releaseemail",
+          "text": "Pick a time for the Stackadoo release email",
+          "note": "Serious emailing waits until January (Amy 12/28)"
+        },
+        {
+          "id": "d1228-sd-clips",
+          "text": "Next video drop ready for your review: Math Meadow core loop + train to Reading Town",
+          "note": "Nothing posted yet"
         },
         {
           "id": "d1209-sd-stores",
@@ -213,7 +229,7 @@
         {
           "id": "d1209-emailonly-lane",
           "text": "Data emails paused 12/14 (first emails and follow-ups)",
-          "note": "Paused while you check micro1 after the Mercor news · cap: first email + 3 follow-ups, then quiet leads drop · no calls over the holidays"
+          "note": "Amy 12/28: no serious emailing until January, just a few · cap: first email + 3 follow-ups, then quiet leads drop"
         },
         {
           "id": "d1209-coast-lane",
@@ -373,6 +389,11 @@
           "id": "d1225-bunidata-lane",
           "text": "bunidata Google Workspace: keep or cancel before Dec 31",
           "note": "Converts to paid Jan 1 (~$8.40/mo) · amy.sullivan@bunidata.com lives on it"
+        },
+        {
+          "id": "d1228-lippy-lane",
+          "text": "Anthropic: Buni \"lippy\" API key expires Sat 1/2",
+          "note": "Rotate it in anything that uses it"
         },
         {
           "id": "d1218-samgov-lane",
@@ -542,7 +563,7 @@
         {
           "id": "home-vacuum",
           "text": "Vacuum the living room",
-          "note": "15 min · good before kids return today at 3 PM (Fiona hates the vacuum)"
+          "note": "15 min"
         }
       ]
     },
@@ -553,12 +574,13 @@
       "tasks": [],
       "facts": [
         "Fiona got into the gifted program 🎉 (11/19) · forms emailed & confirmed ✓ · separate meeting Mon 1/11 8:15 AM at Gene Witt",
-        "Kids back with Mommy today (Fri 12/25) at 3 PM through Fri 1/1 · Witt Winter Break Dec 21–Jan 6"
+        "Kids with you through Fri 1/1 · drop-off 10 AM at Wawa · Witt Winter Break Dec 21–Jan 6",
+        "Leo's free Pro Football Academy soccer trial: Sat 1/9, 10–11 AM, Turf City Lakewood Ranch (sportswear, cleats, water; parent stays)",
+        "Twins' 8th birthday Sat 3/6: TreeUmph booking reminder Thu 1/14 · Tom Bennett Park also an option"
       ]
     }
   ],
   "quick": [
-    "File Equifax settlement claim (due Tue 12/29) (5 min)",
     "Top up Leo's SchoolCafé balance ($10.95 left, before school resumes Jan 7) (2 min)",
     "Confirm the Chase payment posted (it was due 12/7) (2 min)",
     "Send Justin your @Wizlings and @Stackadoo links (2 min)",
@@ -568,7 +590,8 @@
     "Monthly Pibank / E*Trade check (10 min)",
     "Tell Riley: retry the 3 blocked follow-ups? Sierra Lobo, MicroSeismic, Ultramet (2 min)",
     "Google Cloud Essential Contacts for Buni LLC, if not done (was due 12/9) (5 min)",
-    "Spark Driver: upload current auto insurance, if you still drive (5 min)"
+    "Spark Driver: upload current auto insurance, if you still drive (5 min)",
+    "Confirm Netflix is cancelled (reminder fired 12/27) (2 min)"
   ],
   "elodie": [
     {
