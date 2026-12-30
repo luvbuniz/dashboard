@@ -1,86 +1,96 @@
 {
-  "updated": "2026-12-29T07:30:16-05:00",
-  "heading": "Tuesday, Dec 29",
-  "kicker": "Kids with you through Fri 1/1 (10 AM Wawa drop-off) · Budmo! due at the library today · Aibani NV filings & bunidata due Thu 12/31 · Stackadoo live on Google Play ✓",
-  "message": "Good morning, Amy! Tutoring is off today, so it's a lighter holiday Tuesday with the kids. Get the Budmo! book back to the library, then look over the Stackadoo plans Claude has ready. If you have energy left, knock out the Nevada filings before Thursday. 💛",
+  "updated": "2026-12-30T07:40:00-05:00",
+  "heading": "Wednesday, Dec 30",
+  "kicker": "Kids with you through Fri 1/1 (10 AM Wawa drop-off) · Aibani NV filings & bunidata due tomorrow (Thu 12/31) · TechnologyAdvice AI interview due Thu ~11:28 AM unless extended · Stackadoo live on Google Play ✓",
+  "message": "Good morning, Amy! Two things are due tomorrow, so knock out the Nevada filings first while the house is quiet. Then make sure the TechnologyAdvice extension went out, and spend some time on the Stackadoo plans Claude has ready. 💛",
   "frog": {
-    "id": "d1229-aibani-nv",
+    "id": "d1230-aibani-nv",
     "text": "Aibani Nevada in ORION: file the $200 state business license + green-light the $60 registered-agent change",
-    "note": "Both due Thu 12/31 · Certificate of Acceptance arrived 12/17 ✓ · Annual List paid ✓"
+    "note": "Both due tomorrow, Thu 12/31 · Certificate of Acceptance arrived 12/17 ✓ · Annual List paid ✓"
   },
   "today": [
     {
-      "id": "d1229-aibani-nv",
+      "id": "d1230-aibani-nv",
       "text": "1. Aibani Nevada in ORION: file the $200 state business license + green-light the $60 registered-agent change",
-      "note": "Both due Thu 12/31"
+      "note": "Due tomorrow, Thu 12/31"
     },
     {
-      "id": "d1229-stackadoo-review",
-      "text": "2. Stackadoo: review what Claude has ready, 9:00 AM",
+      "id": "d1230-techadvice",
+      "text": "2. TechnologyAdvice AI interview: send the extension request in Quinn's chat if you haven't yet",
+      "note": "AI Content Creator role ($75K–$100K) · due Thu ~11:28 AM · messaging them before the deadline counts as approved · practice answers ready"
+    },
+    {
+      "id": "d1230-clark-tax",
+      "text": "3. Clark County property taxes check, 9:30 AM",
+      "note": "3rd installment due ~early Jan"
+    },
+    {
+      "id": "d1230-stackadoo-review",
+      "text": "4. Stackadoo: go through the 4 items Claude has ready",
       "note": "Events, marketing & money plan · social accounts review · Android build size check · Boddle playtest"
     },
     {
-      "id": "d1229-library",
-      "text": "3. Library: return Budmo! today (~9:20 AM reminder) and find the 2 Amulet books",
-      "note": "No renewals left · Amulet: The Cloud Searchers + The Stonekeeper's Curse · $25.98 bill comes off once they're back"
+      "id": "d1230-sales",
+      "text": "5. New Year sales roundup, ~10:20 AM",
+      "note": "Tops, light jacket, Elf Stor tree bag"
     },
     {
-      "id": "d1229-stackadoo-clips",
-      "text": "4. Stackadoo: review the next two clips (Math Meadow loop, train to Reading Town) and pick a time for the release email",
-      "note": "1.0.43 live on Google Play since 12/23 ✓ · serious emailing waits until January"
-    },
-    {
-      "id": "d1229-bunidata",
-      "text": "5. bunidata Google Workspace: decide keep or cancel (due Thu 12/31)",
+      "id": "d1230-bunidata",
+      "text": "6. bunidata Google Workspace: decide keep or cancel (due tomorrow)",
       "note": "Converts to paid Jan 1 (~$8.40/mo) · amy.sullivan@bunidata.com lives on it"
     },
     {
-      "id": "d1229-fb-taiyaki",
-      "text": "6. If not done: add the FineMade Paid partnership tag to the Facebook taiyaki reel in the phone app",
-      "note": "Paid partnership is app-only · Facebook label wasn't cleanly verified 12/28"
+      "id": "d1230-library",
+      "text": "7. Library: if Budmo! isn't back yet, return it today (it was due 12/29) and find the 2 Amulet books",
+      "note": "No renewals left · Amulet: The Cloud Searchers + The Stonekeeper's Curse · $25.98 bill comes off once they're back"
     },
     {
-      "id": "d1229-honeybun",
-      "text": "7. Honeybun Threads: reset in January or park it?",
-      "note": "HoneybunThreadsCo: 24 listings, 0 sales · Tess's pivot ideas are in Riley's chat"
+      "id": "d1230-stackadoo-clips",
+      "text": "8. Stackadoo: review the next two clips (Math Meadow loop, train to Reading Town) and pick a time for the release email",
+      "note": "Serious emailing waits until January"
     },
     {
-      "id": "d1229-lippy",
-      "text": "8. Anthropic: rotate the Buni \"lippy\" API key before it expires Sat 1/2",
+      "id": "d1230-affiliates",
+      "text": "9. Anomalities affiliate sign-ups: watch for the brand marketplace approval on your luvbuniz account",
+      "note": "Review takes up to 2 business days · Impact deactivated the new amy@bunillc.com account 12/29"
+    },
+    {
+      "id": "d1230-lippy",
+      "text": "10. Anthropic: rotate the Buni \"lippy\" API key before it expires Sat 1/2",
       "note": "Anything using it needs the new key"
     },
     {
-      "id": "d1229-micro1-hours",
-      "text": "9. micro1 Titan Optima: log hours if working today",
+      "id": "d1230-fb-taiyaki",
+      "text": "11. If not done: add the FineMade Paid partnership tag to the Facebook taiyaki reel in the phone app",
+      "note": "Paid partnership is app-only"
+    },
+    {
+      "id": "d1230-micro1-hours",
+      "text": "12. micro1 Titan Optima: log hours if working today",
       "note": "Hubstaff and Slack go on the Acer only"
     },
     {
-      "id": "d1229-samgov",
-      "text": "10. SAM.gov (Buni LLC): update Chase bank-statement address & drop statement in Riley's chat",
+      "id": "d1230-samgov",
+      "text": "13. SAM.gov (Buni LLC): update Chase bank-statement address & drop statement in Riley's chat",
       "note": "Needs Buni LLC + 11605 Monument Dr, Unit 2311, Bradenton, FL 34211"
     },
     {
-      "id": "d1229-jobs",
-      "text": "11. Greystar Curriculum Designer + URJ AI Enablement Manager: create applicant accounts",
+      "id": "d1230-jobs",
+      "text": "14. Greystar Curriculum Designer + URJ AI Enablement Manager: create applicant accounts",
       "note": "Workday and BrightMove"
     },
     {
-      "id": "d1229-boardy",
-      "text": "12. Tell Boardy you haven't received anything from Justin yet",
+      "id": "d1230-honeybun",
+      "text": "15. Honeybun Threads: reset in January or park it?",
+      "note": "HoneybunThreadsCo: 24 listings, 0 sales · Tess's pivot ideas are in Riley's chat"
+    },
+    {
+      "id": "d1230-boardy",
+      "text": "16. Tell Boardy you haven't received anything from Justin yet",
       "note": "Bizarre Bunny never sent the co-exploitation agreement"
     }
   ],
   "week": [
-    {
-      "day": "Tue",
-      "date": "12/29",
-      "items": [
-        "Stackadoo review reminder, 9:00 AM",
-        "Budmo! due at the library (reminder ~9:20 AM)",
-        "Math tutoring cancelled (paused)"
-      ],
-      "today": true
-    },
     {
       "day": "Wed",
       "date": "12/30",
@@ -89,13 +99,14 @@
         "New Year sales roundup, ~10:20 AM (tops, light jacket, Elf Stor tree bag)"
       ],
       "trash": true,
-      "today": false
+      "today": true
     },
     {
       "day": "Thu",
       "date": "12/31",
       "items": [
         "New Year's Eve",
+        "TechnologyAdvice AI interview due ~11:28 AM (unless extended)",
         "Aibani NV $200 state business license + $60 agent change due",
         "bunidata keep-or-cancel due"
       ],
@@ -130,6 +141,17 @@
         "Pay Nevada property tax"
       ],
       "trash": true,
+      "today": false
+    },
+    {
+      "day": "Mon",
+      "date": "1/4",
+      "items": [
+        "Weekly Grok Bot usage check, 9:00 AM",
+        "Terac sign-up reminder, 10:00 AM",
+        "Tooth extraction, Rubino Periodontics, 1:00 PM",
+        "Gym reopens (Lakewood Ranch Gymnastics)"
+      ],
       "today": false
     }
   ],
@@ -367,7 +389,7 @@
       "tasks": [
         {
           "id": "d1225-bunidata-lane",
-          "text": "bunidata Google Workspace: keep or cancel before Dec 31",
+          "text": "bunidata Google Workspace: keep or cancel by tomorrow (Dec 31)",
           "note": "Converts to paid Jan 1 (~$8.40/mo) · amy.sullivan@bunidata.com lives on it"
         },
         {
@@ -388,7 +410,7 @@
         {
           "id": "d1201-aibani-nv-lane",
           "text": "Aibani LLC Nevada: $200 state business license + $60 registered-agent Statement of Change (ORION)",
-          "note": "Both due Dec 31 · you're filing in ORION · Annual List ($358.75) paid ✓ (NV261217N05342) · Certificate of Acceptance arrived 12/17 ✓"
+          "note": "Both due tomorrow, Dec 31 · you're filing in ORION · Annual List ($358.75) paid ✓ (NV261217N05342) · Certificate of Acceptance arrived 12/17 ✓"
         },
         {
           "id": "d1125-mcleod-lane",
@@ -449,6 +471,11 @@
       "emoji": "🧠",
       "name": "AI training",
       "tasks": [
+        {
+          "id": "d1230-techadvice-lane",
+          "text": "TechnologyAdvice AI Content Creator ($75K–$100K): recorded AI interview due Thu 12/31 ~11:28 AM",
+          "note": "Extension request draft is in Quinn's chat · send it before the deadline if you want more time"
+        },
         {
           "id": "d1217-jobs-lane",
           "text": "Greystar Curriculum Designer (Workday) + URJ AI Enablement Manager (BrightMove)",
