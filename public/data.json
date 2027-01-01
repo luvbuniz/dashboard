@@ -1,91 +1,111 @@
 {
-  "updated": "2026-12-31T07:45:00-05:00",
-  "heading": "Thursday, Dec 31",
-  "kicker": "New Year's Eve · Aibani NV filings & bunidata decision due today · Kids with you through Fri 1/1 (10 AM Wawa drop-off) · Stackadoo's Google Play listing refreshed ✓ · Promo on hold until the admin page is locked down",
-  "message": "Happy New Year's Eve, Amy! Get the Nevada filings and the bunidata call done this morning. Your TechnologyAdvice extension already went out, so you can cross that one off. After that, take it easy and enjoy tonight with the kids. 🎉💛",
+  "updated": "2027-01-01T07:29:17-05:00",
+  "heading": "Friday, Jan 1",
+  "kicker": "New Year's Day · Kids to David at 10 AM (Wawa, through Fri 1/8) · Mortgage application 11:50 AM · AI training sign-ups: Contra Labs + Terac · Stackadoo cleared for promo ✓ · Open houses Sat & Sun",
+  "message": "Happy New Year, Amy! 🎉 Fresh start today. After the 10 AM drop-off, knock out the Contra Labs application while your head is clear, then pick up the mortgage application. Everything else can wait its turn. 💛",
   "frog": {
-    "id": "d1231-aibani-nv",
-    "text": "Aibani Nevada in ORION: file the $200 state business license + green-light the $60 registered-agent change",
-    "note": "Both due today, Thu 12/31 · Certificate of Acceptance arrived 12/17 ✓ · Annual List paid ✓"
+    "id": "d0101-contra",
+    "text": "Apply to Contra Labs (AI creative evaluation, up to $100/hr): contralabs.com/jobs",
+    "note": "20–30 min on a computer · pick your rate, start date, weekly hours + headshot · write the evaluation yourself, no AI · prep pack: /workspace/contra-labs-application/ (Riley can send it)"
   },
   "today": [
     {
-      "id": "d1231-aibani-nv",
-      "text": "1. Aibani Nevada in ORION: file the $200 state business license + green-light the $60 registered-agent change",
-      "note": "Due today, Thu 12/31"
+      "id": "d0101-tiktok",
+      "text": "1. Re-log in to TikTok on your phone",
+      "note": "Before tonight's robot dog posts · being signed out blocked the TikTok post and @wizlingsfun"
     },
     {
-      "id": "d1231-bunidata",
-      "text": "2. bunidata Google Workspace: keep or cancel today",
-      "note": "Converts to paid Jan 1 (~$8.40/mo) · amy.sullivan@bunidata.com lives on it (Ami Studios Instagram uses it)"
+      "id": "d0101-dropoff",
+      "text": "2. 10:00 AM: Kids' drop-off to David at Wawa",
+      "note": "His stretch runs through Fri 1/8, 8 AM"
     },
     {
-      "id": "d1231-library",
-      "text": "3. Library: return Budmo! if it isn't back yet (overdue since 12/29) and find the 2 Amulet books",
-      "note": "No renewals left · Amulet: The Cloud Searchers + The Stonekeeper's Curse · $25.98 bill comes off once they're back"
+      "id": "d0101-yoga",
+      "text": "3. 10:30 AM: Yoga Barre trial, Pilates + Barre Fusion",
+      "note": "Tight after the drop-off · Janette hasn't answered whether they're open today, so call or check first"
     },
     {
-      "id": "d1231-lippy",
-      "text": "4. Anthropic: rotate the Buni \"lippy\" API key before it expires Sat 1/2",
+      "id": "d0101-contra",
+      "text": "4. Apply to Contra Labs (AI creative evaluation, up to $100/hr)",
+      "note": "contralabs.com/jobs · 20–30 min on a computer · evaluation written by you, no AI"
+    },
+    {
+      "id": "d0101-mortgage",
+      "text": "5. 11:50 AM: Continue the Phil Parlato mortgage application",
+      "note": "NMBNOW pre-qual ref 41422 · change \"primary residence\" from No to Yes · SSN + credit authorization are yours to enter"
+    },
+    {
+      "id": "d0101-terac",
+      "text": "6. Sign up for Terac (AI training jobs): terac.com",
+      "note": "Your Jan 1 plan"
+    },
+    {
+      "id": "d0101-rent",
+      "text": "7. Rent (Residences at the Green) + Newrez La Sombra mortgage go out today",
+      "note": "Make sure the accounts have funds · Flex final January split due Tue 1/5"
+    },
+    {
+      "id": "d0101-stackadoo",
+      "text": "8. Stackadoo: check it's ready to promote",
+      "note": "Cobble locked down the admin page + rotated the key 12/31 ✓ · release email needs your OK · clips to review: Math Meadow loop, train to Reading Town"
+    },
+    {
+      "id": "d0101-posts",
+      "text": "9. 6–7 PM: Robot dog video posts go out",
+      "note": "FB + YouTube 6 PM, Instagram + X 7 PM · then pin the IG link comment + add Paid partnership tags in the FB and IG apps"
+    },
+    {
+      "id": "d0101-aibani-nv",
+      "text": "10. If not done: Aibani Nevada in ORION: $200 state business license + $60 registered-agent change",
+      "note": "Was due Thu 12/31 · Annual List paid ✓"
+    },
+    {
+      "id": "d0101-bunidata",
+      "text": "11. bunidata Google Workspace: cancel today if you're not keeping it",
+      "note": "Converts to paid Jan 1 (~$8.40/mo) · Ami Studios Instagram uses amy.sullivan@bunidata.com"
+    },
+    {
+      "id": "d0101-lippy",
+      "text": "12. Anthropic: rotate the Buni \"lippy\" API key before it expires tomorrow (Sat 1/2)",
       "note": "Anything using it needs the new key"
     },
     {
-      "id": "d1231-stackadoo-promo",
-      "text": "5. Stackadoo: promo and release email wait for Cobble's admin-page fix",
-      "note": "Google Play icon + 6 screenshots refreshed 12/30 ✓ · Milo is counting tester & parent sign-ups · you OK the final send"
+      "id": "d0101-library",
+      "text": "13. Library: return Budmo! if it isn't back yet + find the 2 Amulet books",
+      "note": "Next 8 items due tomorrow, Sat 1/2 · $25.98 bill comes off once they're back"
     },
     {
-      "id": "d1231-stackadoo-clips",
-      "text": "6. Stackadoo: review the next two clips (Math Meadow loop, train to Reading Town)",
-      "note": "Nothing posted yet"
+      "id": "d0101-vultr",
+      "text": "14. Vultr $24/mo plan: Riley is checking what's on it",
+      "note": "Shutting the server down stops the charge but wipes it · you decide"
     },
     {
-      "id": "d1231-gym-trial",
-      "text": "7. Gymnastics: request Fiona's free trial (Fri 1/8, 4:15 PM) in the Parent Portal",
-      "note": "Use Forgot Password · gym closed until Jan 4 · they can enter it manually if the portal fails"
+      "id": "d0101-gym-trial",
+      "text": "15. Gymnastics: request Fiona's free trial (Fri 1/8, 4:15 PM) in the Parent Portal",
+      "note": "Gym closed until Mon 1/4 · they can enter it manually if the portal fails"
     },
     {
-      "id": "d1231-affiliates",
-      "text": "8. Anomalities affiliate sign-ups: watch for the brand marketplace approval on your luvbuniz account",
-      "note": "Review takes up to 2 business days"
-    },
-    {
-      "id": "d1231-micro1-hours",
-      "text": "9. micro1 Titan Optima: log hours if working today",
+      "id": "d0101-micro1-hours",
+      "text": "16. micro1 Titan Optima: log hours if working today",
       "note": "Hubstaff and Slack go on the Acer only"
     },
     {
-      "id": "d1231-fb-taiyaki",
-      "text": "10. If not done: add the FineMade Paid partnership tag to the Facebook taiyaki reel in the phone app",
-      "note": "Paid partnership is app-only"
-    },
-    {
-      "id": "d1231-samgov",
-      "text": "11. SAM.gov (Buni LLC): update Chase bank-statement address & drop statement in Riley's chat",
+      "id": "d0101-samgov",
+      "text": "17. SAM.gov (Buni LLC): update Chase bank-statement address & drop statement in Riley's chat",
       "note": "Needs Buni LLC + 11605 Monument Dr, Unit 2311, Bradenton, FL 34211"
     },
     {
-      "id": "d1231-jobs",
-      "text": "12. Greystar Curriculum Designer + URJ AI Enablement Manager: create applicant accounts",
+      "id": "d0101-jobs",
+      "text": "18. Greystar Curriculum Designer + URJ AI Enablement Manager: create applicant accounts",
       "note": "Workday and BrightMove"
     },
     {
-      "id": "d1231-boardy",
-      "text": "13. Tell Boardy you haven't received anything from Justin yet",
+      "id": "d0101-boardy",
+      "text": "19. Tell Boardy you haven't received anything from Justin yet",
       "note": "Bizarre Bunny never sent the co-exploitation agreement"
     }
   ],
   "week": [
-    {
-      "day": "Thu",
-      "date": "12/31",
-      "items": [
-        "New Year's Eve",
-        "Aibani NV $200 state business license + $60 agent change due",
-        "bunidata keep-or-cancel due"
-      ],
-      "today": true
-    },
     {
       "day": "Fri",
       "date": "1/1",
@@ -94,15 +114,18 @@
         "Yoga Barre 2-week trial ($65) buy & book, 8:00 AM",
         "Kids drop-off at Wawa, 10:00 AM",
         "Pilates + Barre Fusion target class, 10:30 AM",
+        "Mortgage application (Phil Parlato), 11:50 AM",
         "Rent $2,296.65 + Newrez La Sombra mortgage due",
-        "Affiliate sign-ups reminder, ~4:00 PM"
+        "Affiliate sign-ups reminder, ~4:00 PM",
+        "Robot dog posts, 6–7 PM"
       ],
-      "today": false
+      "today": true
     },
     {
       "day": "Sat",
       "date": "1/2",
       "items": [
+        "Open house: 15611 Sunny Day Dr, 11:00 AM",
         "Anthropic \"lippy\" API key expires",
         "Next 8 library books due"
       ],
@@ -112,7 +135,9 @@
       "day": "Sun",
       "date": "1/3",
       "items": [
-        "Pay Nevada property tax"
+        "Pay Nevada property tax",
+        "Open house: 126 Tierra Verde Way, 12:00 PM",
+        "Open house: 14260 Gnatcatcher Ter, 1:30 PM"
       ],
       "trash": true,
       "today": false
@@ -125,7 +150,8 @@
         "Terac sign-up reminder, 10:00 AM",
         "Tooth extraction, Rubino Periodontics, 1:00 PM",
         "Gym reopens (Lakewood Ranch Gymnastics)",
-        "TechnologyAdvice recruiter back from out-of-office"
+        "TechnologyAdvice recruiter back from out-of-office",
+        "AAA agent Lisa Wainwright back (car insurance)"
       ],
       "today": false
     },
@@ -133,7 +159,17 @@
       "day": "Tue",
       "date": "1/5",
       "items": [
-        "Decide whether to cancel Fal.ai before the Jan 10 renewal, 9:00 AM"
+        "Decide whether to cancel Fal.ai before the Jan 10 renewal, 9:00 AM",
+        "Flex January rent: final payment due"
+      ],
+      "today": false
+    },
+    {
+      "day": "Wed",
+      "date": "1/6",
+      "items": [
+        "Kids back to school (Gene Witt)",
+        "Claude API credits expire"
       ],
       "today": false
     }
@@ -161,8 +197,8 @@
         },
         {
           "id": "d1228-sd-releaseemail",
-          "text": "Stackadoo release email + promo: on hold until the admin page is locked down",
-          "note": "Cobble is fixing the exposed admin key on stackadoo.com · Milo is counting sign-ups · you approve the final send"
+          "text": "Stackadoo is cleared for promo ✓ (Cobble locked down the admin page + rotated the key 12/31)",
+          "note": "Release email + promo: you OK the final send · Milo is counting sign-ups · admin dashboard page is offline for now"
         },
         {
           "id": "d1228-sd-clips",
@@ -376,13 +412,23 @@
       "name": "Admin",
       "tasks": [
         {
+          "id": "d0101-vultr-lane",
+          "text": "Vultr $24/mo plan: Riley is checking what's running",
+          "note": "Shutting it down stops the charge but wipes the server · you decide"
+        },
+        {
+          "id": "d0101-flex-lane",
+          "text": "Flex January rent split: final payment by Tue 1/5",
+          "note": "First split charged 12/31"
+        },
+        {
           "id": "d1225-bunidata-lane",
-          "text": "bunidata Google Workspace: keep or cancel today (Dec 31)",
-          "note": "Converts to paid Jan 1 (~$8.40/mo) · amy.sullivan@bunidata.com lives on it"
+          "text": "bunidata Google Workspace: converts to paid today unless you cancel",
+          "note": "~$8.40/mo · amy.sullivan@bunidata.com lives on it (Ami Studios Instagram)"
         },
         {
           "id": "d1228-lippy-lane",
-          "text": "Anthropic: Buni \"lippy\" API key expires Sat 1/2",
+          "text": "Anthropic: Buni \"lippy\" API key expires tomorrow, Sat 1/2",
           "note": "Rotate it in anything that uses it"
         },
         {
@@ -398,7 +444,7 @@
         {
           "id": "d1201-aibani-nv-lane",
           "text": "Aibani LLC Nevada: $200 state business license + $60 registered-agent Statement of Change (ORION)",
-          "note": "Both due today, Dec 31 · you're filing in ORION · Annual List ($358.75) paid ✓ (NV261217N05342) · Certificate of Acceptance arrived 12/17 ✓"
+          "note": "Both were due Thu 12/31 · file if not done · you're filing in ORION · Annual List ($358.75) paid ✓ (NV261217N05342) · Certificate of Acceptance arrived 12/17 ✓"
         },
         {
           "id": "d1125-mcleod-lane",
@@ -461,6 +507,16 @@
       "name": "AI training",
       "tasks": [
         {
+          "id": "d0101-contra-lane",
+          "text": "Contra Labs (AI creative evaluation, up to $100/hr): apply",
+          "note": "Prep pack in /workspace/contra-labs-application/ · evaluation written by you, no AI"
+        },
+        {
+          "id": "d0101-voices-lane",
+          "text": "Voices.com private invite #883719: UK characters dataset, $562.50",
+          "note": "Respond by Wed Jan 20 · a free Guest account is enough"
+        },
+        {
           "id": "d1230-techadvice-lane",
           "text": "TechnologyAdvice AI Content Creator ($75K–$100K): extension request sent 12/30 ✓",
           "note": "Isabelle is out of office until Mon 1/4 · watch for the new interview deadline"
@@ -472,7 +528,7 @@
         },
         {
           "id": "d1211-terac-lane",
-          "text": "Terac: sign up in January",
+          "text": "Terac: sign up (on today's list)",
           "note": "Your call 12/28 · reminder Mon 1/4, 10 AM · Quinn found best fits: $155 and $105 one-time interviews"
         },
         {
@@ -576,7 +632,7 @@
       ],
       "facts": [
         "Fiona got into the gifted program 🎉 (11/19) · forms emailed & confirmed ✓ · separate meeting Mon 1/11 8:15 AM at Gene Witt",
-        "Kids with you through Fri 1/1 · drop-off 10 AM at Wawa · Witt Winter Break Dec 21–Jan 6",
+        "Kids with David from Fri 1/1 10 AM (Wawa) through Fri 1/8, 8 AM · Witt Winter Break Dec 21–Jan 6",
         "Leo's free Pro Football Academy soccer trial: Sat 1/9, 10–11 AM, Turf City Lakewood Ranch (sportswear, cleats, water; parent stays)",
         "Twins' 8th birthday Sat 3/6: TreeUmph booking reminder Thu 1/14 · Tom Bennett Park also an option",
         "Math tutoring with Heidi paused (12/29 session cancelled; you're telling her)",
